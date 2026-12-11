@@ -1,0 +1,21 @@
+# secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# assessment brief must not be published
+*.pdf
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
