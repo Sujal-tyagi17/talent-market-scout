@@ -1,0 +1,1168 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, Texas, USA",
+  "summary": "121 relevant postings from 30 employers were analysed for Software Engineer in Austin, Texas, USA; employer-disclosed median pay is USD 107,093 per year (n=62). Most requested: Python, SQL, Kubernetes. Directional outlook: Hard to fill.",
+  "demand": {
+    "relevant_postings": 121,
+    "raw_postings_retrieved": 160,
+    "unique_employers": 30,
+    "top_employers": [
+      {
+        "employer": "Mock Employer 21",
+        "postings": 7
+      },
+      {
+        "employer": "Mock Employer 14",
+        "postings": 6
+      },
+      {
+        "employer": "Mock Employer 04",
+        "postings": 5
+      },
+      {
+        "employer": "Mock Employer 13",
+        "postings": 5
+      },
+      {
+        "employer": "Mock Employer 15",
+        "postings": 5
+      },
+      {
+        "employer": "Mock Employer 16",
+        "postings": 5
+      },
+      {
+        "employer": "Mock Employer 19",
+        "postings": 5
+      },
+      {
+        "employer": "Mock Employer 20",
+        "postings": 5
+      },
+      {
+        "employer": "Mock Employer 23",
+        "postings": 5
+      },
+      {
+        "employer": "Mock Employer 28",
+        "postings": 5
+      }
+    ],
+    "recency": {
+      "0-7 days": 30,
+      "8-14 days": 20,
+      "15-30 days": 40,
+      "31+ days": 31
+    },
+    "seniority_distribution": {
+      "unspecified": 121
+    },
+    "employer_concentration_top5_pct": 23.1,
+    "confidence": "High"
+  },
+  "compensation": {
+    "currency": "USD",
+    "salary_period": "annual",
+    "minimum_salary": 62743.0,
+    "maximum_salary": 167880.0,
+    "median_salary": 107093.25,
+    "percentile_25": 85584.875,
+    "percentile_75": 124504.875,
+    "salary_disclosure_percentage": 51.2,
+    "sample_size": 62,
+    "excluded_salary_count": 0,
+    "predicted_salary_count": 14,
+    "by_employer": [
+      {
+        "employer": "Mock Employer 21",
+        "median": 104859.75,
+        "n": 4
+      },
+      {
+        "employer": "Mock Employer 14",
+        "median": 129686.5,
+        "n": 3
+      },
+      {
+        "employer": "Mock Employer 19",
+        "median": 129170.0,
+        "n": 3
+      },
+      {
+        "employer": "Mock Employer 03",
+        "median": 118394.5,
+        "n": 3
+      },
+      {
+        "employer": "Mock Employer 26",
+        "median": 80413.0,
+        "n": 3
+      },
+      {
+        "employer": "Mock Employer 09",
+        "median": 100511.0,
+        "n": 3
+      },
+      {
+        "employer": "Mock Employer 08",
+        "median": 70566.5,
+        "n": 3
+      },
+      {
+        "employer": "Mock Employer 04",
+        "median": 119704.5,
+        "n": 3
+      }
+    ],
+    "notes": [
+      "14 postings carried Adzuna-estimated salaries; excluded as not employer-disclosed.",
+      "Pay period inferred from magnitude for 62 of 62 salaries (no explicit period in text)."
+    ],
+    "confidence": "Medium"
+  },
+  "skills": [
+    {
+      "name": "Python",
+      "posting_count": 56,
+      "percentage": 46.3,
+      "confidence": "Medium",
+      "variants_seen": [
+        "Python"
+      ]
+    },
+    {
+      "name": "SQL",
+      "posting_count": 37,
+      "percentage": 30.6,
+      "confidence": "Medium",
+      "variants_seen": [
+        "SQL"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "posting_count": 33,
+      "percentage": 27.3,
+      "confidence": "Medium",
+      "variants_seen": [
+        "Kubernetes"
+      ]
+    },
+    {
+      "name": "MATLAB",
+      "posting_count": 31,
+      "percentage": 25.6,
+      "confidence": "Medium",
+      "variants_seen": [
+        "MATLAB"
+      ]
+    },
+    {
+      "name": "Project Management",
+      "posting_count": 31,
+      "percentage": 25.6,
+      "confidence": "Medium",
+      "variants_seen": [
+        "project management"
+      ]
+    },
+    {
+      "name": "Docker",
+      "posting_count": 30,
+      "percentage": 24.8,
+      "confidence": "Medium",
+      "variants_seen": [
+        "Docker"
+      ]
+    },
+    {
+      "name": "Git",
+      "posting_count": 30,
+      "percentage": 24.8,
+      "confidence": "Medium",
+      "variants_seen": [
+        "Git"
+      ]
+    },
+    {
+      "name": "React",
+      "posting_count": 29,
+      "percentage": 24.0,
+      "confidence": "Medium",
+      "variants_seen": [
+        "React"
+      ]
+    },
+    {
+      "name": "Civil 3D",
+      "posting_count": 28,
+      "percentage": 23.1,
+      "confidence": "Medium",
+      "variants_seen": [
+        "Civil 3D"
+      ]
+    },
+    {
+      "name": "AWS",
+      "posting_count": 27,
+      "percentage": 22.3,
+      "confidence": "Medium",
+      "variants_seen": [
+        "AWS"
+      ]
+    },
+    {
+      "name": "SolidWorks",
+      "posting_count": 27,
+      "percentage": 22.3,
+      "confidence": "Medium",
+      "variants_seen": [
+        "SolidWorks"
+      ]
+    },
+    {
+      "name": "Communication",
+      "posting_count": 25,
+      "percentage": 20.7,
+      "confidence": "Medium",
+      "variants_seen": [
+        "communication",
+        "communication skills"
+      ]
+    },
+    {
+      "name": "REST APIs",
+      "posting_count": 25,
+      "percentage": 20.7,
+      "confidence": "Medium",
+      "variants_seen": [
+        "REST APIs"
+      ]
+    },
+    {
+      "name": "AutoCAD",
+      "posting_count": 22,
+      "percentage": 18.2,
+      "confidence": "Medium",
+      "variants_seen": [
+        "AutoCAD"
+      ]
+    },
+    {
+      "name": "PE License",
+      "posting_count": 20,
+      "percentage": 16.5,
+      "confidence": "Medium",
+      "variants_seen": [
+        "PE license"
+      ]
+    },
+    {
+      "name": "Revit",
+      "posting_count": 19,
+      "percentage": 15.7,
+      "confidence": "Medium",
+      "variants_seen": [
+        "Revit"
+      ]
+    },
+    {
+      "name": "Stakeholder Management",
+      "posting_count": 14,
+      "percentage": 11.6,
+      "confidence": "Medium",
+      "variants_seen": [
+        "stakeholders"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "title": "Demand volume",
+      "finding": "121 relevant postings after deduplication and filtering (160 raw results retrieved).",
+      "confidence": "High",
+      "postings_count": 121,
+      "reasoning": "n=121 (>= 50), coverage 100% (>= 60%), consistent evidence",
+      "source": "observed"
+    },
+    {
+      "title": "Hiring employers",
+      "finding": "30 named employers; top hirer Mock Employer 21 with 7 postings; top-5 employers hold 23.1% of postings.",
+      "confidence": "High",
+      "postings_count": 121,
+      "reasoning": "n=121 (>= 50), coverage 100% (>= 60%), consistent evidence",
+      "source": "observed"
+    },
+    {
+      "title": "Posting recency",
+      "finding": "30 of 121 postings (25%) were posted in the last 7 days.",
+      "confidence": "High",
+      "postings_count": 121,
+      "reasoning": "n=121 (>= 50), coverage 100% (>= 60%), consistent evidence",
+      "source": "observed"
+    },
+    {
+      "title": "Compensation",
+      "finding": "Median USD 107,093/year; middle 50% USD 85,585-USD 124,505; 51.2% of postings disclose pay.",
+      "confidence": "Medium",
+      "postings_count": 62,
+      "reasoning": "n=62, coverage 51% below 60%",
+      "source": "observed"
+    },
+    {
+      "title": "Most requested skills",
+      "finding": "Top skills: Python (46.3%), SQL (30.6%), Kubernetes (27.3%).",
+      "confidence": "Medium",
+      "postings_count": 121,
+      "reasoning": "Counted once per posting via a fixed normalisation dictionary; API descriptions are truncated snippets, so frequencies are lower bounds (confidence capped at Medium).",
+      "source": "observed"
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "recommended_salary_min": 86000.0,
+    "recommended_salary_max": 125000.0,
+    "currency": "USD",
+    "salary_period": "annual",
+    "priority_skills": [
+      "Python",
+      "SQL",
+      "Kubernetes",
+      "MATLAB",
+      "Project Management"
+    ],
+    "reasoning": "Title mirrors the most common planned title; salary band is the observed P25-P75; skills are the most frequent in the retrieved postings. Middle 50% (P25-P75) of 62 employer-disclosed salaries, rounded; positions the offer at market without overpaying."
+  },
+  "hiring_outlook": {
+    "label": "Hard to fill",
+    "explanation": "121 relevant postings from 30 employers, 41% posted in the last 14 days, ~4.0 tracked skills per posting (score 5/6).",
+    "confidence": "Medium",
+    "signals": {
+      "relevant_postings": 121,
+      "target_postings": 50,
+      "unique_employers": 30,
+      "share_last_14_days": 0.413,
+      "avg_skills_per_posting": 4.0,
+      "score": 5
+    },
+    "caveat": "Directional assessment from demand-side job-posting evidence only; it does not measure candidate supply or applicant-to-job ratios."
+  },
+  "run_notes": {
+    "thread_id": "scout-616b426cfd3c",
+    "original_request": {
+      "role": "Engineer",
+      "location": "Texas, USA"
+    },
+    "final_request": {
+      "role": "Software Engineer",
+      "location": "Austin, Texas, USA",
+      "seniority": "Mid-level",
+      "employment_type": null,
+      "work_mode": null,
+      "currency": null,
+      "additional_requirements": null
+    },
+    "clarification_questions": [
+      "Which kind of engineer do you mean? For example: Software, Civil, Mechanical, Electrical, Data or another discipline.",
+      "Should I search all of Texas, USA, or focus on a particular city or metro area?",
+      "What seniority level are you hiring for (e.g. junior, mid, senior)? Leave blank if any."
+    ],
+    "clarification_answers": {
+      "Which kind of engineer do you mean? For example: Software, Civil, Mechanical, Electrical, Data or another discipline.": "Software",
+      "Should I search all of Texas, USA, or focus on a particular city or metro area?": "Austin",
+      "What seniority level are you hiring for (e.g. junior, mid, senior)? Leave blank if any.": "Mid-level"
+    },
+    "assumptions": [],
+    "search_plan": {
+      "primary_title": "Software Engineer",
+      "alternative_titles": [
+        "Software Developer",
+        "Software Development Engineer",
+        "Application Developer"
+      ],
+      "location": "Austin",
+      "country": "us",
+      "geographic_scope": "city",
+      "seniority_filter": "Mid-level",
+      "work_mode_filter": null,
+      "employment_type_filter": null,
+      "max_days_old": 30,
+      "target_postings": 50,
+      "keywords": [],
+      "rationale": "Rule-based plan (LLM unavailable): role as stated plus known title variants."
+    },
+    "plan_edited_by_user": false,
+    "broaden_retries": 0,
+    "queries_executed": [
+      "application developer|austin|us|30",
+      "software developer|austin|us|30",
+      "software development engineer|austin|us|30",
+      "software engineer|austin|us|30"
+    ],
+    "postings_retrieved": 160,
+    "postings_analysed": 121,
+    "batches": 1,
+    "api_errors": [],
+    "llm_fallbacks": [
+      "assess_clarity: no LLM configured; used rule-based check",
+      "clarify: no LLM configured; used rule-based merge",
+      "assess_clarity: no LLM configured; used rule-based check",
+      "plan_search: no LLM configured; used rule-based plan",
+      "fetch_jobs: no LLM configured; executed plan queries directly",
+      "generate_brief: no LLM configured; used template narrative"
+    ],
+    "narrative_source": "template",
+    "data_source": "mock_fixture",
+    "limitations": [
+      "MOCK TEST RUN: postings come from a synthetic fixture, NOT real market data.",
+      "Based only on postings returned by the Adzuna API for the executed queries; not the entire job market.",
+      "Outlook reflects demand-side posting evidence only, not candidate supply or applicant ratios.",
+      "Adzuna returns truncated description snippets, so skill frequencies are lower bounds."
+    ],
+    "log": [
+      "intake: Engineer @ Texas, USA",
+      "assess_clarity: ambiguous (round 0)",
+      "clarify: resumed with 3 answer(s) -> Software Engineer @ Austin, Texas, USA",
+      "assess_clarity: clear (round 1)",
+      "plan_search: 4 titles, country=us, where='Austin'",
+      "approve_plan: approved as proposed",
+      "fetch_jobs: 4 tool call(s), 160 postings (plan-directed)",
+      "fetch_jobs: queries ['application developer|austin|us|30', 'software developer|austin|us|30', 'software development engineer|austin|us|30', 'software engineer|austin|us|30']",
+      "dedupe_filter: 160 raw -> 121 unique (39 duplicates) -> 121 relevant (dropped {'title_mismatch': 0, 'seniority_mismatch': 0})",
+      "check_results: 121/50 relevant postings, retries=0 -> sufficient",
+      "prepare_analysis: 121 postings -> 1 batch(es) of <= 200",
+      "analyze_batch[0]: 121 postings, 62 salary observations",
+      "merge_analysis: merged 1 batch(es); outlook Hard to fill",
+      "generate_brief: validated MarketBrief (template narrative)"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Software Engineer - Operations",
+      "company": "Mock Employer 01",
+      "url": "https://example.invalid/mock/software-engineer/0",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 01",
+      "url": "https://example.invalid/mock/software-engineer/1",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 14",
+      "url": "https://example.invalid/mock/software-engineer/2",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer - Reporting",
+      "company": "Mock Employer 21",
+      "url": "https://example.invalid/mock/software-engineer/3",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 23",
+      "url": "https://example.invalid/mock/software-engineer/4",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 20",
+      "url": "https://example.invalid/mock/software-engineer/5",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer - Reporting",
+      "company": "Mock Employer 08",
+      "url": "https://example.invalid/mock/software-engineer/6",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 22",
+      "url": "https://example.invalid/mock/software-engineer/7",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer - Reporting",
+      "company": "Mock Employer 03",
+      "url": "https://example.invalid/mock/software-engineer/9",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 19",
+      "url": "https://example.invalid/mock/software-engineer/10",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 11",
+      "url": "https://example.invalid/mock/software-engineer/11",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer - Analytics",
+      "company": "Mock Employer 02",
+      "url": "https://example.invalid/mock/software-engineer/12",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 03",
+      "url": "https://example.invalid/mock/software-engineer/13",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 06",
+      "url": "https://example.invalid/mock/software-engineer/14",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer - Reporting",
+      "company": "Mock Employer 20",
+      "url": "https://example.invalid/mock/software-engineer/15",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 29",
+      "url": "https://example.invalid/mock/software-engineer/16",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer - Analytics",
+      "company": "Mock Employer 26",
+      "url": "https://example.invalid/mock/software-engineer/18",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 21",
+      "url": "https://example.invalid/mock/software-engineer/19",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 17",
+      "url": "https://example.invalid/mock/software-engineer/20",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer - Reporting",
+      "company": "Mock Employer 02",
+      "url": "https://example.invalid/mock/software-engineer/21",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 18",
+      "url": "https://example.invalid/mock/software-engineer/23",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 09",
+      "url": "https://example.invalid/mock/software-engineer/25",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer - Analytics",
+      "company": "Mock Employer 10",
+      "url": "https://example.invalid/mock/software-engineer/27",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 13",
+      "url": "https://example.invalid/mock/software-engineer/28",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 02",
+      "url": "https://example.invalid/mock/software-engineer/32",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer - Analytics",
+      "company": "Mock Employer 03",
+      "url": "https://example.invalid/mock/software-engineer/33",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 27",
+      "url": "https://example.invalid/mock/software-engineer/34",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer - Analytics",
+      "company": "Mock Employer 04",
+      "url": "https://example.invalid/mock/software-engineer/36",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 28",
+      "url": "https://example.invalid/mock/software-engineer/37",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Mock Employer 24",
+      "url": "https://example.invalid/mock/software-engineer/38",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer - Reporting",
+      "company": "Mock Employer 08",
+      "url": "https://example.invalid/mock/software-developer/0",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 04",
+      "url": "https://example.invalid/mock/software-developer/1",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 23",
+      "url": "https://example.invalid/mock/software-developer/2",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer - Reporting",
+      "company": "Mock Employer 04",
+      "url": "https://example.invalid/mock/software-developer/3",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 30",
+      "url": "https://example.invalid/mock/software-developer/5",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer - Reporting",
+      "company": "Mock Employer 21",
+      "url": "https://example.invalid/mock/software-developer/6",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 08",
+      "url": "https://example.invalid/mock/software-developer/7",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 11",
+      "url": "https://example.invalid/mock/software-developer/8",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer - Operations",
+      "company": "Mock Employer 13",
+      "url": "https://example.invalid/mock/software-developer/9",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 16",
+      "url": "https://example.invalid/mock/software-developer/11",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer - Operations",
+      "company": "Mock Employer 23",
+      "url": "https://example.invalid/mock/software-developer/12",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 20",
+      "url": "https://example.invalid/mock/software-developer/13",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 13",
+      "url": "https://example.invalid/mock/software-developer/14",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer - Reporting",
+      "company": "Mock Employer 09",
+      "url": "https://example.invalid/mock/software-developer/15",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 22",
+      "url": "https://example.invalid/mock/software-developer/16",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 05",
+      "url": "https://example.invalid/mock/software-developer/17",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer - Analytics",
+      "company": "Mock Employer 08",
+      "url": "https://example.invalid/mock/software-developer/18",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 19",
+      "url": "https://example.invalid/mock/software-developer/19",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 21",
+      "url": "https://example.invalid/mock/software-developer/20",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer - Analytics",
+      "company": "Mock Employer 14",
+      "url": "https://example.invalid/mock/software-developer/21",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer - Reporting",
+      "company": "Mock Employer 14",
+      "url": "https://example.invalid/mock/software-developer/24",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 06",
+      "url": "https://example.invalid/mock/software-developer/26",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 10",
+      "url": "https://example.invalid/mock/software-developer/29",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer - Analytics",
+      "company": "Mock Employer 18",
+      "url": "https://example.invalid/mock/software-developer/30",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer - Analytics",
+      "company": "Mock Employer 05",
+      "url": "https://example.invalid/mock/software-developer/33",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 25",
+      "url": "https://example.invalid/mock/software-developer/34",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 15",
+      "url": "https://example.invalid/mock/software-developer/35",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer - Operations",
+      "company": "Mock Employer 28",
+      "url": "https://example.invalid/mock/software-developer/36",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Mock Employer 17",
+      "url": "https://example.invalid/mock/software-developer/38",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer - Reporting",
+      "company": "Mock Employer 27",
+      "url": "https://example.invalid/mock/software-developer/39",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer - Analytics",
+      "company": "Mock Employer 15",
+      "url": "https://example.invalid/mock/software-development-engineer/0",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 28",
+      "url": "https://example.invalid/mock/software-development-engineer/1",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 12",
+      "url": "https://example.invalid/mock/software-development-engineer/2",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer - Reporting",
+      "company": "Mock Employer 18",
+      "url": "https://example.invalid/mock/software-development-engineer/3",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 26",
+      "url": "https://example.invalid/mock/software-development-engineer/4",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 17",
+      "url": "https://example.invalid/mock/software-development-engineer/5",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer - Reporting",
+      "company": "Mock Employer 05",
+      "url": "https://example.invalid/mock/software-development-engineer/6",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 29",
+      "url": "https://example.invalid/mock/software-development-engineer/7",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 15",
+      "url": "https://example.invalid/mock/software-development-engineer/8",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer - Analytics",
+      "company": "Mock Employer 21",
+      "url": "https://example.invalid/mock/software-development-engineer/9",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 07",
+      "url": "https://example.invalid/mock/software-development-engineer/10",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer - Operations",
+      "company": "Mock Employer 21",
+      "url": "https://example.invalid/mock/software-development-engineer/12",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 22",
+      "url": "https://example.invalid/mock/software-development-engineer/13",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer - Reporting",
+      "company": "Mock Employer 12",
+      "url": "https://example.invalid/mock/software-development-engineer/15",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 14",
+      "url": "https://example.invalid/mock/software-development-engineer/16",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 23",
+      "url": "https://example.invalid/mock/software-development-engineer/17",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer - Analytics",
+      "company": "Mock Employer 24",
+      "url": "https://example.invalid/mock/software-development-engineer/21",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 13",
+      "url": "https://example.invalid/mock/software-development-engineer/23",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer - Reporting",
+      "company": "Mock Employer 24",
+      "url": "https://example.invalid/mock/software-development-engineer/24",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 03",
+      "url": "https://example.invalid/mock/software-development-engineer/25",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 30",
+      "url": "https://example.invalid/mock/software-development-engineer/26",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer - Reporting",
+      "company": "Mock Employer 28",
+      "url": "https://example.invalid/mock/software-development-engineer/27",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 20",
+      "url": "https://example.invalid/mock/software-development-engineer/29",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer - Analytics",
+      "company": "Mock Employer 06",
+      "url": "https://example.invalid/mock/software-development-engineer/30",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 19",
+      "url": "https://example.invalid/mock/software-development-engineer/31",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 16",
+      "url": "https://example.invalid/mock/software-development-engineer/32",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer - Analytics",
+      "company": "Mock Employer 19",
+      "url": "https://example.invalid/mock/software-development-engineer/33",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 09",
+      "url": "https://example.invalid/mock/software-development-engineer/34",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer - Operations",
+      "company": "Mock Employer 12",
+      "url": "https://example.invalid/mock/software-development-engineer/36",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer",
+      "company": "Mock Employer 10",
+      "url": "https://example.invalid/mock/software-development-engineer/38",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer - Analytics",
+      "company": "Mock Employer 04",
+      "url": "https://example.invalid/mock/software-development-engineer/39",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer - Reporting",
+      "company": "Mock Employer 26",
+      "url": "https://example.invalid/mock/application-developer/0",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 13",
+      "url": "https://example.invalid/mock/application-developer/1",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 14",
+      "url": "https://example.invalid/mock/application-developer/2",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer - Operations",
+      "company": "Mock Employer 09",
+      "url": "https://example.invalid/mock/application-developer/3",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 18",
+      "url": "https://example.invalid/mock/application-developer/5",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer - Operations",
+      "company": "Mock Employer 15",
+      "url": "https://example.invalid/mock/application-developer/6",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 21",
+      "url": "https://example.invalid/mock/application-developer/7",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 06",
+      "url": "https://example.invalid/mock/application-developer/8",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer - Analytics",
+      "company": "Mock Employer 16",
+      "url": "https://example.invalid/mock/application-developer/9",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 16",
+      "url": "https://example.invalid/mock/application-developer/10",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer - Reporting",
+      "company": "Mock Employer 24",
+      "url": "https://example.invalid/mock/application-developer/12",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 04",
+      "url": "https://example.invalid/mock/application-developer/13",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 22",
+      "url": "https://example.invalid/mock/application-developer/14",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer - Analytics",
+      "company": "Mock Employer 25",
+      "url": "https://example.invalid/mock/application-developer/15",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 15",
+      "url": "https://example.invalid/mock/application-developer/17",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer - Operations",
+      "company": "Mock Employer 28",
+      "url": "https://example.invalid/mock/application-developer/18",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 23",
+      "url": "https://example.invalid/mock/application-developer/19",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 20",
+      "url": "https://example.invalid/mock/application-developer/20",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer - Reporting",
+      "company": "Mock Employer 07",
+      "url": "https://example.invalid/mock/application-developer/21",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 26",
+      "url": "https://example.invalid/mock/application-developer/22",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 17",
+      "url": "https://example.invalid/mock/application-developer/23",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer - Operations",
+      "company": "Mock Employer 25",
+      "url": "https://example.invalid/mock/application-developer/24",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer - Operations",
+      "company": "Mock Employer 12",
+      "url": "https://example.invalid/mock/application-developer/27",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer - Operations",
+      "company": "Mock Employer 14",
+      "url": "https://example.invalid/mock/application-developer/30",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 30",
+      "url": "https://example.invalid/mock/application-developer/31",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer - Reporting",
+      "company": "Mock Employer 11",
+      "url": "https://example.invalid/mock/application-developer/33",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 19",
+      "url": "https://example.invalid/mock/application-developer/35",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer - Operations",
+      "company": "Mock Employer 27",
+      "url": "https://example.invalid/mock/application-developer/36",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer",
+      "company": "Mock Employer 10",
+      "url": "https://example.invalid/mock/application-developer/37",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Application Developer - Operations",
+      "company": "Mock Employer 16",
+      "url": "https://example.invalid/mock/application-developer/39",
+      "provider": "adzuna"
+    }
+  ],
+  "generated_at": "2026-12-11T23:21:36.217274+00:00"
+}
