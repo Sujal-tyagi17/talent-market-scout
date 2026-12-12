@@ -1,15 +1,19 @@
 {
   "role": "Data Analyst",
   "location": "Bangalore, India",
-  "summary": "43 relevant postings from 34 employers were analysed for Data Analyst in Bangalore, India; employer-disclosed median pay is INR 17.0 L per year (n=2). Most requested: Stakeholder Management, ETL, SQL. Directional outlook: Competitive.",
+  "summary": "Analysis of 51 relevant postings across 42 employers in Bangalore, India shows a Hard to fill hiring outlook for entry-level roles. With 76 percent of postings appearing in the last 14 days, demand for talent remains highly active.",
   "demand": {
-    "relevant_postings": 43,
-    "raw_postings_retrieved": 287,
-    "unique_employers": 34,
+    "relevant_postings": 51,
+    "raw_postings_retrieved": 313,
+    "unique_employers": 42,
     "top_employers": [
       {
         "employer": "ABB",
         "postings": 4
+      },
+      {
+        "employer": "Cushman & Wakefield",
+        "postings": 3
       },
       {
         "employer": "BlackRock",
@@ -17,14 +21,6 @@
       },
       {
         "employer": "Eurofins GSC IT DC",
-        "postings": 2
-      },
-      {
-        "employer": "Johnson and Johnson",
-        "postings": 2
-      },
-      {
-        "employer": "Johnson & Johnson",
         "postings": 2
       },
       {
@@ -46,54 +42,58 @@
       {
         "employer": "ascendion",
         "postings": 1
+      },
+      {
+        "employer": "Azira",
+        "postings": 1
       }
     ],
     "recency": {
-      "0-7 days": 37,
-      "8-14 days": 3,
-      "15-30 days": 2,
-      "31+ days": 1
+      "0-7 days": 34,
+      "8-14 days": 5,
+      "15-30 days": 8,
+      "31+ days": 4
     },
     "seniority_distribution": {
-      "unspecified": 29,
-      "senior": 13,
+      "unspecified": 36,
+      "senior": 14,
       "junior": 1
     },
-    "employer_concentration_top5_pct": 27.9,
-    "confidence": "Medium"
+    "employer_concentration_top5_pct": 25.5,
+    "confidence": "High"
   },
   "compensation": {
     "currency": "INR",
     "salary_period": "annual",
-    "minimum_salary": 1100000.0,
+    "minimum_salary": 800000.0,
     "maximum_salary": 2000000.0,
-    "median_salary": 1700000.0,
-    "percentile_25": 1575000.0,
-    "percentile_75": 1825000.0,
-    "salary_disclosure_percentage": 4.7,
-    "sample_size": 2,
+    "median_salary": 1450000.0,
+    "percentile_25": 1175000.0,
+    "percentile_75": 1700000.0,
+    "salary_disclosure_percentage": 5.9,
+    "sample_size": 3,
     "excluded_salary_count": 0,
     "predicted_salary_count": 0,
     "by_employer": [],
     "notes": [
-      "Pay period inferred from magnitude for 2 of 2 salaries (no explicit period in text)."
+      "Pay period inferred from magnitude for 3 of 3 salaries (no explicit period in text)."
     ],
     "confidence": "Low"
   },
   "skills": [
     {
-      "name": "Stakeholder Management",
+      "name": "Data Visualization",
       "posting_count": 4,
-      "percentage": 9.3,
+      "percentage": 7.8,
       "confidence": "Low",
       "variants_seen": [
-        "stakeholders"
+        "dashboards"
       ]
     },
     {
       "name": "ETL",
-      "posting_count": 3,
-      "percentage": 7.0,
+      "posting_count": 4,
+      "percentage": 7.8,
       "confidence": "Low",
       "variants_seen": [
         "ELT",
@@ -103,44 +103,62 @@
     },
     {
       "name": "SQL",
-      "posting_count": 3,
-      "percentage": 7.0,
+      "posting_count": 4,
+      "percentage": 7.8,
       "confidence": "Low",
       "variants_seen": [
         "SQL"
       ]
     },
     {
-      "name": "Data Visualization",
-      "posting_count": 2,
-      "percentage": 4.7,
+      "name": "Stakeholder Management",
+      "posting_count": 4,
+      "percentage": 7.8,
       "confidence": "Low",
       "variants_seen": [
-        "dashboards"
+        "stakeholders"
       ]
     },
     {
       "name": "Python",
       "posting_count": 2,
-      "percentage": 4.7,
+      "percentage": 3.9,
       "confidence": "Low",
       "variants_seen": [
         "Python"
       ]
     },
     {
+      "name": "Tableau",
+      "posting_count": 2,
+      "percentage": 3.9,
+      "confidence": "Low",
+      "variants_seen": [
+        "Tableau"
+      ]
+    },
+    {
       "name": "AWS",
       "posting_count": 1,
-      "percentage": 2.3,
+      "percentage": 2.0,
       "confidence": "Low",
       "variants_seen": [
         "AWS"
       ]
     },
     {
+      "name": "Machine Learning",
+      "posting_count": 1,
+      "percentage": 2.0,
+      "confidence": "Low",
+      "variants_seen": [
+        "machine learning"
+      ]
+    },
+    {
       "name": "Power BI",
       "posting_count": 1,
-      "percentage": 2.3,
+      "percentage": 2.0,
       "confidence": "Low",
       "variants_seen": [
         "Power BI"
@@ -149,7 +167,7 @@
     {
       "name": "Salesforce",
       "posting_count": 1,
-      "percentage": 2.3,
+      "percentage": 2.0,
       "confidence": "Low",
       "variants_seen": [
         "Salesforce"
@@ -158,84 +176,75 @@
     {
       "name": "Spark",
       "posting_count": 1,
-      "percentage": 2.3,
+      "percentage": 2.0,
       "confidence": "Low",
       "variants_seen": [
         "PySpark"
-      ]
-    },
-    {
-      "name": "Tableau",
-      "posting_count": 1,
-      "percentage": 2.3,
-      "confidence": "Low",
-      "variants_seen": [
-        "Tableau"
       ]
     }
   ],
   "insights": [
     {
       "title": "Demand volume",
-      "finding": "43 relevant postings after deduplication and filtering (287 raw results retrieved).",
-      "confidence": "Medium",
-      "postings_count": 43,
-      "reasoning": "n=43, below 50 for High",
+      "finding": "51 relevant postings after deduplication and filtering (313 raw results retrieved).",
+      "confidence": "High",
+      "postings_count": 51,
+      "reasoning": "n=51 (>= 50), coverage 100% (>= 60%), consistent evidence",
       "source": "observed"
     },
     {
       "title": "Hiring employers",
-      "finding": "34 named employers; top hirer ABB with 4 postings; top-5 employers hold 27.9% of postings.",
-      "confidence": "Medium",
-      "postings_count": 43,
-      "reasoning": "n=43, below 50 for High",
+      "finding": "42 named employers; top hirer ABB with 4 postings; top-5 employers hold 25.5% of postings.",
+      "confidence": "High",
+      "postings_count": 51,
+      "reasoning": "n=51 (>= 50), coverage 100% (>= 60%), consistent evidence",
       "source": "observed"
     },
     {
       "title": "Posting recency",
-      "finding": "37 of 43 postings (86%) were posted in the last 7 days.",
-      "confidence": "Medium",
-      "postings_count": 43,
-      "reasoning": "n=43, below 50 for High",
+      "finding": "34 of 51 postings (67%) were posted in the last 7 days.",
+      "confidence": "High",
+      "postings_count": 51,
+      "reasoning": "n=51 (>= 50), coverage 100% (>= 60%), consistent evidence",
       "source": "observed"
     },
     {
       "title": "Compensation",
-      "finding": "Median INR 17.0 L/year; middle 50% INR 15.8 L-INR 18.2 L; 4.7% of postings disclose pay.",
+      "finding": "Median INR 14.5 L/year; middle 50% INR 11.8 L-INR 17.0 L; 5.9% of postings disclose pay.",
       "confidence": "Low",
-      "postings_count": 2,
-      "reasoning": "n=2 (< 20), coverage 5%; treat as indicative only",
+      "postings_count": 3,
+      "reasoning": "n=3 (< 20), coverage 6%; treat as indicative only",
       "source": "observed"
     },
     {
       "title": "Most requested skills",
-      "finding": "Top skills: Stakeholder Management (9.3%), ETL (7.0%), SQL (7.0%).",
+      "finding": "Top skills: Data Visualization (7.8%), ETL (7.8%), SQL (7.8%).",
       "confidence": "Low",
-      "postings_count": 43,
+      "postings_count": 51,
       "reasoning": "Counted once per posting via a fixed normalisation dictionary; API descriptions are truncated snippets, so frequencies are lower bounds (confidence capped at Medium).",
       "source": "observed"
     },
     {
-      "title": "Recency of Postings",
-      "finding": "37 postings were made in the 0-7 days window and 3 in the 8-14 days window, showing rapid recent activity.",
+      "title": "High Employer Dispersion",
+      "finding": "There are 42 unique employers across 51 postings, led by ABB with 4 postings.",
       "confidence": "Medium",
-      "postings_count": 43,
+      "postings_count": 51,
       "reasoning": "LLM interpretation of the observed statistics above; not an independent data point.",
       "source": "llm_interpretation"
     },
     {
-      "title": "Top Employers",
-      "finding": "ABB leads the hiring activity with 4 postings among the 34 unique employers.",
+      "title": "Recent Posting Volume",
+      "finding": "34 out of 51 postings were published in the 0-7 days recency window.",
       "confidence": "Medium",
-      "postings_count": 43,
+      "postings_count": 51,
       "reasoning": "LLM interpretation of the observed statistics above; not an independent data point.",
       "source": "llm_interpretation"
     },
     {
-      "title": "Salary Data",
-      "finding": "Salary disclosure is sparse with only 2 observations, yielding a median salary of 1700000.0 INR.",
+      "title": "Salary Transparency",
+      "finding": "Salary disclosure is limited, with only 3 usable salary observations available in the sample.",
       "confidence": "Medium",
-      "postings_count": 43,
+      "postings_count": 51,
       "reasoning": "LLM interpretation of the observed statistics above; not an independent data point.",
       "source": "llm_interpretation"
     }
@@ -247,30 +256,31 @@
     "currency": "INR",
     "salary_period": "annual",
     "priority_skills": [
-      "Stakeholder Management",
+      "Data Visualization",
       "ETL",
       "SQL",
-      "Data Visualization",
-      "Python"
+      "Stakeholder Management",
+      "Python",
+      "Tableau"
     ],
-    "reasoning": "The suggested title aligns with the primary role evaluated, leveraging core required skills like Stakeholder Management and SQL that appeared frequently in the facts. Fewer than 5 usable salary observations; no salary band recommended."
+    "reasoning": "The title Data Analyst best reflects the core responsibilities across the 51 postings. Priority skills are drawn directly from the most frequently requested technical and professional competencies in the dataset. Fewer than 5 usable salary observations; no salary band recommended."
   },
   "hiring_outlook": {
-    "label": "Competitive",
-    "explanation": "43 relevant postings from 34 employers, 93% posted in the last 14 days, ~0.4 tracked skills per posting (score 4/6).",
+    "label": "Hard to fill",
+    "explanation": "51 relevant postings from 42 employers, 76% posted in the last 14 days, ~0.5 tracked skills per posting (score 5/6).",
     "confidence": "Medium",
     "signals": {
-      "relevant_postings": 43,
+      "relevant_postings": 51,
       "target_postings": 50,
-      "unique_employers": 34,
-      "share_last_14_days": 0.93,
-      "avg_skills_per_posting": 0.44,
-      "score": 4
+      "unique_employers": 42,
+      "share_last_14_days": 0.765,
+      "avg_skills_per_posting": 0.49,
+      "score": 5
     },
     "caveat": "Directional assessment from demand-side job-posting evidence only; it does not measure candidate supply or applicant-to-job ratios."
   },
   "run_notes": {
-    "thread_id": "scout-9cba193cbaa9",
+    "thread_id": "scout-6cb932d957d4",
     "original_request": {
       "role": "Data Analyst",
       "location": "Bangalore, India",
@@ -297,9 +307,10 @@
         "Reporting Analyst",
         "Junior Data Analyst",
         "MIS Analyst",
-        "Data Insight Analyst",
-        "Insight Analyst",
-        "Quantitative Analyst"
+        "Insights Analyst",
+        "Data Operations Analyst",
+        "Data Processing Analyst",
+        "Commercial Analyst"
       ],
       "location": "Karnataka",
       "country": "in",
@@ -315,9 +326,10 @@
         "Tableau",
         "Power BI",
         "Python",
-        "Data Visualization"
+        "Data Visualization",
+        "Statistics"
       ],
-      "rationale": "This plan targets entry-level Data Analyst roles in Bangalore using closely related job titles and core analytics skills to capture a robust set of relevant junior listings."
+      "rationale": "This plan targets entry-level Data Analyst roles in Bangalore using equivalent job titles and core data analysis skills to capture approximately 50 relevant postings."
     },
     "plan_edited_by_user": false,
     "broaden_retries": 2,
@@ -328,49 +340,50 @@
       "business data analyst|karnataka|in|120",
       "data analyst|bangalore|in|30",
       "data analyst|karnataka|in|120",
-      "junior data analyst|bangalore|in|60",
+      "data operations analyst|bangalore|in|60",
+      "insights analyst|bangalore|in|60",
+      "junior data analyst|bangalore|in|30",
       "mis analyst|bangalore|in|60",
-      "reporting analyst|bangalore|in|60"
+      "reporting analyst|bangalore|in|30"
     ],
-    "postings_retrieved": 287,
-    "postings_analysed": 43,
+    "postings_retrieved": 313,
+    "postings_analysed": 51,
     "batches": 1,
     "api_errors": [],
-    "llm_fallbacks": [
-      "generate_brief: LLM summary cited numbers not in FACTS; used template summary"
-    ],
+    "llm_fallbacks": [],
     "narrative_source": "llm",
     "data_source": "adzuna_live",
     "limitations": [
       "Based only on postings returned by the Adzuna API for the executed queries; not the entire job market.",
       "Outlook reflects demand-side posting evidence only, not candidate supply or applicant ratios.",
       "Adzuna returns truncated description snippets, so skill frequencies are lower bounds.",
-      "Low sample size: 43 relevant postings vs target 50.",
-      "Only 2 postings had usable employer-disclosed salaries."
+      "Only 3 postings had usable employer-disclosed salaries.",
+      "To reach the sample target, the search area was widened from 'Bangalore' to 'Karnataka', so figures are not specific to Bangalore.",
+      "To reach the sample target, the 'entry_level' seniority filter was relaxed, so postings of other seniority levels are included.",
+      "The search was broadened 2 time(s) (extra title variants and a longer date range); see Run Notes for each change."
     ],
     "log": [
       "intake: Data Analyst @ Bangalore, India",
       "assess_clarity: clear (round 0)",
-      "plan: dropped unrelated title variants ['Data Analytics Specialist']",
-      "plan_search: 4 titles, country=in, where='Bangalore'",
+      "plan_search: 5 titles, country=in, where='Bangalore'",
       "approve_plan: approved as proposed",
-      "fetch_jobs: 3 tool call(s), 100 postings (model-directed)",
-      "fetch_jobs: queries ['bi analyst|bangalore|in|30', 'business data analyst|bangalore|in|30', 'data analyst|bangalore|in|30']",
-      "dedupe_filter: 100 raw -> 77 unique (23 duplicates) -> 15 relevant (dropped {'title_mismatch': 56, 'seniority_mismatch': 6})",
-      "check_results: 15/50 relevant postings, retries=0 -> insufficient",
-      "broaden_search: retry 1: +titles ['Junior Data Analyst', 'MIS Analyst', 'Data Insight Analyst']; max_days_old -> 60",
-      "fetch_jobs: 3 tool call(s), 37 postings (model-directed)",
-      "fetch_jobs: queries ['junior data analyst|bangalore|in|60', 'mis analyst|bangalore|in|60', 'reporting analyst|bangalore|in|60']",
-      "dedupe_filter: 137 raw -> 106 unique (31 duplicates) -> 23 relevant (dropped {'title_mismatch': 73, 'seniority_mismatch': 10})",
-      "check_results: 23/50 relevant postings, retries=1 -> insufficient",
-      "broaden_search: retry 2: +titles ['Insight Analyst', 'Quantitative Analyst']; max_days_old -> 120; relaxed seniority filter 'junior'; location 'Bangalore' -> 'Karnataka'",
+      "fetch_jobs: 5 tool call(s), 123 postings (model-directed)",
+      "fetch_jobs: queries ['bi analyst|bangalore|in|30', 'business data analyst|bangalore|in|30', 'data analyst|bangalore|in|30', 'junior data analyst|bangalore|in|30', 'reporting analyst|bangalore|in|30']",
+      "dedupe_filter: 123 raw -> 94 unique (29 duplicates) -> 23 relevant (dropped {'title_mismatch': 65, 'seniority_mismatch': 6})",
+      "check_results: 23/50 relevant postings, retries=0 -> insufficient",
+      "broaden_search: retry 1: +titles ['MIS Analyst', 'Insights Analyst', 'Data Operations Analyst']; max_days_old -> 60",
+      "fetch_jobs: 3 tool call(s), 40 postings (model-directed)",
+      "fetch_jobs: queries ['data operations analyst|bangalore|in|60', 'insights analyst|bangalore|in|60', 'mis analyst|bangalore|in|60']",
+      "dedupe_filter: 163 raw -> 127 unique (36 duplicates) -> 31 relevant (dropped {'title_mismatch': 85, 'seniority_mismatch': 11})",
+      "check_results: 31/50 relevant postings, retries=1 -> insufficient",
+      "broaden_search: retry 2: +titles ['Data Processing Analyst', 'Commercial Analyst']; max_days_old -> 120; relaxed seniority filter 'entry_level'; location 'Bangalore' -> 'Karnataka'",
       "fetch_jobs: 3 tool call(s), 150 postings (model-directed)",
       "fetch_jobs: queries ['bi analyst|karnataka|in|120', 'business data analyst|karnataka|in|120', 'data analyst|karnataka|in|120']",
-      "dedupe_filter: 287 raw -> 142 unique (145 duplicates) -> 43 relevant (dropped {'title_mismatch': 99, 'seniority_mismatch': 0})",
-      "check_results: 43/50 relevant postings, retries=2 -> exhausted",
-      "prepare_analysis: 43 postings -> 1 batch(es) of <= 200",
-      "analyze_batch[0]: 43 postings, 2 salary observations",
-      "merge_analysis: merged 1 batch(es); outlook Competitive",
+      "dedupe_filter: 313 raw -> 163 unique (150 duplicates) -> 51 relevant (dropped {'title_mismatch': 112, 'seniority_mismatch': 0})",
+      "check_results: 51/50 relevant postings, retries=2 -> sufficient",
+      "prepare_analysis: 51 postings -> 1 batch(es) of <= 200",
+      "analyze_batch[0]: 51 postings, 3 salary observations",
+      "merge_analysis: merged 1 batch(es); outlook Hard to fill",
       "generate_brief: validated MarketBrief (llm narrative)"
     ]
   },
@@ -504,7 +517,7 @@
     {
       "title": "Accounting and Reporting Analyst ( General Accounting)",
       "company": "ABB",
-      "url": "https://www.adzuna.in/land/ad/6000056759?se=nLpX_O318RG4zv5KZxeD7A&utm_medium=api&utm_source=32de327d&v=7102B6DA078A482660C071FD6BAB24368EF27D1E",
+      "url": "https://www.adzuna.in/land/ad/6000056759?se=RkSaaPL18RGWpbOVDGNJAQ&utm_medium=api&utm_source=32de327d&v=7102B6DA078A482660C071FD6BAB24368EF27D1E",
       "provider": "adzuna"
     },
     {
@@ -550,27 +563,81 @@
       "provider": "adzuna"
     },
     {
-      "title": "Senior Analyst, Reporting & Analytics",
-      "company": "Johnson and Johnson",
-      "url": "https://www.adzuna.in/details/5990446844?utm_medium=api&utm_source=32de327d",
+      "title": "Data Analyst",
+      "company": "ascendion",
+      "url": "https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
-      "title": "Senior Analyst, Reporting & Analytics",
-      "company": "Johnson & Johnson",
-      "url": "https://www.adzuna.in/details/5989799311?utm_medium=api&utm_source=32de327d",
+      "title": "Associate Analyst - Insights",
+      "company": "Levi Strauss",
+      "url": "https://www.adzuna.in/details/5981955284?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
-      "title": "Senior Analyst, Reporting & Analytics",
-      "company": "J&J Family of Companies",
-      "url": "https://www.adzuna.in/details/5989225268?utm_medium=api&utm_source=32de327d",
+      "title": "Client Insights Analyst",
+      "company": "Cushman & Wakefield",
+      "url": "https://www.adzuna.in/details/5979871666?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
-      "title": "Senior Data Analyst II",
-      "company": "RELX INC",
-      "url": "https://www.adzuna.in/details/5930114568?utm_medium=api&utm_source=32de327d",
+      "title": "Client Insights Senior Analyst",
+      "company": "Cushman & Wakefield",
+      "url": "https://www.adzuna.in/details/5979858411?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Sr Analyst Performance & Insights",
+      "company": "Target",
+      "url": "https://www.adzuna.in/details/5971863780?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Analyst, Analytics & Insights - Programmatic",
+      "company": "Zeta Global",
+      "url": "https://www.adzuna.in/details/5970540866?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Rentomojo",
+      "url": "https://www.adzuna.in/details/5955041425?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Analyst - Finance Business Insights",
+      "company": "InMobi",
+      "url": "https://www.adzuna.in/details/5939462643?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "IND_Analyst Cost Insights & Reporting",
+      "company": "Lowe's Home Centers",
+      "url": "https://www.adzuna.in/details/5934364047?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Marketing Data Analyst",
+      "company": "Cross Border Talents",
+      "url": "https://www.adzuna.in/details/5931827287?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Data Analyst",
+      "company": "IBM",
+      "url": "https://www.adzuna.in/details/5982438950?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Blockchain Reference Data Analyst",
+      "company": "Lukka",
+      "url": "https://www.adzuna.in/details/5975254354?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Data Analyst",
+      "company": "Noora Health",
+      "url": "https://www.adzuna.in/details/5970531286?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
@@ -616,12 +683,6 @@
       "provider": "adzuna"
     },
     {
-      "title": "Data Analyst",
-      "company": "ascendion",
-      "url": "https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
       "title": "BUSINESS INTELLIGENCE ANALYST IV",
       "company": "TE Connectivity",
       "url": "https://www.adzuna.in/details/5971231016?utm_medium=api&utm_source=32de327d",
@@ -634,5 +695,5 @@
       "provider": "adzuna"
     }
   ],
-  "generated_at": "2026-12-12T05:37:22.384114+00:00"
+  "generated_at": "2026-12-12T06:09:21.774975+00:00"
 }
