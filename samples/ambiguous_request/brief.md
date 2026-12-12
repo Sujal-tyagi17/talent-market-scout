@@ -135,6 +135,6 @@ _Directional assessment from demand-side job-posting evidence only; it does not 
 - [Software Verification Engineer - Networking](https://www.adzuna.com/details/5999796657?utm_medium=api&utm_source=32de327d) - NVIDIA
 - [Principal Software Engineer](https://www.adzuna.com/details/5999648599?utm_medium=api&utm_source=32de327d) - Care.com
 - [Staff Software Engineer](https://www.adzuna.com/details/5999600918?utm_medium=api&utm_source=32de327d) - Esper
-- [Software Engineer – Identity Management](https://www.adzuna.com/land/ad/5999416543?se=xNQ_re_18RGSCe0hnxOY1A&utm_medium=api&utm_source=32de327d&v=FFA887A159F754E864425908D17C8ECD3C5E4F2F) - eBay
+- [Software Engineer â€“ Identity Management](https://www.adzuna.com/land/ad/5999416543?se=xNQ_re_18RGSCe0hnxOY1A&utm_medium=api&utm_source=32de327d&v=FFA887A159F754E864425908D17C8ECD3C5E4F2F) - eBay
 - [Senior Software Engineer, Documents](https://www.adzuna.com/details/5999404495?utm_medium=api&utm_source=32de327d) - GoodLeap
 - [Software Engineer](https://www.adzuna.com/details/5999307225?utm_medium=api&utm_source=32de327d) - Emerson

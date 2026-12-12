@@ -67,15 +67,15 @@ def run(name: str, session: ScoutSession, data_source: str) -> Path:
     if res["status"] != "complete":
         print(f"[{name}] FAILED: {res.get('error')}")
         (out_dir / "run_notes.md").write_text(
-            f"# {name}: run failed\n\nError: {res.get('error')}\n\n" + "\n".join(transcript) + "\n")
+            f"# {name}: run failed\n\nError: {res.get('error')}\n\n" + "\n".join(transcript) + "\n", encoding="utf-8")
         return out_dir
     brief = res["values"]["brief"]
-    (out_dir / "brief.json").write_text(to_json(brief))
-    (out_dir / "brief.md").write_text(to_markdown(brief))
+    (out_dir / "brief.json").write_text(to_json(brief), encoding="utf-8")
+    (out_dir / "brief.md").write_text(to_markdown(brief), encoding="utf-8")
     notes = run_notes_markdown(brief) + "\n## HITL transcript\n\n```\n" + "\n".join(transcript) + "\n```\n"
     if data_source == "mock_fixture":
         notes = "> **MOCK TEST RUN - synthetic fixture, not real market data.**\n\n" + notes
-    (out_dir / "run_notes.md").write_text(notes)
+    (out_dir / "run_notes.md").write_text(notes, encoding="utf-8")
     print(f"[{name}] complete: {brief['demand']['relevant_postings']} postings, outlook "
           f"{brief['hiring_outlook']['label']} -> {out_dir.relative_to(ROOT)}")
     return out_dir

@@ -21,7 +21,7 @@ _Generated 2026-12-12T05:37:22.384114+00:00 | thread `scout-9cba193cbaa9` | data
 | Johnson & Johnson | 2 |
 | Labcorp | 2 |
 | TE Connectivity | 2 |
-| 7-Eleven Global Solution Center – India | 1 |
+| 7-Eleven Global Solution Center â€“ India | 1 |
 | Acme Services Private Limited | 1 |
 | ascendion | 1 |
 
@@ -118,7 +118,7 @@ _Directional assessment from demand-side job-posting evidence only; it does not 
 - [Data Analyst II](https://www.adzuna.in/details/5996252513?utm_medium=api&utm_source=32de327d) - MiQ
 - [Clinical Data Analyst II](https://www.adzuna.in/details/5995667225?utm_medium=api&utm_source=32de327d) - Labcorp
 - [Data Analyst](https://www.adzuna.in/details/5995666089?utm_medium=api&utm_source=32de327d) - Danaher Corporation
-- [Senior Data Analyst](https://www.adzuna.in/details/5994548741?utm_medium=api&utm_source=32de327d) - 7-Eleven Global Solution Center – India
+- [Senior Data Analyst](https://www.adzuna.in/details/5994548741?utm_medium=api&utm_source=32de327d) - 7-Eleven Global Solution Center â€“ India
 - [ANALYST DATA & INSIGHTS](https://www.adzuna.in/details/5994272064?utm_medium=api&utm_source=32de327d) - TE Connectivity
 - [Data Operation Analyst](https://www.adzuna.in/details/5993596793?utm_medium=api&utm_source=32de327d) - Acme Services Private Limited
 - [Data Analyst-IDI-CSR COE](https://www.adzuna.in/details/5993508417?utm_medium=api&utm_source=32de327d) - Sattva Consulting
@@ -126,8 +126,8 @@ _Directional assessment from demand-side job-posting evidence only; it does not 
 - [Risk Reporting & Solutions Analyst](https://www.adzuna.in/details/5989790458?utm_medium=api&utm_source=32de327d) - Finastra Technology
 - [BI/Data Analyst - Power Platform](https://www.adzuna.in/details/5988869388?utm_medium=api&utm_source=32de327d) - Eurofins GSC IT DC
 - [Senior Analyst, BI](https://www.adzuna.in/details/5984060008?utm_medium=api&utm_source=32de327d) - Stagwell Global LLC
-- [BI Analyst](https://www.adzuna.in/details/5981754922?utm_medium=api&utm_source=32de327d) - Victoria’s Secret & Co.
+- [BI Analyst](https://www.adzuna.in/details/5981754922?utm_medium=api&utm_source=32de327d) - Victoriaâ€™s Secret & Co.
 - [Accounting and Reporting Analyst ( General Accounting)](https://www.adzuna.in/land/ad/6000056759?se=nLpX_O318RG4zv5KZxeD7A&utm_medium=api&utm_source=32de327d&v=7102B6DA078A482660C071FD6BAB24368EF27D1E) - ABB
 - [Accounting & Reporting Analyst-Payable](https://www.adzuna.in/details/5998145301?utm_medium=api&utm_source=32de327d) - ABB
-- [PWM Operations - Reporting and Comms – Analyst - Bengaluru](https://www.adzuna.in/details/5998102858?utm_medium=api&utm_source=32de327d) - Goldman Sachs
+- [PWM Operations - Reporting and Comms â€“ Analyst - Bengaluru](https://www.adzuna.in/details/5998102858?utm_medium=api&utm_source=32de327d) - Goldman Sachs
 - [Accounting & Reporting Analyst](https://www.adzuna.in/details/5996264999?utm_medium=api&utm_source=32de327d) - ABB

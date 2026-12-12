@@ -2,7 +2,7 @@
 
 ## Graph
 
-Generated from the compiled graph (`docs/graph.mmd`, also rendered live in the app's **Architecture** tab). Dotted arrows are conditional edges.
+The app's **Architecture** tab renders this live from the compiled graph. Dotted arrows are conditional edges.
 
 ```mermaid
 graph TD;
