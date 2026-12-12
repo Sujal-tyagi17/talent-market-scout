@@ -6,9 +6,11 @@ A request is CLEAR when the role names a specific function/discipline (e.g. "Dat
 A request is AMBIGUOUS when the role is a generic family word ("Engineer", "Developer",
 "Analyst", "Manager") without discipline, or the location is so broad that the role would
 mean very different markets. A country-wide or state-wide search for a specific role is fine.
-If ambiguous, ask 1-3 short, specific questions (offer concrete options, e.g. "Software, Civil,
-Mechanical or Electrical?"). Only ask about the location if a city/region would change results.
-Never ask about things the request already states."""
+If ambiguous, ask ALL the questions you need in this single round: 1-3 short, specific
+questions, each offering concrete options (e.g. "Software, Civil, Mechanical or Electrical?").
+If the location is a whole state, province or country, include a question asking whether to search
+all of it or a particular city/metro. Never ask about things the request already states or the
+user has already answered."""
 
 REFINE_SYSTEM = """Merge the recruiter's clarification answers into their hiring request.
 Rules: use only what the user said; do not invent a discipline, city or seniority they did not

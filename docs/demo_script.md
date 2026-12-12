@@ -26,4 +26,4 @@ Point at the live progress panel.
 **Market brief** tab: recommendation, then limitations, then run notes (the questions and answers are recorded). Download the JSON and CSV.
 
 ### 2:20 - Engineering decisions (15s)
-"Three choices worth calling out. One: the LLM writes narrative only; statistics are computed and Pydantic-validated. Two: every LLM step has a logged rule-based fallback, but data never has a fallback. Three: 64 tests cover routing, interrupt and resume, batching, salary normalisation and API failures, all with mocked responses."
+"Three choices worth calling out. One: the LLM writes narrative only; statistics are computed and Pydantic-validated. Two: every LLM step has a logged rule-based fallback, but data never has a fallback. Three: 67 tests cover routing, interrupt and resume, batching, salary normalisation and API failures, all with mocked responses."

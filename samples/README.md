@@ -9,13 +9,18 @@ Each folder has `brief.json`, `brief.md` and `run_notes.md`. The run notes inclu
 
 ## Status of the committed files
 
-The files currently committed were generated with `--mock`, because no Adzuna credentials were available in the build environment. They are labelled **MOCK TEST RUN** at the top of every file and in `run_notes.data_source = "mock_fixture"`. Their employers are "Mock Employer NN" and their URLs point to `example.invalid`. They show the pipeline and output format only, **not real market findings**.
+Both samples are **real runs** against the live Adzuna API, with Gemini (`gemini-2.5-flash`) as the LLM (`run_notes.data_source = "adzuna_live"`). Things worth noting:
 
-To replace them with real results:
+- **Clear request:** no clarification interrupt. It found fewer relevant postings than the target of 50, so it broadened the search twice, then continued and flagged the low sample size. Its LLM summary cited a number not present in the computed facts, so the agent replaced it with a summary built only from the verified figures (recorded in `llm_fallbacks`).
+- **Ambiguous request:** it paused with `interrupt()`, received the scripted answers (Software / Austin / Mid-level), resumed on the same thread and completed with no fallbacks.
+
+Results reflect the postings Adzuna returned at run time. Re-running will give different numbers.
+
+To regenerate:
 
 ```bash
-# with ADZUNA_APP_ID / ADZUNA_APP_KEY (and GEMINI_API_KEY) in .env
-python -m scripts.run_sample --scenario both
+python -m scripts.run_sample --scenario clear_request
+python -m scripts.run_sample --scenario ambiguous_request
 ```
 
-Real runs are marked `data_source: adzuna_live`.
+For an offline pipeline check with synthetic data, use `--mock`. Every mock output is labelled MOCK TEST RUN.

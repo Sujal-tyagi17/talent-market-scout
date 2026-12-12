@@ -88,7 +88,7 @@ Open http://localhost:8501.
 ### 4. Tests
 
 ```bash
-pytest -q                                              # 64 unit/graph tests, mocked APIs, no keys needed
+pytest -q                                              # 67 unit/graph tests, mocked APIs, no keys needed
 RUN_LIVE_TESTS=1 pytest tests/test_integration_live.py -v   # real Adzuna (and LLM) integration
 ```
 
@@ -99,7 +99,7 @@ python -m scripts.run_sample --scenario both          # real Adzuna data -> samp
 python -m scripts.run_sample --scenario both --mock   # offline, outputs labelled MOCK
 ```
 
-The committed samples in `samples/` are labelled **MOCK** until you regenerate them with real keys (see `samples/README.md`).
+The committed samples in `samples/` are real runs against the live Adzuna API with Gemini (`data_source: adzuna_live`).
 
 ## Configuration
 
