@@ -30,9 +30,11 @@ SCENARIOS = {
 }
 # Scripted human answers for the ambiguous scenario, matched to whatever questions the agent asks.
 ANSWERS = [
-    (("specialization", "specialisation", "stack", "frontend", "backend", "focus"), "Backend"),
+    # Most specific first: location questions often also contain words like "focus".
+    (("city", "metro", "all of", "entire", "whole state", "statewide"), "Austin"),
+    (("language", "stack", "framework", "technolog"), "Python"),
+    (("specialization", "specialisation", "frontend", "backend", "full stack"), "Backend"),
     (("kind", "discipline", "type", "which engineer", "field"), "Software"),
-    (("city", "metro", "entire", "whole", "location", "area", "region"), "Austin"),
     (("senior", "level", "experience"), "Mid-level"),
 ]
 

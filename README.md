@@ -88,7 +88,7 @@ Open http://localhost:8501.
 ### 4. Tests
 
 ```bash
-pytest -q                                              # 67 unit/graph tests, mocked APIs, no keys needed
+pytest -q                                              # 72 unit/graph tests, mocked APIs, no keys needed
 RUN_LIVE_TESTS=1 pytest tests/test_integration_live.py -v   # real Adzuna (and LLM) integration
 ```
 
