@@ -22,7 +22,7 @@ from ui.styles import CSS
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 
-st.set_page_config(page_title="Joveo Talent Market Scout", page_icon="◆", layout="wide")
+st.set_page_config(page_title="Talent Market Scout", page_icon="◆", layout="wide")
 st.markdown(CSS, unsafe_allow_html=True)
 
 NODE_LABELS = {

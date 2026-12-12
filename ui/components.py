@@ -15,7 +15,7 @@ def esc(x) -> str:
 def brand():
     st.markdown(
         '<div class="ts-brand"><div class="ts-logo"></div>'
-        '<span class="ts-brand-name">Joveo Talent Market Scout</span>'
+        '<span class="ts-brand-name">Talent Market Scout</span>'
         '<span class="ts-brand-tag">LangGraph agent</span></div>',
         unsafe_allow_html=True,
     )
