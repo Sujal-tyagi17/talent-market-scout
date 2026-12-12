@@ -1,88 +1,92 @@
-> **MOCK TEST RUN - synthetic fixture data, NOT real market findings.**
-
 # Talent Market Brief: Data Analyst - Bangalore, India
 
-_Generated 2026-12-11T23:21:36.161053+00:00 | thread `scout-adff858ecbe9` | data: mock_fixture_
+_Generated 2026-12-12T05:37:22.384114+00:00 | thread `scout-9cba193cbaa9` | data: adzuna_live_
 
 ## Executive Summary
 
-186 relevant postings from 30 employers were analysed for Data Analyst in Bangalore, India; employer-disclosed median pay is INR 6.9 L per year (n=104). Most requested: Power BI, Excel, Python. Directional outlook: Competitive.
+43 relevant postings from 34 employers were analysed for Data Analyst in Bangalore, India; employer-disclosed median pay is INR 17.0 L per year (n=2). Most requested: Stakeholder Management, ETL, SQL. Directional outlook: Competitive.
 
 ## Demand and Volume
 
-- Relevant postings analysed: **186** (raw retrieved: 240) - confidence **High**
-- Named employers hiring: **30**; top-5 share 22.6%
-- Recency: 0-7 days: 32, 8-14 days: 33, 15-30 days: 72, 31+ days: 49
+- Relevant postings analysed: **43** (raw retrieved: 287) - confidence **Medium**
+- Named employers hiring: **34**; top-5 share 27.9%
+- Recency: 0-7 days: 37, 8-14 days: 3, 15-30 days: 2, 31+ days: 1
 
 | Employer | Postings |
 |---|---|
-| Mock Employer 10 | 9 |
-| Mock Employer 23 | 9 |
-| Mock Employer 02 | 8 |
-| Mock Employer 05 | 8 |
-| Mock Employer 07 | 8 |
-| Mock Employer 08 | 8 |
-| Mock Employer 12 | 8 |
-| Mock Employer 13 | 8 |
-| Mock Employer 19 | 8 |
-| Mock Employer 21 | 8 |
+| ABB | 4 |
+| BlackRock | 2 |
+| Eurofins GSC IT DC | 2 |
+| Johnson and Johnson | 2 |
+| Johnson & Johnson | 2 |
+| Labcorp | 2 |
+| TE Connectivity | 2 |
+| 7-Eleven Global Solution Center – India | 1 |
+| Acme Services Private Limited | 1 |
+| ascendion | 1 |
 
 ## Compensation
 
-- Median: **INR 6.9 L** per year (confidence **Medium**)
-- Middle 50%: INR 5.0 L - INR 8.6 L
-- Range: INR 3.0 L - INR 11.9 L
-- Salary disclosure: 55.9% of postings; usable observations n=104
-- Note: 18 postings carried Adzuna-estimated salaries; excluded as not employer-disclosed.
-- Note: Pay period inferred from magnitude for 104 of 104 salaries (no explicit period in text).
+- Median: **INR 17.0 L** per year (confidence **Low**)
+- Middle 50%: INR 15.8 L - INR 18.2 L
+- Range: INR 11.0 L - INR 20.0 L
+- Salary disclosure: 4.7% of postings; usable observations n=2
+- Note: Pay period inferred from magnitude for 2 of 2 salaries (no explicit period in text).
 
 ## Skills Intelligence
 
 | Skill | Postings | % of postings | Confidence |
 |---|---|---|---|
-| Power BI | 115 | 61.8% | Medium |
-| Excel | 105 | 56.5% | Medium |
-| Python | 69 | 37.1% | Medium |
-| Tableau | 66 | 35.5% | Medium |
-| Data Visualization | 64 | 34.4% | Medium |
-| PostgreSQL | 63 | 33.9% | Medium |
-| Stakeholder Management | 62 | 33.3% | Medium |
-| Statistics | 62 | 33.3% | Medium |
-| SQL | 55 | 29.6% | Medium |
-| Communication | 54 | 29.0% | Medium |
+| Stakeholder Management | 4 | 9.3% | Low |
+| ETL | 3 | 7.0% | Low |
+| SQL | 3 | 7.0% | Low |
+| Data Visualization | 2 | 4.7% | Low |
+| Python | 2 | 4.7% | Low |
+| AWS | 1 | 2.3% | Low |
+| Power BI | 1 | 2.3% | Low |
+| Salesforce | 1 | 2.3% | Low |
+| Spark | 1 | 2.3% | Low |
+| Tableau | 1 | 2.3% | Low |
 
 ## Recommendations
 
-- **Suggested job title:** Junior Data Analyst
-- **Salary band:** INR 5.0 L - INR 8.6 L per year
-- **Priority skills:** Power BI, Excel, Python, Tableau, Data Visualization
-- Reasoning: Title mirrors the most common planned title; salary band is the observed P25-P75; skills are the most frequent in the retrieved postings. Middle 50% (P25-P75) of 104 employer-disclosed salaries, rounded; positions the offer at market without overpaying.
+- **Suggested job title:** Data Analyst
+- **Salary band:** not recommended (insufficient salary data)
+- **Priority skills:** Stakeholder Management, ETL, SQL, Data Visualization, Python
+- Reasoning: The suggested title aligns with the primary role evaluated, leveraging core required skills like Stakeholder Management and SQL that appeared frequently in the facts. Fewer than 5 usable salary observations; no salary band recommended.
 
 ## Hiring Outlook
 
-**Competitive** (confidence Medium) - 186 relevant postings from 30 employers, 35% posted in the last 14 days, ~3.8 tracked skills per posting (score 4/6).
+**Competitive** (confidence Medium) - 43 relevant postings from 34 employers, 93% posted in the last 14 days, ~0.4 tracked skills per posting (score 4/6).
 
 _Directional assessment from demand-side job-posting evidence only; it does not measure candidate supply or applicant-to-job ratios._
 
 ## Insights
 
-- **Demand volume** [High, observed, n=186]: 186 relevant postings after deduplication and filtering (240 raw results retrieved).  
-  _Why this confidence: n=186 (>= 50), coverage 100% (>= 60%), consistent evidence_
-- **Hiring employers** [High, observed, n=186]: 30 named employers; top hirer Mock Employer 10 with 9 postings; top-5 employers hold 22.6% of postings.  
-  _Why this confidence: n=186 (>= 50), coverage 100% (>= 60%), consistent evidence_
-- **Posting recency** [High, observed, n=186]: 32 of 186 postings (17%) were posted in the last 7 days.  
-  _Why this confidence: n=186 (>= 50), coverage 100% (>= 60%), consistent evidence_
-- **Compensation** [Medium, observed, n=104]: Median INR 6.9 L/year; middle 50% INR 5.0 L-INR 8.6 L; 55.9% of postings disclose pay.  
-  _Why this confidence: n=104, coverage 56% below 60%_
-- **Most requested skills** [Medium, observed, n=186]: Top skills: Power BI (61.8%), Excel (56.5%), Python (37.1%).  
+- **Demand volume** [Medium, observed, n=43]: 43 relevant postings after deduplication and filtering (287 raw results retrieved).  
+  _Why this confidence: n=43, below 50 for High_
+- **Hiring employers** [Medium, observed, n=43]: 34 named employers; top hirer ABB with 4 postings; top-5 employers hold 27.9% of postings.  
+  _Why this confidence: n=43, below 50 for High_
+- **Posting recency** [Medium, observed, n=43]: 37 of 43 postings (86%) were posted in the last 7 days.  
+  _Why this confidence: n=43, below 50 for High_
+- **Compensation** [Low, observed, n=2]: Median INR 17.0 L/year; middle 50% INR 15.8 L-INR 18.2 L; 4.7% of postings disclose pay.  
+  _Why this confidence: n=2 (< 20), coverage 5%; treat as indicative only_
+- **Most requested skills** [Low, observed, n=43]: Top skills: Stakeholder Management (9.3%), ETL (7.0%), SQL (7.0%).  
   _Why this confidence: Counted once per posting via a fixed normalisation dictionary; API descriptions are truncated snippets, so frequencies are lower bounds (confidence capped at Medium)._
+- **Recency of Postings** [Medium, LLM interpretation, n=43]: 37 postings were made in the 0-7 days window and 3 in the 8-14 days window, showing rapid recent activity.  
+  _Why this confidence: LLM interpretation of the observed statistics above; not an independent data point._
+- **Top Employers** [Medium, LLM interpretation, n=43]: ABB leads the hiring activity with 4 postings among the 34 unique employers.  
+  _Why this confidence: LLM interpretation of the observed statistics above; not an independent data point._
+- **Salary Data** [Medium, LLM interpretation, n=43]: Salary disclosure is sparse with only 2 observations, yielding a median salary of 1700000.0 INR.  
+  _Why this confidence: LLM interpretation of the observed statistics above; not an independent data point._
 
 ## Confidence and Limitations
 
-- MOCK TEST RUN: postings come from a synthetic fixture, NOT real market data.
 - Based only on postings returned by the Adzuna API for the executed queries; not the entire job market.
 - Outlook reflects demand-side posting evidence only, not candidate supply or applicant ratios.
 - Adzuna returns truncated description snippets, so skill frequencies are lower bounds.
+- Low sample size: 43 relevant postings vs target 50.
+- Only 2 postings had usable employer-disclosed salaries.
 
 ## Run Notes
 
@@ -91,42 +95,39 @@ _Directional assessment from demand-side job-posting evidence only; it does not 
 - Clarification: none needed (request judged clear)
 - Assumptions: none
 - Plan edited by user: False
-- Search broadening retries: 0
-- Queries executed (6): `bi analyst|bangalore|in|30`, `business data analyst|bangalore|in|30`, `data analyst|bangalore|in|30`, `data analytics analyst|bangalore|in|30`, `junior data analyst|bangalore|in|30`, `reporting analyst|bangalore|in|30`
-- Postings retrieved: 240; analysed: 186; batches: 1
-- Narrative source: template
+- Search broadening retries: 2
+- Queries executed (9): `bi analyst|bangalore|in|30`, `bi analyst|karnataka|in|120`, `business data analyst|bangalore|in|30`, `business data analyst|karnataka|in|120`, `data analyst|bangalore|in|30`, `data analyst|karnataka|in|120`, `junior data analyst|bangalore|in|60`, `mis analyst|bangalore|in|60`, `reporting analyst|bangalore|in|60`
+- Postings retrieved: 287; analysed: 43; batches: 1
+- Narrative source: llm
 - LLM fallbacks:
-  - assess_clarity: no LLM configured; used rule-based check
-  - plan_search: no LLM configured; used rule-based plan
-  - fetch_jobs: no LLM configured; executed plan queries directly
-  - generate_brief: no LLM configured; used template narrative
+  - generate_brief: LLM summary cited numbers not in FACTS; used template summary
 
 ## Sources
 
-186 postings; first 25 shown (full list in CSV/JSON).
+43 postings; first 25 shown (full list in CSV/JSON).
 
-- [Data Analyst - Operations](https://example.invalid/mock/data-analyst/0) - Mock Employer 06
-- [Data Analyst](https://example.invalid/mock/data-analyst/1) - Mock Employer 28
-- [Data Analyst](https://example.invalid/mock/data-analyst/2) - Mock Employer 05
-- [Data Analyst - Reporting](https://example.invalid/mock/data-analyst/3) - Mock Employer 10
-- [Data Analyst](https://example.invalid/mock/data-analyst/4) - Mock Employer 23
-- [Data Analyst](https://example.invalid/mock/data-analyst/5) - Mock Employer 30
-- [Data Analyst - Operations](https://example.invalid/mock/data-analyst/6) - Mock Employer 21
-- [Data Analyst](https://example.invalid/mock/data-analyst/7) - Mock Employer 21
-- [Data Analyst - Operations](https://example.invalid/mock/data-analyst/9) - Mock Employer 20
-- [Data Analyst](https://example.invalid/mock/data-analyst/10) - Mock Employer 13
-- [Data Analyst](https://example.invalid/mock/data-analyst/11) - Mock Employer 04
-- [Data Analyst - Reporting](https://example.invalid/mock/data-analyst/12) - Mock Employer 02
-- [Data Analyst](https://example.invalid/mock/data-analyst/13) - Mock Employer 26
-- [Data Analyst](https://example.invalid/mock/data-analyst/14) - Mock Employer 07
-- [Data Analyst - Analytics](https://example.invalid/mock/data-analyst/15) - Mock Employer 19
-- [Data Analyst](https://example.invalid/mock/data-analyst/17) - Mock Employer 11
-- [Data Analyst - Analytics](https://example.invalid/mock/data-analyst/18) - Mock Employer 03
-- [Data Analyst](https://example.invalid/mock/data-analyst/19) - Mock Employer 27
-- [Data Analyst - Analytics](https://example.invalid/mock/data-analyst/21) - Mock Employer 28
-- [Data Analyst](https://example.invalid/mock/data-analyst/22) - Mock Employer 16
-- [Data Analyst](https://example.invalid/mock/data-analyst/23) - Mock Employer 08
-- [Data Analyst - Analytics](https://example.invalid/mock/data-analyst/24) - Mock Employer 04
-- [Data Analyst](https://example.invalid/mock/data-analyst/26) - Mock Employer 02
-- [Data Analyst - Analytics](https://example.invalid/mock/data-analyst/27) - Mock Employer 29
-- [Data Analyst](https://example.invalid/mock/data-analyst/28) - Mock Employer 01
+- [Data Analyst](https://www.adzuna.in/details/5999173526?utm_medium=api&utm_source=32de327d) - HSBC
+- [Analyst, Data Management](https://www.adzuna.in/details/5999171090?utm_medium=api&utm_source=32de327d) - BlackRock
+- [GIS Analyst - Data Solutions](https://www.adzuna.in/details/5998119869?utm_medium=api&utm_source=32de327d) - Azira
+- [Senior Data Analyst](https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=32de327d) - Scripbox
+- [Data Analyst- MIS and Tableau specialist](https://www.adzuna.in/details/5997131553?utm_medium=api&utm_source=32de327d) - Citigroup
+- [Lead, Digital Governance and IT Data Analyst](https://www.adzuna.in/details/5996926719?utm_medium=api&utm_source=32de327d) - Schneider Electric
+- [Senior Data Analyst](https://www.adzuna.in/details/5996767200?utm_medium=api&utm_source=32de327d) - Smiths Detection
+- [Analyst, Data Management](https://www.adzuna.in/details/5996267978?utm_medium=api&utm_source=32de327d) - BlackRock
+- [Salesforce Data & Reporting Analyst](https://www.adzuna.in/details/5996255177?utm_medium=api&utm_source=32de327d) - Cushman & Wakefield
+- [Data Analyst II](https://www.adzuna.in/details/5996252513?utm_medium=api&utm_source=32de327d) - MiQ
+- [Clinical Data Analyst II](https://www.adzuna.in/details/5995667225?utm_medium=api&utm_source=32de327d) - Labcorp
+- [Data Analyst](https://www.adzuna.in/details/5995666089?utm_medium=api&utm_source=32de327d) - Danaher Corporation
+- [Senior Data Analyst](https://www.adzuna.in/details/5994548741?utm_medium=api&utm_source=32de327d) - 7-Eleven Global Solution Center – India
+- [ANALYST DATA & INSIGHTS](https://www.adzuna.in/details/5994272064?utm_medium=api&utm_source=32de327d) - TE Connectivity
+- [Data Operation Analyst](https://www.adzuna.in/details/5993596793?utm_medium=api&utm_source=32de327d) - Acme Services Private Limited
+- [Data Analyst-IDI-CSR COE](https://www.adzuna.in/details/5993508417?utm_medium=api&utm_source=32de327d) - Sattva Consulting
+- [Senior Data Analyst, Ingredients (6 Months Fixed Contract)](https://www.adzuna.in/details/5993356835?utm_medium=api&utm_source=32de327d) - Euromonitor
+- [Risk Reporting & Solutions Analyst](https://www.adzuna.in/details/5989790458?utm_medium=api&utm_source=32de327d) - Finastra Technology
+- [BI/Data Analyst - Power Platform](https://www.adzuna.in/details/5988869388?utm_medium=api&utm_source=32de327d) - Eurofins GSC IT DC
+- [Senior Analyst, BI](https://www.adzuna.in/details/5984060008?utm_medium=api&utm_source=32de327d) - Stagwell Global LLC
+- [BI Analyst](https://www.adzuna.in/details/5981754922?utm_medium=api&utm_source=32de327d) - Victoria’s Secret & Co.
+- [Accounting and Reporting Analyst ( General Accounting)](https://www.adzuna.in/land/ad/6000056759?se=nLpX_O318RG4zv5KZxeD7A&utm_medium=api&utm_source=32de327d&v=7102B6DA078A482660C071FD6BAB24368EF27D1E) - ABB
+- [Accounting & Reporting Analyst-Payable](https://www.adzuna.in/details/5998145301?utm_medium=api&utm_source=32de327d) - ABB
+- [PWM Operations - Reporting and Comms – Analyst - Bengaluru](https://www.adzuna.in/details/5998102858?utm_medium=api&utm_source=32de327d) - Goldman Sachs
+- [Accounting & Reporting Analyst](https://www.adzuna.in/details/5996264999?utm_medium=api&utm_source=32de327d) - ABB

@@ -1,294 +1,276 @@
 {
   "role": "Data Analyst",
   "location": "Bangalore, India",
-  "summary": "186 relevant postings from 30 employers were analysed for Data Analyst in Bangalore, India; employer-disclosed median pay is INR 6.9 L per year (n=104). Most requested: Power BI, Excel, Python. Directional outlook: Competitive.",
+  "summary": "43 relevant postings from 34 employers were analysed for Data Analyst in Bangalore, India; employer-disclosed median pay is INR 17.0 L per year (n=2). Most requested: Stakeholder Management, ETL, SQL. Directional outlook: Competitive.",
   "demand": {
-    "relevant_postings": 186,
-    "raw_postings_retrieved": 240,
-    "unique_employers": 30,
+    "relevant_postings": 43,
+    "raw_postings_retrieved": 287,
+    "unique_employers": 34,
     "top_employers": [
       {
-        "employer": "Mock Employer 10",
-        "postings": 9
+        "employer": "ABB",
+        "postings": 4
       },
       {
-        "employer": "Mock Employer 23",
-        "postings": 9
+        "employer": "BlackRock",
+        "postings": 2
       },
       {
-        "employer": "Mock Employer 02",
-        "postings": 8
+        "employer": "Eurofins GSC IT DC",
+        "postings": 2
       },
       {
-        "employer": "Mock Employer 05",
-        "postings": 8
+        "employer": "Johnson and Johnson",
+        "postings": 2
       },
       {
-        "employer": "Mock Employer 07",
-        "postings": 8
+        "employer": "Johnson & Johnson",
+        "postings": 2
       },
       {
-        "employer": "Mock Employer 08",
-        "postings": 8
+        "employer": "Labcorp",
+        "postings": 2
       },
       {
-        "employer": "Mock Employer 12",
-        "postings": 8
+        "employer": "TE Connectivity",
+        "postings": 2
       },
       {
-        "employer": "Mock Employer 13",
-        "postings": 8
+        "employer": "7-Eleven Global Solution Center – India",
+        "postings": 1
       },
       {
-        "employer": "Mock Employer 19",
-        "postings": 8
+        "employer": "Acme Services Private Limited",
+        "postings": 1
       },
       {
-        "employer": "Mock Employer 21",
-        "postings": 8
+        "employer": "ascendion",
+        "postings": 1
       }
     ],
     "recency": {
-      "0-7 days": 32,
-      "8-14 days": 33,
-      "15-30 days": 72,
-      "31+ days": 49
+      "0-7 days": 37,
+      "8-14 days": 3,
+      "15-30 days": 2,
+      "31+ days": 1
     },
     "seniority_distribution": {
-      "unspecified": 156,
-      "junior": 30
+      "unspecified": 29,
+      "senior": 13,
+      "junior": 1
     },
-    "employer_concentration_top5_pct": 22.6,
-    "confidence": "High"
+    "employer_concentration_top5_pct": 27.9,
+    "confidence": "Medium"
   },
   "compensation": {
     "currency": "INR",
     "salary_period": "annual",
-    "minimum_salary": 301610.0,
-    "maximum_salary": 1190659.0,
-    "median_salary": 693424.25,
-    "percentile_25": 503233.625,
-    "percentile_75": 859584.5,
-    "salary_disclosure_percentage": 55.9,
-    "sample_size": 104,
+    "minimum_salary": 1100000.0,
+    "maximum_salary": 2000000.0,
+    "median_salary": 1700000.0,
+    "percentile_25": 1575000.0,
+    "percentile_75": 1825000.0,
+    "salary_disclosure_percentage": 4.7,
+    "sample_size": 2,
     "excluded_salary_count": 0,
-    "predicted_salary_count": 18,
-    "by_employer": [
-      {
-        "employer": "Mock Employer 12",
-        "median": 633579.0,
-        "n": 6
-      },
-      {
-        "employer": "Mock Employer 13",
-        "median": 893282.5,
-        "n": 6
-      },
-      {
-        "employer": "Mock Employer 10",
-        "median": 873240.0,
-        "n": 5
-      },
-      {
-        "employer": "Mock Employer 07",
-        "median": 690326.0,
-        "n": 5
-      },
-      {
-        "employer": "Mock Employer 06",
-        "median": 646901.5,
-        "n": 4
-      },
-      {
-        "employer": "Mock Employer 05",
-        "median": 588061.75,
-        "n": 4
-      },
-      {
-        "employer": "Mock Employer 23",
-        "median": 542584.5,
-        "n": 4
-      },
-      {
-        "employer": "Mock Employer 30",
-        "median": 700919.0,
-        "n": 4
-      }
-    ],
+    "predicted_salary_count": 0,
+    "by_employer": [],
     "notes": [
-      "18 postings carried Adzuna-estimated salaries; excluded as not employer-disclosed.",
-      "Pay period inferred from magnitude for 104 of 104 salaries (no explicit period in text)."
+      "Pay period inferred from magnitude for 2 of 2 salaries (no explicit period in text)."
     ],
-    "confidence": "Medium"
+    "confidence": "Low"
   },
   "skills": [
     {
-      "name": "Power BI",
-      "posting_count": 115,
-      "percentage": 61.8,
-      "confidence": "Medium",
-      "variants_seen": [
-        "Power BI",
-        "PowerBI"
-      ]
-    },
-    {
-      "name": "Excel",
-      "posting_count": 105,
-      "percentage": 56.5,
-      "confidence": "Medium",
-      "variants_seen": [
-        "Excel",
-        "MS Excel"
-      ]
-    },
-    {
-      "name": "Python",
-      "posting_count": 69,
-      "percentage": 37.1,
-      "confidence": "Medium",
-      "variants_seen": [
-        "Python"
-      ]
-    },
-    {
-      "name": "Tableau",
-      "posting_count": 66,
-      "percentage": 35.5,
-      "confidence": "Medium",
-      "variants_seen": [
-        "Tableau"
-      ]
-    },
-    {
-      "name": "Data Visualization",
-      "posting_count": 64,
-      "percentage": 34.4,
-      "confidence": "Medium",
-      "variants_seen": [
-        "dashboards"
-      ]
-    },
-    {
-      "name": "PostgreSQL",
-      "posting_count": 63,
-      "percentage": 33.9,
-      "confidence": "Medium",
-      "variants_seen": [
-        "Postgres"
-      ]
-    },
-    {
       "name": "Stakeholder Management",
-      "posting_count": 62,
-      "percentage": 33.3,
-      "confidence": "Medium",
+      "posting_count": 4,
+      "percentage": 9.3,
+      "confidence": "Low",
       "variants_seen": [
         "stakeholders"
       ]
     },
     {
-      "name": "Statistics",
-      "posting_count": 62,
-      "percentage": 33.3,
-      "confidence": "Medium",
+      "name": "ETL",
+      "posting_count": 3,
+      "percentage": 7.0,
+      "confidence": "Low",
       "variants_seen": [
-        "statistics"
+        "ELT",
+        "ETL",
+        "data pipelines"
       ]
     },
     {
       "name": "SQL",
-      "posting_count": 55,
-      "percentage": 29.6,
-      "confidence": "Medium",
+      "posting_count": 3,
+      "percentage": 7.0,
+      "confidence": "Low",
       "variants_seen": [
         "SQL"
       ]
     },
     {
-      "name": "Communication",
-      "posting_count": 54,
-      "percentage": 29.0,
-      "confidence": "Medium",
+      "name": "Data Visualization",
+      "posting_count": 2,
+      "percentage": 4.7,
+      "confidence": "Low",
       "variants_seen": [
-        "communication",
-        "communication skills"
+        "dashboards"
+      ]
+    },
+    {
+      "name": "Python",
+      "posting_count": 2,
+      "percentage": 4.7,
+      "confidence": "Low",
+      "variants_seen": [
+        "Python"
+      ]
+    },
+    {
+      "name": "AWS",
+      "posting_count": 1,
+      "percentage": 2.3,
+      "confidence": "Low",
+      "variants_seen": [
+        "AWS"
+      ]
+    },
+    {
+      "name": "Power BI",
+      "posting_count": 1,
+      "percentage": 2.3,
+      "confidence": "Low",
+      "variants_seen": [
+        "Power BI"
+      ]
+    },
+    {
+      "name": "Salesforce",
+      "posting_count": 1,
+      "percentage": 2.3,
+      "confidence": "Low",
+      "variants_seen": [
+        "Salesforce"
+      ]
+    },
+    {
+      "name": "Spark",
+      "posting_count": 1,
+      "percentage": 2.3,
+      "confidence": "Low",
+      "variants_seen": [
+        "PySpark"
+      ]
+    },
+    {
+      "name": "Tableau",
+      "posting_count": 1,
+      "percentage": 2.3,
+      "confidence": "Low",
+      "variants_seen": [
+        "Tableau"
       ]
     }
   ],
   "insights": [
     {
       "title": "Demand volume",
-      "finding": "186 relevant postings after deduplication and filtering (240 raw results retrieved).",
-      "confidence": "High",
-      "postings_count": 186,
-      "reasoning": "n=186 (>= 50), coverage 100% (>= 60%), consistent evidence",
+      "finding": "43 relevant postings after deduplication and filtering (287 raw results retrieved).",
+      "confidence": "Medium",
+      "postings_count": 43,
+      "reasoning": "n=43, below 50 for High",
       "source": "observed"
     },
     {
       "title": "Hiring employers",
-      "finding": "30 named employers; top hirer Mock Employer 10 with 9 postings; top-5 employers hold 22.6% of postings.",
-      "confidence": "High",
-      "postings_count": 186,
-      "reasoning": "n=186 (>= 50), coverage 100% (>= 60%), consistent evidence",
+      "finding": "34 named employers; top hirer ABB with 4 postings; top-5 employers hold 27.9% of postings.",
+      "confidence": "Medium",
+      "postings_count": 43,
+      "reasoning": "n=43, below 50 for High",
       "source": "observed"
     },
     {
       "title": "Posting recency",
-      "finding": "32 of 186 postings (17%) were posted in the last 7 days.",
-      "confidence": "High",
-      "postings_count": 186,
-      "reasoning": "n=186 (>= 50), coverage 100% (>= 60%), consistent evidence",
+      "finding": "37 of 43 postings (86%) were posted in the last 7 days.",
+      "confidence": "Medium",
+      "postings_count": 43,
+      "reasoning": "n=43, below 50 for High",
       "source": "observed"
     },
     {
       "title": "Compensation",
-      "finding": "Median INR 6.9 L/year; middle 50% INR 5.0 L-INR 8.6 L; 55.9% of postings disclose pay.",
-      "confidence": "Medium",
-      "postings_count": 104,
-      "reasoning": "n=104, coverage 56% below 60%",
+      "finding": "Median INR 17.0 L/year; middle 50% INR 15.8 L-INR 18.2 L; 4.7% of postings disclose pay.",
+      "confidence": "Low",
+      "postings_count": 2,
+      "reasoning": "n=2 (< 20), coverage 5%; treat as indicative only",
       "source": "observed"
     },
     {
       "title": "Most requested skills",
-      "finding": "Top skills: Power BI (61.8%), Excel (56.5%), Python (37.1%).",
-      "confidence": "Medium",
-      "postings_count": 186,
+      "finding": "Top skills: Stakeholder Management (9.3%), ETL (7.0%), SQL (7.0%).",
+      "confidence": "Low",
+      "postings_count": 43,
       "reasoning": "Counted once per posting via a fixed normalisation dictionary; API descriptions are truncated snippets, so frequencies are lower bounds (confidence capped at Medium).",
       "source": "observed"
+    },
+    {
+      "title": "Recency of Postings",
+      "finding": "37 postings were made in the 0-7 days window and 3 in the 8-14 days window, showing rapid recent activity.",
+      "confidence": "Medium",
+      "postings_count": 43,
+      "reasoning": "LLM interpretation of the observed statistics above; not an independent data point.",
+      "source": "llm_interpretation"
+    },
+    {
+      "title": "Top Employers",
+      "finding": "ABB leads the hiring activity with 4 postings among the 34 unique employers.",
+      "confidence": "Medium",
+      "postings_count": 43,
+      "reasoning": "LLM interpretation of the observed statistics above; not an independent data point.",
+      "source": "llm_interpretation"
+    },
+    {
+      "title": "Salary Data",
+      "finding": "Salary disclosure is sparse with only 2 observations, yielding a median salary of 1700000.0 INR.",
+      "confidence": "Medium",
+      "postings_count": 43,
+      "reasoning": "LLM interpretation of the observed statistics above; not an independent data point.",
+      "source": "llm_interpretation"
     }
   ],
   "recommendations": {
-    "suggested_job_title": "Junior Data Analyst",
-    "recommended_salary_min": 500000.0,
-    "recommended_salary_max": 860000.0,
+    "suggested_job_title": "Data Analyst",
+    "recommended_salary_min": null,
+    "recommended_salary_max": null,
     "currency": "INR",
     "salary_period": "annual",
     "priority_skills": [
-      "Power BI",
-      "Excel",
-      "Python",
-      "Tableau",
-      "Data Visualization"
+      "Stakeholder Management",
+      "ETL",
+      "SQL",
+      "Data Visualization",
+      "Python"
     ],
-    "reasoning": "Title mirrors the most common planned title; salary band is the observed P25-P75; skills are the most frequent in the retrieved postings. Middle 50% (P25-P75) of 104 employer-disclosed salaries, rounded; positions the offer at market without overpaying."
+    "reasoning": "The suggested title aligns with the primary role evaluated, leveraging core required skills like Stakeholder Management and SQL that appeared frequently in the facts. Fewer than 5 usable salary observations; no salary band recommended."
   },
   "hiring_outlook": {
     "label": "Competitive",
-    "explanation": "186 relevant postings from 30 employers, 35% posted in the last 14 days, ~3.8 tracked skills per posting (score 4/6).",
+    "explanation": "43 relevant postings from 34 employers, 93% posted in the last 14 days, ~0.4 tracked skills per posting (score 4/6).",
     "confidence": "Medium",
     "signals": {
-      "relevant_postings": 186,
+      "relevant_postings": 43,
       "target_postings": 50,
-      "unique_employers": 30,
-      "share_last_14_days": 0.349,
-      "avg_skills_per_posting": 3.84,
+      "unique_employers": 34,
+      "share_last_14_days": 0.93,
+      "avg_skills_per_posting": 0.44,
       "score": 4
     },
     "caveat": "Directional assessment from demand-side job-posting evidence only; it does not measure candidate supply or applicant-to-job ratios."
   },
   "run_notes": {
-    "thread_id": "scout-adff858ecbe9",
+    "thread_id": "scout-9cba193cbaa9",
     "original_request": {
       "role": "Data Analyst",
       "location": "Bangalore, India",
@@ -310,1183 +292,347 @@
     "search_plan": {
       "primary_title": "Data Analyst",
       "alternative_titles": [
-        "Junior Data Analyst",
         "Business Data Analyst",
         "BI Analyst",
         "Reporting Analyst",
-        "Data Analytics Analyst"
+        "Junior Data Analyst",
+        "MIS Analyst",
+        "Data Insight Analyst",
+        "Insight Analyst",
+        "Quantitative Analyst"
       ],
-      "location": "Bangalore",
+      "location": "Karnataka",
       "country": "in",
-      "geographic_scope": "city",
-      "seniority_filter": "Entry-level / Junior",
+      "geographic_scope": "region",
+      "seniority_filter": null,
       "work_mode_filter": null,
       "employment_type_filter": null,
-      "max_days_old": 30,
+      "max_days_old": 120,
       "target_postings": 50,
-      "keywords": [],
-      "rationale": "Rule-based plan (LLM unavailable): role as stated plus known title variants."
+      "keywords": [
+        "SQL",
+        "Excel",
+        "Tableau",
+        "Power BI",
+        "Python",
+        "Data Visualization"
+      ],
+      "rationale": "This plan targets entry-level Data Analyst roles in Bangalore using closely related job titles and core analytics skills to capture a robust set of relevant junior listings."
     },
     "plan_edited_by_user": false,
-    "broaden_retries": 0,
+    "broaden_retries": 2,
     "queries_executed": [
       "bi analyst|bangalore|in|30",
+      "bi analyst|karnataka|in|120",
       "business data analyst|bangalore|in|30",
+      "business data analyst|karnataka|in|120",
       "data analyst|bangalore|in|30",
-      "data analytics analyst|bangalore|in|30",
-      "junior data analyst|bangalore|in|30",
-      "reporting analyst|bangalore|in|30"
+      "data analyst|karnataka|in|120",
+      "junior data analyst|bangalore|in|60",
+      "mis analyst|bangalore|in|60",
+      "reporting analyst|bangalore|in|60"
     ],
-    "postings_retrieved": 240,
-    "postings_analysed": 186,
+    "postings_retrieved": 287,
+    "postings_analysed": 43,
     "batches": 1,
     "api_errors": [],
     "llm_fallbacks": [
-      "assess_clarity: no LLM configured; used rule-based check",
-      "plan_search: no LLM configured; used rule-based plan",
-      "fetch_jobs: no LLM configured; executed plan queries directly",
-      "generate_brief: no LLM configured; used template narrative"
+      "generate_brief: LLM summary cited numbers not in FACTS; used template summary"
     ],
-    "narrative_source": "template",
-    "data_source": "mock_fixture",
+    "narrative_source": "llm",
+    "data_source": "adzuna_live",
     "limitations": [
-      "MOCK TEST RUN: postings come from a synthetic fixture, NOT real market data.",
       "Based only on postings returned by the Adzuna API for the executed queries; not the entire job market.",
       "Outlook reflects demand-side posting evidence only, not candidate supply or applicant ratios.",
-      "Adzuna returns truncated description snippets, so skill frequencies are lower bounds."
+      "Adzuna returns truncated description snippets, so skill frequencies are lower bounds.",
+      "Low sample size: 43 relevant postings vs target 50.",
+      "Only 2 postings had usable employer-disclosed salaries."
     ],
     "log": [
       "intake: Data Analyst @ Bangalore, India",
       "assess_clarity: clear (round 0)",
-      "plan_search: 6 titles, country=in, where='Bangalore'",
+      "plan: dropped unrelated title variants ['Data Analytics Specialist']",
+      "plan_search: 4 titles, country=in, where='Bangalore'",
       "approve_plan: approved as proposed",
-      "fetch_jobs: 6 tool call(s), 240 postings (plan-directed)",
-      "fetch_jobs: queries ['bi analyst|bangalore|in|30', 'business data analyst|bangalore|in|30', 'data analyst|bangalore|in|30', 'data analytics analyst|bangalore|in|30', 'junior data analyst|bangalore|in|30', 'reporting analyst|bangalore|in|30']",
-      "dedupe_filter: 240 raw -> 186 unique (54 duplicates) -> 186 relevant (dropped {'title_mismatch': 0, 'seniority_mismatch': 0})",
-      "check_results: 186/50 relevant postings, retries=0 -> sufficient",
-      "prepare_analysis: 186 postings -> 1 batch(es) of <= 200",
-      "analyze_batch[0]: 186 postings, 104 salary observations",
+      "fetch_jobs: 3 tool call(s), 100 postings (model-directed)",
+      "fetch_jobs: queries ['bi analyst|bangalore|in|30', 'business data analyst|bangalore|in|30', 'data analyst|bangalore|in|30']",
+      "dedupe_filter: 100 raw -> 77 unique (23 duplicates) -> 15 relevant (dropped {'title_mismatch': 56, 'seniority_mismatch': 6})",
+      "check_results: 15/50 relevant postings, retries=0 -> insufficient",
+      "broaden_search: retry 1: +titles ['Junior Data Analyst', 'MIS Analyst', 'Data Insight Analyst']; max_days_old -> 60",
+      "fetch_jobs: 3 tool call(s), 37 postings (model-directed)",
+      "fetch_jobs: queries ['junior data analyst|bangalore|in|60', 'mis analyst|bangalore|in|60', 'reporting analyst|bangalore|in|60']",
+      "dedupe_filter: 137 raw -> 106 unique (31 duplicates) -> 23 relevant (dropped {'title_mismatch': 73, 'seniority_mismatch': 10})",
+      "check_results: 23/50 relevant postings, retries=1 -> insufficient",
+      "broaden_search: retry 2: +titles ['Insight Analyst', 'Quantitative Analyst']; max_days_old -> 120; relaxed seniority filter 'junior'; location 'Bangalore' -> 'Karnataka'",
+      "fetch_jobs: 3 tool call(s), 150 postings (model-directed)",
+      "fetch_jobs: queries ['bi analyst|karnataka|in|120', 'business data analyst|karnataka|in|120', 'data analyst|karnataka|in|120']",
+      "dedupe_filter: 287 raw -> 142 unique (145 duplicates) -> 43 relevant (dropped {'title_mismatch': 99, 'seniority_mismatch': 0})",
+      "check_results: 43/50 relevant postings, retries=2 -> exhausted",
+      "prepare_analysis: 43 postings -> 1 batch(es) of <= 200",
+      "analyze_batch[0]: 43 postings, 2 salary observations",
       "merge_analysis: merged 1 batch(es); outlook Competitive",
-      "generate_brief: validated MarketBrief (template narrative)"
+      "generate_brief: validated MarketBrief (llm narrative)"
     ]
   },
   "sources": [
     {
-      "title": "Data Analyst - Operations",
-      "company": "Mock Employer 06",
-      "url": "https://example.invalid/mock/data-analyst/0",
+      "title": "Data Analyst",
+      "company": "HSBC",
+      "url": "https://www.adzuna.in/details/5999173526?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Analyst, Data Management",
+      "company": "BlackRock",
+      "url": "https://www.adzuna.in/details/5999171090?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "GIS Analyst - Data Solutions",
+      "company": "Azira",
+      "url": "https://www.adzuna.in/details/5998119869?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Data Analyst",
+      "company": "Scripbox",
+      "url": "https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Data Analyst- MIS and Tableau specialist",
+      "company": "Citigroup",
+      "url": "https://www.adzuna.in/details/5997131553?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Lead, Digital Governance and IT Data Analyst",
+      "company": "Schneider Electric",
+      "url": "https://www.adzuna.in/details/5996926719?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Data Analyst",
+      "company": "Smiths Detection",
+      "url": "https://www.adzuna.in/details/5996767200?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Analyst, Data Management",
+      "company": "BlackRock",
+      "url": "https://www.adzuna.in/details/5996267978?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Salesforce Data & Reporting Analyst",
+      "company": "Cushman & Wakefield",
+      "url": "https://www.adzuna.in/details/5996255177?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Data Analyst II",
+      "company": "MiQ",
+      "url": "https://www.adzuna.in/details/5996252513?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Clinical Data Analyst II",
+      "company": "Labcorp",
+      "url": "https://www.adzuna.in/details/5995667225?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
       "title": "Data Analyst",
-      "company": "Mock Employer 28",
-      "url": "https://example.invalid/mock/data-analyst/1",
+      "company": "Danaher Corporation",
+      "url": "https://www.adzuna.in/details/5995666089?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
-      "title": "Data Analyst",
-      "company": "Mock Employer 05",
-      "url": "https://example.invalid/mock/data-analyst/2",
+      "title": "Senior Data Analyst",
+      "company": "7-Eleven Global Solution Center – India",
+      "url": "https://www.adzuna.in/details/5994548741?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
-      "title": "Data Analyst - Reporting",
-      "company": "Mock Employer 10",
-      "url": "https://example.invalid/mock/data-analyst/3",
+      "title": "ANALYST DATA & INSIGHTS",
+      "company": "TE Connectivity",
+      "url": "https://www.adzuna.in/details/5994272064?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
-      "title": "Data Analyst",
-      "company": "Mock Employer 23",
-      "url": "https://example.invalid/mock/data-analyst/4",
+      "title": "Data Operation Analyst",
+      "company": "Acme Services Private Limited",
+      "url": "https://www.adzuna.in/details/5993596793?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
-      "title": "Data Analyst",
-      "company": "Mock Employer 30",
-      "url": "https://example.invalid/mock/data-analyst/5",
+      "title": "Data Analyst-IDI-CSR COE",
+      "company": "Sattva Consulting",
+      "url": "https://www.adzuna.in/details/5993508417?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
-      "title": "Data Analyst - Operations",
-      "company": "Mock Employer 21",
-      "url": "https://example.invalid/mock/data-analyst/6",
+      "title": "Senior Data Analyst, Ingredients (6 Months Fixed Contract)",
+      "company": "Euromonitor",
+      "url": "https://www.adzuna.in/details/5993356835?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
-      "title": "Data Analyst",
-      "company": "Mock Employer 21",
-      "url": "https://example.invalid/mock/data-analyst/7",
+      "title": "Risk Reporting & Solutions Analyst",
+      "company": "Finastra Technology",
+      "url": "https://www.adzuna.in/details/5989790458?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
-      "title": "Data Analyst - Operations",
-      "company": "Mock Employer 20",
-      "url": "https://example.invalid/mock/data-analyst/9",
+      "title": "BI/Data Analyst - Power Platform",
+      "company": "Eurofins GSC IT DC",
+      "url": "https://www.adzuna.in/details/5988869388?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
-      "title": "Data Analyst",
-      "company": "Mock Employer 13",
-      "url": "https://example.invalid/mock/data-analyst/10",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Mock Employer 04",
-      "url": "https://example.invalid/mock/data-analyst/11",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst - Reporting",
-      "company": "Mock Employer 02",
-      "url": "https://example.invalid/mock/data-analyst/12",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Mock Employer 26",
-      "url": "https://example.invalid/mock/data-analyst/13",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Mock Employer 07",
-      "url": "https://example.invalid/mock/data-analyst/14",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst - Analytics",
-      "company": "Mock Employer 19",
-      "url": "https://example.invalid/mock/data-analyst/15",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Mock Employer 11",
-      "url": "https://example.invalid/mock/data-analyst/17",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst - Analytics",
-      "company": "Mock Employer 03",
-      "url": "https://example.invalid/mock/data-analyst/18",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Mock Employer 27",
-      "url": "https://example.invalid/mock/data-analyst/19",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst - Analytics",
-      "company": "Mock Employer 28",
-      "url": "https://example.invalid/mock/data-analyst/21",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Mock Employer 16",
-      "url": "https://example.invalid/mock/data-analyst/22",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Mock Employer 08",
-      "url": "https://example.invalid/mock/data-analyst/23",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst - Analytics",
-      "company": "Mock Employer 04",
-      "url": "https://example.invalid/mock/data-analyst/24",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Mock Employer 02",
-      "url": "https://example.invalid/mock/data-analyst/26",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst - Analytics",
-      "company": "Mock Employer 29",
-      "url": "https://example.invalid/mock/data-analyst/27",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Mock Employer 01",
-      "url": "https://example.invalid/mock/data-analyst/28",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Mock Employer 10",
-      "url": "https://example.invalid/mock/data-analyst/29",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst - Operations",
-      "company": "Mock Employer 23",
-      "url": "https://example.invalid/mock/data-analyst/30",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Mock Employer 18",
-      "url": "https://example.invalid/mock/data-analyst/31",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Mock Employer 15",
-      "url": "https://example.invalid/mock/data-analyst/35",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst - Reporting",
-      "company": "Mock Employer 26",
-      "url": "https://example.invalid/mock/data-analyst/36",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Mock Employer 22",
-      "url": "https://example.invalid/mock/data-analyst/37",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Mock Employer 19",
-      "url": "https://example.invalid/mock/data-analyst/38",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analyst - Analytics",
-      "company": "Mock Employer 06",
-      "url": "https://example.invalid/mock/data-analyst/39",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst - Reporting",
-      "company": "Mock Employer 12",
-      "url": "https://example.invalid/mock/junior-data-analyst/0",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 05",
-      "url": "https://example.invalid/mock/junior-data-analyst/1",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 24",
-      "url": "https://example.invalid/mock/junior-data-analyst/2",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst - Analytics",
-      "company": "Mock Employer 05",
-      "url": "https://example.invalid/mock/junior-data-analyst/3",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 08",
-      "url": "https://example.invalid/mock/junior-data-analyst/4",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 03",
-      "url": "https://example.invalid/mock/junior-data-analyst/5",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst - Reporting",
-      "company": "Mock Employer 06",
-      "url": "https://example.invalid/mock/junior-data-analyst/6",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 25",
-      "url": "https://example.invalid/mock/junior-data-analyst/7",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 19",
-      "url": "https://example.invalid/mock/junior-data-analyst/8",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst - Operations",
-      "company": "Mock Employer 25",
-      "url": "https://example.invalid/mock/junior-data-analyst/9",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 07",
-      "url": "https://example.invalid/mock/junior-data-analyst/10",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 29",
-      "url": "https://example.invalid/mock/junior-data-analyst/11",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst - Analytics",
-      "company": "Mock Employer 16",
-      "url": "https://example.invalid/mock/junior-data-analyst/12",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 21",
-      "url": "https://example.invalid/mock/junior-data-analyst/13",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst - Analytics",
-      "company": "Mock Employer 06",
-      "url": "https://example.invalid/mock/junior-data-analyst/15",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 02",
-      "url": "https://example.invalid/mock/junior-data-analyst/17",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst - Operations",
-      "company": "Mock Employer 05",
-      "url": "https://example.invalid/mock/junior-data-analyst/18",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 16",
-      "url": "https://example.invalid/mock/junior-data-analyst/19",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 27",
-      "url": "https://example.invalid/mock/junior-data-analyst/20",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst - Reporting",
-      "company": "Mock Employer 20",
-      "url": "https://example.invalid/mock/junior-data-analyst/21",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 13",
-      "url": "https://example.invalid/mock/junior-data-analyst/22",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst - Analytics",
-      "company": "Mock Employer 19",
-      "url": "https://example.invalid/mock/junior-data-analyst/24",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 11",
-      "url": "https://example.invalid/mock/junior-data-analyst/26",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst - Reporting",
-      "company": "Mock Employer 15",
-      "url": "https://example.invalid/mock/junior-data-analyst/27",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 12",
-      "url": "https://example.invalid/mock/junior-data-analyst/29",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst - Operations",
-      "company": "Mock Employer 13",
-      "url": "https://example.invalid/mock/junior-data-analyst/30",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 09",
-      "url": "https://example.invalid/mock/junior-data-analyst/32",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst",
-      "company": "Mock Employer 17",
-      "url": "https://example.invalid/mock/junior-data-analyst/34",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst - Operations",
-      "company": "Mock Employer 10",
-      "url": "https://example.invalid/mock/junior-data-analyst/36",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Analyst - Analytics",
-      "company": "Mock Employer 25",
-      "url": "https://example.invalid/mock/junior-data-analyst/39",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst - Analytics",
-      "company": "Mock Employer 25",
-      "url": "https://example.invalid/mock/business-data-analyst/0",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 24",
-      "url": "https://example.invalid/mock/business-data-analyst/1",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 05",
-      "url": "https://example.invalid/mock/business-data-analyst/2",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst - Analytics",
-      "company": "Mock Employer 18",
-      "url": "https://example.invalid/mock/business-data-analyst/3",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 15",
-      "url": "https://example.invalid/mock/business-data-analyst/4",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 02",
-      "url": "https://example.invalid/mock/business-data-analyst/5",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 06",
-      "url": "https://example.invalid/mock/business-data-analyst/7",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 16",
-      "url": "https://example.invalid/mock/business-data-analyst/8",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst - Reporting",
-      "company": "Mock Employer 17",
-      "url": "https://example.invalid/mock/business-data-analyst/9",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 28",
-      "url": "https://example.invalid/mock/business-data-analyst/10",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 08",
-      "url": "https://example.invalid/mock/business-data-analyst/11",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst - Operations",
-      "company": "Mock Employer 30",
-      "url": "https://example.invalid/mock/business-data-analyst/12",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 11",
-      "url": "https://example.invalid/mock/business-data-analyst/13",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst - Analytics",
-      "company": "Mock Employer 29",
-      "url": "https://example.invalid/mock/business-data-analyst/15",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 07",
-      "url": "https://example.invalid/mock/business-data-analyst/16",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst - Operations",
-      "company": "Mock Employer 21",
-      "url": "https://example.invalid/mock/business-data-analyst/18",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 29",
-      "url": "https://example.invalid/mock/business-data-analyst/20",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst - Analytics",
-      "company": "Mock Employer 12",
-      "url": "https://example.invalid/mock/business-data-analyst/21",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 01",
-      "url": "https://example.invalid/mock/business-data-analyst/22",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst - Reporting",
-      "company": "Mock Employer 25",
-      "url": "https://example.invalid/mock/business-data-analyst/24",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 12",
-      "url": "https://example.invalid/mock/business-data-analyst/26",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst - Analytics",
-      "company": "Mock Employer 10",
-      "url": "https://example.invalid/mock/business-data-analyst/27",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 10",
-      "url": "https://example.invalid/mock/business-data-analyst/28",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst - Reporting",
-      "company": "Mock Employer 11",
-      "url": "https://example.invalid/mock/business-data-analyst/30",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst - Operations",
-      "company": "Mock Employer 29",
-      "url": "https://example.invalid/mock/business-data-analyst/33",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 13",
-      "url": "https://example.invalid/mock/business-data-analyst/35",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst - Reporting",
-      "company": "Mock Employer 23",
-      "url": "https://example.invalid/mock/business-data-analyst/36",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 04",
-      "url": "https://example.invalid/mock/business-data-analyst/37",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst",
-      "company": "Mock Employer 19",
-      "url": "https://example.invalid/mock/business-data-analyst/38",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Business Data Analyst - Analytics",
-      "company": "Mock Employer 09",
-      "url": "https://example.invalid/mock/business-data-analyst/39",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst - Operations",
-      "company": "Mock Employer 19",
-      "url": "https://example.invalid/mock/bi-analyst/0",
+      "title": "Senior Analyst, BI",
+      "company": "Stagwell Global LLC",
+      "url": "https://www.adzuna.in/details/5984060008?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
       "title": "BI Analyst",
-      "company": "Mock Employer 13",
-      "url": "https://example.invalid/mock/bi-analyst/1",
+      "company": "Victoria’s Secret & Co.",
+      "url": "https://www.adzuna.in/details/5981754922?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Accounting and Reporting Analyst ( General Accounting)",
+      "company": "ABB",
+      "url": "https://www.adzuna.in/land/ad/6000056759?se=nLpX_O318RG4zv5KZxeD7A&utm_medium=api&utm_source=32de327d&v=7102B6DA078A482660C071FD6BAB24368EF27D1E",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Accounting & Reporting Analyst-Payable",
+      "company": "ABB",
+      "url": "https://www.adzuna.in/details/5998145301?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "PWM Operations - Reporting and Comms – Analyst - Bengaluru",
+      "company": "Goldman Sachs",
+      "url": "https://www.adzuna.in/details/5998102858?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Accounting & Reporting Analyst",
+      "company": "ABB",
+      "url": "https://www.adzuna.in/details/5996264999?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Trade & Transaction Reporting Analyst",
+      "company": "Natwest Group",
+      "url": "https://www.adzuna.in/details/5994798242?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Accounting & Reporting Analyst - Accounts Payable_17-7",
+      "company": "ABB",
+      "url": "https://www.adzuna.in/details/5992564865?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Analyst Planview Platform Data & Reporting",
+      "company": "Magna International, Inc",
+      "url": "https://www.adzuna.in/details/5992075787?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "External Reporting Controller - Analyst",
+      "company": "JPMorganChase",
+      "url": "https://www.adzuna.in/details/5991324644?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Analyst, Reporting & Analytics",
+      "company": "Johnson and Johnson",
+      "url": "https://www.adzuna.in/details/5990446844?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Analyst, Reporting & Analytics",
+      "company": "Johnson & Johnson",
+      "url": "https://www.adzuna.in/details/5989799311?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Analyst, Reporting & Analytics",
+      "company": "J&J Family of Companies",
+      "url": "https://www.adzuna.in/details/5989225268?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Data Analyst II",
+      "company": "RELX INC",
+      "url": "https://www.adzuna.in/details/5930114568?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Intern - Associate Data Analyst",
+      "company": "Labcorp",
+      "url": "https://www.adzuna.in/details/5992087736?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Data Analyst- Finance",
+      "company": "Paytm",
+      "url": "https://www.adzuna.in/details/5991319463?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Data Analyst",
+      "company": "Epsilon",
+      "url": "https://www.adzuna.in/details/5990723811?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Analyst, Data Automation",
+      "company": "Johnson and Johnson",
+      "url": "https://www.adzuna.in/details/5990446853?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Analyst, Data Automation",
+      "company": "Johnson & Johnson",
+      "url": "https://www.adzuna.in/details/5989815714?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Technical Business Analyst – Data & Digital",
+      "company": "Resmed",
+      "url": "https://www.adzuna.in/details/5989807319?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Data Management Analyst",
+      "company": "Weekday",
+      "url": "https://www.adzuna.in/details/5989786317?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Data Analyst",
+      "company": "ascendion",
+      "url": "https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "BUSINESS INTELLIGENCE ANALYST IV",
+      "company": "TE Connectivity",
+      "url": "https://www.adzuna.in/details/5971231016?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
       "title": "BI Analyst",
-      "company": "Mock Employer 29",
-      "url": "https://example.invalid/mock/bi-analyst/2",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst - Reporting",
-      "company": "Mock Employer 18",
-      "url": "https://example.invalid/mock/bi-analyst/3",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst",
-      "company": "Mock Employer 10",
-      "url": "https://example.invalid/mock/bi-analyst/4",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst",
-      "company": "Mock Employer 22",
-      "url": "https://example.invalid/mock/bi-analyst/5",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst - Operations",
-      "company": "Mock Employer 22",
-      "url": "https://example.invalid/mock/bi-analyst/6",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst",
-      "company": "Mock Employer 23",
-      "url": "https://example.invalid/mock/bi-analyst/7",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst - Operations",
-      "company": "Mock Employer 21",
-      "url": "https://example.invalid/mock/bi-analyst/9",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst",
-      "company": "Mock Employer 07",
-      "url": "https://example.invalid/mock/bi-analyst/10",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst - Analytics",
-      "company": "Mock Employer 12",
-      "url": "https://example.invalid/mock/bi-analyst/12",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst",
-      "company": "Mock Employer 12",
-      "url": "https://example.invalid/mock/bi-analyst/13",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst",
-      "company": "Mock Employer 25",
-      "url": "https://example.invalid/mock/bi-analyst/14",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst - Operations",
-      "company": "Mock Employer 29",
-      "url": "https://example.invalid/mock/bi-analyst/15",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst",
-      "company": "Mock Employer 08",
-      "url": "https://example.invalid/mock/bi-analyst/16",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst",
-      "company": "Mock Employer 09",
-      "url": "https://example.invalid/mock/bi-analyst/17",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst - Reporting",
-      "company": "Mock Employer 27",
-      "url": "https://example.invalid/mock/bi-analyst/18",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst",
-      "company": "Mock Employer 17",
-      "url": "https://example.invalid/mock/bi-analyst/19",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst - Reporting",
-      "company": "Mock Employer 10",
-      "url": "https://example.invalid/mock/bi-analyst/21",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst",
-      "company": "Mock Employer 19",
-      "url": "https://example.invalid/mock/bi-analyst/22",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst",
-      "company": "Mock Employer 04",
-      "url": "https://example.invalid/mock/bi-analyst/23",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst - Operations",
-      "company": "Mock Employer 23",
-      "url": "https://example.invalid/mock/bi-analyst/24",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst - Reporting",
-      "company": "Mock Employer 07",
-      "url": "https://example.invalid/mock/bi-analyst/27",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst",
-      "company": "Mock Employer 01",
-      "url": "https://example.invalid/mock/bi-analyst/29",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst - Reporting",
-      "company": "Mock Employer 02",
-      "url": "https://example.invalid/mock/bi-analyst/30",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst - Operations",
-      "company": "Mock Employer 24",
-      "url": "https://example.invalid/mock/bi-analyst/33",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst",
-      "company": "Mock Employer 27",
-      "url": "https://example.invalid/mock/bi-analyst/35",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst - Operations",
-      "company": "Mock Employer 12",
-      "url": "https://example.invalid/mock/bi-analyst/36",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst",
-      "company": "Mock Employer 18",
-      "url": "https://example.invalid/mock/bi-analyst/37",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst",
-      "company": "Mock Employer 24",
-      "url": "https://example.invalid/mock/bi-analyst/38",
-      "provider": "adzuna"
-    },
-    {
-      "title": "BI Analyst - Operations",
-      "company": "Mock Employer 05",
-      "url": "https://example.invalid/mock/bi-analyst/39",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst - Reporting",
-      "company": "Mock Employer 10",
-      "url": "https://example.invalid/mock/reporting-analyst/0",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 17",
-      "url": "https://example.invalid/mock/reporting-analyst/1",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 05",
-      "url": "https://example.invalid/mock/reporting-analyst/2",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst - Reporting",
-      "company": "Mock Employer 08",
-      "url": "https://example.invalid/mock/reporting-analyst/3",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 02",
-      "url": "https://example.invalid/mock/reporting-analyst/5",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst - Analytics",
-      "company": "Mock Employer 21",
-      "url": "https://example.invalid/mock/reporting-analyst/6",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 13",
-      "url": "https://example.invalid/mock/reporting-analyst/7",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 14",
-      "url": "https://example.invalid/mock/reporting-analyst/8",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst - Operations",
-      "company": "Mock Employer 23",
-      "url": "https://example.invalid/mock/reporting-analyst/9",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 23",
-      "url": "https://example.invalid/mock/reporting-analyst/10",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 08",
-      "url": "https://example.invalid/mock/reporting-analyst/11",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst - Operations",
-      "company": "Mock Employer 22",
-      "url": "https://example.invalid/mock/reporting-analyst/12",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 22",
-      "url": "https://example.invalid/mock/reporting-analyst/13",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 30",
-      "url": "https://example.invalid/mock/reporting-analyst/14",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst - Operations",
-      "company": "Mock Employer 20",
-      "url": "https://example.invalid/mock/reporting-analyst/15",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 16",
-      "url": "https://example.invalid/mock/reporting-analyst/17",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst - Reporting",
-      "company": "Mock Employer 18",
-      "url": "https://example.invalid/mock/reporting-analyst/18",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst - Reporting",
-      "company": "Mock Employer 02",
-      "url": "https://example.invalid/mock/reporting-analyst/21",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 06",
-      "url": "https://example.invalid/mock/reporting-analyst/22",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst - Reporting",
-      "company": "Mock Employer 09",
-      "url": "https://example.invalid/mock/reporting-analyst/24",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 09",
-      "url": "https://example.invalid/mock/reporting-analyst/26",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst - Operations",
-      "company": "Mock Employer 07",
-      "url": "https://example.invalid/mock/reporting-analyst/27",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 07",
-      "url": "https://example.invalid/mock/reporting-analyst/28",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 29",
-      "url": "https://example.invalid/mock/reporting-analyst/29",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst - Analytics",
-      "company": "Mock Employer 15",
-      "url": "https://example.invalid/mock/reporting-analyst/30",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 11",
-      "url": "https://example.invalid/mock/reporting-analyst/31",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst - Operations",
-      "company": "Mock Employer 21",
-      "url": "https://example.invalid/mock/reporting-analyst/33",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst",
-      "company": "Mock Employer 25",
-      "url": "https://example.invalid/mock/reporting-analyst/35",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst - Operations",
-      "company": "Mock Employer 04",
-      "url": "https://example.invalid/mock/reporting-analyst/36",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Reporting Analyst - Reporting",
-      "company": "Mock Employer 13",
-      "url": "https://example.invalid/mock/reporting-analyst/39",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst - Reporting",
-      "company": "Mock Employer 01",
-      "url": "https://example.invalid/mock/data-analytics-analyst/0",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 13",
-      "url": "https://example.invalid/mock/data-analytics-analyst/1",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 06",
-      "url": "https://example.invalid/mock/data-analytics-analyst/2",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst - Reporting",
-      "company": "Mock Employer 25",
-      "url": "https://example.invalid/mock/data-analytics-analyst/3",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 30",
-      "url": "https://example.invalid/mock/data-analytics-analyst/4",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 09",
-      "url": "https://example.invalid/mock/data-analytics-analyst/5",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst - Reporting",
-      "company": "Mock Employer 12",
-      "url": "https://example.invalid/mock/data-analytics-analyst/6",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 27",
-      "url": "https://example.invalid/mock/data-analytics-analyst/7",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 18",
-      "url": "https://example.invalid/mock/data-analytics-analyst/8",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst - Reporting",
-      "company": "Mock Employer 08",
-      "url": "https://example.invalid/mock/data-analytics-analyst/9",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 15",
-      "url": "https://example.invalid/mock/data-analytics-analyst/10",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 20",
-      "url": "https://example.invalid/mock/data-analytics-analyst/11",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst - Analytics",
-      "company": "Mock Employer 30",
-      "url": "https://example.invalid/mock/data-analytics-analyst/12",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 23",
-      "url": "https://example.invalid/mock/data-analytics-analyst/13",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst - Operations",
-      "company": "Mock Employer 20",
-      "url": "https://example.invalid/mock/data-analytics-analyst/15",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 02",
-      "url": "https://example.invalid/mock/data-analytics-analyst/16",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst - Analytics",
-      "company": "Mock Employer 24",
-      "url": "https://example.invalid/mock/data-analytics-analyst/18",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 24",
-      "url": "https://example.invalid/mock/data-analytics-analyst/19",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 03",
-      "url": "https://example.invalid/mock/data-analytics-analyst/20",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst - Reporting",
-      "company": "Mock Employer 11",
-      "url": "https://example.invalid/mock/data-analytics-analyst/21",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 05",
-      "url": "https://example.invalid/mock/data-analytics-analyst/22",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst - Operations",
-      "company": "Mock Employer 08",
-      "url": "https://example.invalid/mock/data-analytics-analyst/24",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 07",
-      "url": "https://example.invalid/mock/data-analytics-analyst/25",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst - Analytics",
-      "company": "Mock Employer 23",
-      "url": "https://example.invalid/mock/data-analytics-analyst/27",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 16",
-      "url": "https://example.invalid/mock/data-analytics-analyst/28",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 10",
-      "url": "https://example.invalid/mock/data-analytics-analyst/29",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 21",
-      "url": "https://example.invalid/mock/data-analytics-analyst/32",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst - Reporting",
-      "company": "Mock Employer 22",
-      "url": "https://example.invalid/mock/data-analytics-analyst/33",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 04",
-      "url": "https://example.invalid/mock/data-analytics-analyst/34",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 01",
-      "url": "https://example.invalid/mock/data-analytics-analyst/35",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst",
-      "company": "Mock Employer 22",
-      "url": "https://example.invalid/mock/data-analytics-analyst/37",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Data Analytics Analyst - Operations",
-      "company": "Mock Employer 19",
-      "url": "https://example.invalid/mock/data-analytics-analyst/39",
+      "company": "Eurofins GSC IT DC",
+      "url": "https://www.adzuna.in/details/5969568913?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     }
   ],
-  "generated_at": "2026-12-11T23:21:36.161053+00:00"
+  "generated_at": "2026-12-12T05:37:22.384114+00:00"
 }
