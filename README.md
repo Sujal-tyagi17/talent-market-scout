@@ -71,7 +71,7 @@ Both samples are real runs against the live Adzuna API (`samples/`):
 | Sample | What happened |
 |---|---|
 | `clear_request`: Data Analyst, Bangalore, entry-level | No questions needed. Found 51 relevant postings from 42 employers after 2 broadening retries; the brief states that the search was widened to Karnataka and the seniority filter relaxed. Only 3 postings disclosed salary, so pay figures are marked Low confidence. |
-| `ambiguous_request`: Engineer, Texas | The graph paused and asked for the engineering type and the city, resumed on the same thread with *Software* and *Austin*, and found 41 postings from 28 employers. |
+| `ambiguous_request`: Engineer, Texas | The graph paused and asked for the engineering type and the city, resumed on the same thread with *Software* and *Austin*, then paused again to ask about the tech stack (*Python*). It found 28 postings from 19 employers after 2 broadening retries, widening Austin to the Greater Austin area; the brief flags the low sample size. |
 
 Regenerate them with `python -m scripts.run_sample --scenario clear_request` (or `ambiguous_request`).
 
