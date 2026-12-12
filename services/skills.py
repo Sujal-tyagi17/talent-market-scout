@@ -6,7 +6,7 @@ that matched is preserved for traceability (e.g. "PowerBI" -> "Power BI").
 
 Deterministic extraction (rather than LLM extraction) is deliberate: counts are
 reproducible, testable and auditable. The trade-off is coverage: skills not in
-the dictionary are not counted. See docs/writeup.md.
+the dictionary are not counted.
 """
 from __future__ import annotations
 
