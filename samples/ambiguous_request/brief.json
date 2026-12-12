@@ -1,394 +1,309 @@
 {
   "role": "Software Engineer",
-  "location": "Texas, USA",
-  "summary": "An analysis of 81 relevant postings from 44 unique employers indicates a hard to fill hiring outlook for Software Engineer roles in Texas, USA. All 81 postings occurred within the recent 7-day window.",
+  "location": "Austin, Texas, USA",
+  "summary": "Analysis of 41 relevant postings across 28 unique employers indicates a competitive hiring outlook for Software Engineer roles in Austin, Texas. With 40 postings occurring in the last 7 days and an employer-disclosed median salary of 165,625.0 USD, talent acquisition is moving rapidly.",
   "demand": {
-    "relevant_postings": 81,
-    "raw_postings_retrieved": 320,
-    "unique_employers": 44,
+    "relevant_postings": 41,
+    "raw_postings_retrieved": 263,
+    "unique_employers": 28,
     "top_employers": [
       {
-        "employer": "Pinnacle Technical Resources",
-        "postings": 8
+        "employer": "Oracle Corporation",
+        "postings": 10
       },
       {
-        "employer": "Attainx Inc.",
-        "postings": 5
+        "employer": "Acutronic",
+        "postings": 2
       },
       {
-        "employer": "DataAnnotation",
-        "postings": 5
+        "employer": "Emerson",
+        "postings": 2
       },
       {
-        "employer": "JPMorgan Chase Bank, N.A.",
-        "postings": 5
+        "employer": "Shree Narayani Networking Solutions Pvt Ltd",
+        "postings": 2
       },
       {
-        "employer": "Maximus",
-        "postings": 4
+        "employer": "Visa",
+        "postings": 2
+      },
+      {
+        "employer": "Amazon",
+        "postings": 1
       },
       {
         "employer": "Apex Systems",
-        "postings": 3
+        "postings": 1
       },
       {
         "employer": "Capital One",
-        "postings": 3
+        "postings": 1
       },
       {
-        "employer": "Cisco",
-        "postings": 3
+        "employer": "Care.com",
+        "postings": 1
       },
       {
-        "employer": "Deloitte",
-        "postings": 3
-      },
-      {
-        "employer": "Oracle",
-        "postings": 3
+        "employer": "CDK",
+        "postings": 1
       }
     ],
     "recency": {
-      "0-7 days": 81
+      "0-7 days": 40,
+      "15-30 days": 1
     },
     "seniority_distribution": {
-      "senior": 40,
-      "unspecified": 39,
-      "junior": 2
+      "senior": 18,
+      "unspecified": 22,
+      "junior": 1
     },
-    "employer_concentration_top5_pct": 33.3,
-    "confidence": "High"
+    "employer_concentration_top5_pct": 43.9,
+    "confidence": "Medium"
   },
   "compensation": {
     "currency": "USD",
     "salary_period": "annual",
-    "minimum_salary": 70000.0,
-    "maximum_salary": 5840640.0,
-    "median_salary": 140400.0,
-    "percentile_25": 115000.0,
-    "percentile_75": 170000.0,
-    "salary_disclosure_percentage": 40.7,
-    "sample_size": 33,
+    "minimum_salary": 79000.0,
+    "maximum_salary": 247000.0,
+    "median_salary": 165625.0,
+    "percentile_25": 142525.0,
+    "percentile_75": 184625.0,
+    "salary_disclosure_percentage": 19.5,
+    "sample_size": 8,
     "excluded_salary_count": 0,
-    "predicted_salary_count": 48,
-    "by_employer": [
-      {
-        "employer": "Pinnacle Technical Resources",
-        "median": 140400.0,
-        "n": 7
-      },
-      {
-        "employer": "Attainx Inc.",
-        "median": 170000.0,
-        "n": 5
-      },
-      {
-        "employer": "Maximus",
-        "median": 140000.0,
-        "n": 4
-      }
-    ],
+    "predicted_salary_count": 33,
+    "by_employer": [],
     "notes": [
-      "48 postings carried Adzuna-estimated salaries; excluded as not employer-disclosed.",
-      "Pay period inferred from magnitude for 31 of 33 salaries (no explicit period in text).",
-      "Source pay periods: annual 32, weekly 1; all converted to annual."
+      "33 postings carried Adzuna-estimated salaries; excluded as not employer-disclosed.",
+      "Pay period inferred from magnitude for 7 of 8 salaries (no explicit period in text)."
     ],
-    "confidence": "Medium"
+    "confidence": "Low"
   },
   "skills": [
     {
-      "name": "Java",
-      "posting_count": 13,
-      "percentage": 16.0,
+      "name": "Oracle",
+      "posting_count": 7,
+      "percentage": 17.1,
       "confidence": "Medium",
       "variants_seen": [
-        "Java"
-      ]
-    },
-    {
-      "name": "AWS",
-      "posting_count": 10,
-      "percentage": 12.3,
-      "confidence": "Medium",
-      "variants_seen": [
-        "AWS",
-        "Amazon Web Services"
-      ]
-    },
-    {
-      "name": "C#",
-      "posting_count": 9,
-      "percentage": 11.1,
-      "confidence": "Medium",
-      "variants_seen": [
-        ".NET",
-        ".Net",
-        "C#"
-      ]
-    },
-    {
-      "name": "Python",
-      "posting_count": 8,
-      "percentage": 9.9,
-      "confidence": "Medium",
-      "variants_seen": [
-        "Python"
+        "Oracle"
       ]
     },
     {
       "name": "SQL",
-      "posting_count": 8,
-      "percentage": 9.9,
-      "confidence": "Medium",
+      "posting_count": 4,
+      "percentage": 9.8,
+      "confidence": "Low",
       "variants_seen": [
         "SQL",
         "T-SQL"
       ]
     },
     {
+      "name": "Java",
+      "posting_count": 3,
+      "percentage": 7.3,
+      "confidence": "Low",
+      "variants_seen": [
+        "Java"
+      ]
+    },
+    {
+      "name": "C#",
+      "posting_count": 2,
+      "percentage": 4.9,
+      "confidence": "Low",
+      "variants_seen": [
+        ".NET",
+        "C#"
+      ]
+    },
+    {
+      "name": "Python",
+      "posting_count": 2,
+      "percentage": 4.9,
+      "confidence": "Low",
+      "variants_seen": [
+        "Python"
+      ]
+    },
+    {
+      "name": "AWS",
+      "posting_count": 1,
+      "percentage": 2.4,
+      "confidence": "Low",
+      "variants_seen": [
+        "AWS",
+        "Amazon Web Services"
+      ]
+    },
+    {
+      "name": "Agile",
+      "posting_count": 1,
+      "percentage": 2.4,
+      "confidence": "Low",
+      "variants_seen": [
+        "agile"
+      ]
+    },
+    {
       "name": "Machine Learning",
-      "posting_count": 7,
-      "percentage": 8.6,
-      "confidence": "Medium",
+      "posting_count": 1,
+      "percentage": 2.4,
+      "confidence": "Low",
       "variants_seen": [
         "machine learning"
       ]
     },
     {
-      "name": "REST APIs",
-      "posting_count": 7,
-      "percentage": 8.6,
-      "confidence": "Medium",
-      "variants_seen": [
-        "REST APIs",
-        "RESTful",
-        "RESTful APIs"
-      ]
-    },
-    {
-      "name": "Agile",
-      "posting_count": 6,
-      "percentage": 7.4,
-      "confidence": "Medium",
-      "variants_seen": [
-        "Agile",
-        "agile"
-      ]
-    },
-    {
-      "name": "JavaScript",
-      "posting_count": 5,
-      "percentage": 6.2,
-      "confidence": "Medium",
-      "variants_seen": [
-        "JavaScript",
-        "js"
-      ]
-    },
-    {
       "name": "React",
-      "posting_count": 5,
-      "percentage": 6.2,
-      "confidence": "Medium",
+      "posting_count": 1,
+      "percentage": 2.4,
+      "confidence": "Low",
       "variants_seen": [
         "React"
       ]
     },
     {
-      "name": "TypeScript",
-      "posting_count": 4,
-      "percentage": 4.9,
+      "name": "Spark",
+      "posting_count": 1,
+      "percentage": 2.4,
       "confidence": "Low",
       "variants_seen": [
-        "TypeScript"
-      ]
-    },
-    {
-      "name": "Azure",
-      "posting_count": 3,
-      "percentage": 3.7,
-      "confidence": "Low",
-      "variants_seen": [
-        "Azure"
-      ]
-    },
-    {
-      "name": "C++",
-      "posting_count": 2,
-      "percentage": 2.5,
-      "confidence": "Low",
-      "variants_seen": [
-        "C++"
-      ]
-    },
-    {
-      "name": "Linux",
-      "posting_count": 2,
-      "percentage": 2.5,
-      "confidence": "Low",
-      "variants_seen": [
-        "Linux"
-      ]
-    },
-    {
-      "name": "Oracle",
-      "posting_count": 2,
-      "percentage": 2.5,
-      "confidence": "Low",
-      "variants_seen": [
-        "Oracle"
+        "Spark"
       ]
     },
     {
       "name": "Stakeholder Management",
-      "posting_count": 2,
-      "percentage": 2.5,
+      "posting_count": 1,
+      "percentage": 2.4,
       "confidence": "Low",
       "variants_seen": [
         "stakeholders"
       ]
     },
     {
-      "name": "GCP",
+      "name": "TypeScript",
       "posting_count": 1,
-      "percentage": 1.2,
+      "percentage": 2.4,
       "confidence": "Low",
       "variants_seen": [
-        "Google cloud"
-      ]
-    },
-    {
-      "name": "Git",
-      "posting_count": 1,
-      "percentage": 1.2,
-      "confidence": "Low",
-      "variants_seen": [
-        "Github"
-      ]
-    },
-    {
-      "name": "Node.js",
-      "posting_count": 1,
-      "percentage": 1.2,
-      "confidence": "Low",
-      "variants_seen": [
-        "Node.js"
-      ]
-    },
-    {
-      "name": "Spark",
-      "posting_count": 1,
-      "percentage": 1.2,
-      "confidence": "Low",
-      "variants_seen": [
-        "Spark"
+        "TypeScript"
       ]
     }
   ],
   "insights": [
     {
       "title": "Demand volume",
-      "finding": "81 relevant postings after deduplication and filtering (320 raw results retrieved).",
-      "confidence": "High",
-      "postings_count": 81,
-      "reasoning": "n=81 (>= 50), coverage 100% (>= 60%), consistent evidence",
+      "finding": "41 relevant postings after deduplication and filtering (263 raw results retrieved).",
+      "confidence": "Medium",
+      "postings_count": 41,
+      "reasoning": "n=41, below 50 for High",
       "source": "observed"
     },
     {
       "title": "Hiring employers",
-      "finding": "44 named employers; top hirer Pinnacle Technical Resources with 8 postings; top-5 employers hold 33.3% of postings.",
-      "confidence": "High",
-      "postings_count": 81,
-      "reasoning": "n=81 (>= 50), coverage 100% (>= 60%), consistent evidence",
+      "finding": "28 named employers; top hirer Oracle Corporation with 10 postings; top-5 employers hold 43.9% of postings.",
+      "confidence": "Medium",
+      "postings_count": 41,
+      "reasoning": "n=41, below 50 for High",
       "source": "observed"
     },
     {
       "title": "Posting recency",
-      "finding": "81 of 81 postings (100%) were posted in the last 7 days.",
-      "confidence": "High",
-      "postings_count": 81,
-      "reasoning": "n=81 (>= 50), coverage 100% (>= 60%), consistent evidence",
+      "finding": "40 of 41 postings (98%) were posted in the last 7 days.",
+      "confidence": "Medium",
+      "postings_count": 41,
+      "reasoning": "n=41, below 50 for High",
       "source": "observed"
     },
     {
       "title": "Compensation",
-      "finding": "Median USD 140,400/year; middle 50% USD 115,000-USD 170,000; 40.7% of postings disclose pay.",
-      "confidence": "Medium",
-      "postings_count": 33,
-      "reasoning": "n=33, below 50 for High, coverage 41% below 60%",
+      "finding": "Median USD 165,625/year; middle 50% USD 142,525-USD 184,625; 19.5% of postings disclose pay.",
+      "confidence": "Low",
+      "postings_count": 8,
+      "reasoning": "n=8 (< 20), coverage 20%; treat as indicative only",
       "source": "observed"
     },
     {
       "title": "Most requested skills",
-      "finding": "Top skills: Java (16.0%), AWS (12.3%), C# (11.1%).",
+      "finding": "Top skills: Oracle (17.1%), SQL (9.8%), Java (7.3%).",
       "confidence": "Medium",
-      "postings_count": 81,
+      "postings_count": 41,
       "reasoning": "Counted once per posting via a fixed normalisation dictionary; API descriptions are truncated snippets, so frequencies are lower bounds (confidence capped at Medium).",
       "source": "observed"
     },
     {
-      "title": "Top Employer Activity",
-      "finding": "Pinnacle Technical Resources leads with 8 postings, followed by Attainx Inc., DataAnnotation, and JPMorgan Chase Bank, N.A. with 5 postings each.",
+      "title": "Recency of Postings",
+      "finding": "40 out of 41 postings occurred within the 0-7 days window, showing immediate hiring activity.",
       "confidence": "Medium",
-      "postings_count": 81,
+      "postings_count": 41,
+      "reasoning": "LLM interpretation of the observed statistics above; not an independent data point.",
+      "source": "llm_interpretation"
+    },
+    {
+      "title": "Top Employers",
+      "finding": "Oracle Corporation leads hiring with 10 postings.",
+      "confidence": "Medium",
+      "postings_count": 41,
       "reasoning": "LLM interpretation of the observed statistics above; not an independent data point.",
       "source": "llm_interpretation"
     },
     {
       "title": "Salary Range",
-      "finding": "The median salary is 140400.0 USD, with a 25th percentile of 115000.0 USD and a 75th percentile of 170000.0 USD based on a sample size of 33.",
+      "finding": "The 8 employer-disclosed salaries show a 25th percentile of 142,525.0 USD and a 75th percentile of 184,625.0 USD.",
       "confidence": "Medium",
-      "postings_count": 81,
+      "postings_count": 41,
       "reasoning": "LLM interpretation of the observed statistics above; not an independent data point.",
       "source": "llm_interpretation"
     },
     {
-      "title": "Top In-Demand Skills",
-      "finding": "Java is the most requested skill appearing in 16.0 percent of postings, followed by AWS at 12.3 percent and C# at 11.1 percent.",
+      "title": "Top Skill Demand",
+      "finding": "Oracle appears in 17.1 percent of postings, followed by SQL at 9.8 percent.",
       "confidence": "Medium",
-      "postings_count": 81,
+      "postings_count": 41,
       "reasoning": "LLM interpretation of the observed statistics above; not an independent data point.",
       "source": "llm_interpretation"
     }
   ],
   "recommendations": {
     "suggested_job_title": "Software Engineer",
-    "recommended_salary_min": 115000.0,
-    "recommended_salary_max": 170000.0,
+    "recommended_salary_min": 143000.0,
+    "recommended_salary_max": 185000.0,
     "currency": "USD",
     "salary_period": "annual",
     "priority_skills": [
+      "Oracle",
+      "SQL",
       "Java",
-      "AWS",
       "C#",
-      "Python",
-      "SQL"
+      "Python"
     ],
-    "reasoning": "The suggested title aligns with the core role while offering a recommended salary band between 115000.0 and 170000.0 USD, backed by top required skills like Java and AWS. Middle 50% (P25-P75) of 33 employer-disclosed salaries, rounded; positions the offer at market without overpaying."
+    "reasoning": "The suggested job title aligns with the primary market demand, backed by a recommended salary band of 143,000.0 to 185,000.0 USD and core skills like Oracle and SQL. Middle 50% (P25-P75) of 8 employer-disclosed salaries, rounded; positions the offer at market without overpaying."
   },
   "hiring_outlook": {
-    "label": "Hard to fill",
-    "explanation": "81 relevant postings from 44 employers, 100% posted in the last 14 days, ~1.2 tracked skills per posting (score 5/6).",
+    "label": "Competitive",
+    "explanation": "41 relevant postings from 28 employers, 98% posted in the last 14 days, ~0.6 tracked skills per posting (score 4/6).",
     "confidence": "Medium",
     "signals": {
-      "relevant_postings": 81,
+      "relevant_postings": 41,
       "target_postings": 50,
-      "unique_employers": 44,
-      "share_last_14_days": 1.0,
-      "avg_skills_per_posting": 1.2,
-      "score": 5
+      "unique_employers": 28,
+      "share_last_14_days": 0.976,
+      "avg_skills_per_posting": 0.61,
+      "score": 4
     },
     "caveat": "Directional assessment from demand-side job-posting evidence only; it does not measure candidate supply or applicant-to-job ratios."
   },
   "run_notes": {
-    "thread_id": "scout-7bc265c8ffbd",
+    "thread_id": "scout-92c30296cf02",
     "original_request": {
       "role": "Engineer",
       "location": "Texas, USA"
     },
     "final_request": {
       "role": "Software Engineer",
-      "location": "Texas, USA",
+      "location": "Austin, Texas, USA",
       "seniority": null,
       "employment_type": null,
       "work_mode": null,
@@ -396,34 +311,28 @@
       "additional_requirements": null
     },
     "clarification_questions": [
-      "What specific type of engineering role are you looking for, such as Software, Civil, Mechanical, or Electrical?",
-      "What software specialization are you hiring for, such as Full Stack, Frontend, Backend, or DevOps?"
+      "Are you looking for Software, Civil, Mechanical, Electrical, or another type of Engineer?",
+      "Would you like to search across the entire state of Texas, or focus on a particular city or metro area like Austin, Dallas, or Houston?"
     ],
     "clarification_answers": {
-      "What specific type of engineering role are you looking for, such as Software, Civil, Mechanical, or Electrical?": "Software",
-      "What software specialization are you hiring for, such as Full Stack, Frontend, Backend, or DevOps?": ""
+      "Are you looking for Software, Civil, Mechanical, Electrical, or another type of Engineer?": "Software",
+      "Would you like to search across the entire state of Texas, or focus on a particular city or metro area like Austin, Dallas, or Houston?": "Austin"
     },
-    "assumptions": [
-      "Searching all of Texas because no specific city was provided",
-      "Assumed Software Engineering based on user clarification",
-      "Searching all of Texas because no city was specified",
-      "Software specialization not specified by user",
-      "Request still ambiguous after 2 clarification round(s); searching for 'Software Engineer' in 'Texas, USA' as stated. Results may mix specialisations, so confidence is reduced."
-    ],
+    "assumptions": [],
     "search_plan": {
       "primary_title": "Software Engineer",
       "alternative_titles": [
         "Software Developer",
         "Software Programmer",
-        "Applications Engineer",
+        "Application Developer",
         "Backend Developer",
         "Systems Engineer",
         "Full Stack Engineer",
         "Software Development Engineer",
-        "Technical Solutions Engineer",
-        "Application Developer"
+        "Application Engineer",
+        "Core Developer"
       ],
-      "location": "Texas",
+      "location": "Greater Austin, TX",
       "country": "us",
       "geographic_scope": "region",
       "seniority_filter": null,
@@ -434,29 +343,28 @@
       "keywords": [
         "Python",
         "Java",
-        "Agile",
+        "AWS",
         "Git",
-        "SQL",
-        "API",
-        "AWS"
+        "Agile",
+        "CI/CD"
       ],
-      "rationale": "This plan targets general software engineering roles across the state of Texas using equivalent job titles and core technical skills to capture a broad range of relevant postings."
+      "rationale": "This plan targets software engineering roles in Austin, Texas using standard industry synonyms to capture a broad range of relevant job postings."
     },
     "plan_edited_by_user": false,
     "broaden_retries": 2,
     "queries_executed": [
-      "applications engineer|texas|us|60",
-      "backend developer|texas|us|60",
-      "full stack engineer|texas|us|120",
-      "software developer|texas|us|30",
-      "software development engineer|texas|us|120",
-      "software engineer|texas|us|30",
-      "software programmer|texas|us|30",
-      "systems engineer|texas|us|60",
-      "technical solutions engineer|texas|us|120"
+      "application developer|austin|us|60",
+      "backend developer|austin|us|60",
+      "software developer|austin, tx|us|120",
+      "software developer|austin|us|30",
+      "software engineer|austin, tx|us|120",
+      "software engineer|austin|us|30",
+      "software engineer|greater austin, tx|us|120",
+      "software programmer|austin|us|30",
+      "systems engineer|austin|us|60"
     ],
-    "postings_retrieved": 320,
-    "postings_analysed": 81,
+    "postings_retrieved": 263,
+    "postings_analysed": 41,
     "batches": 1,
     "api_errors": [],
     "llm_fallbacks": [],
@@ -465,34 +373,35 @@
     "limitations": [
       "Based only on postings returned by the Adzuna API for the executed queries; not the entire job market.",
       "Outlook reflects demand-side posting evidence only, not candidate supply or applicant ratios.",
-      "Adzuna returns truncated description snippets, so skill frequencies are lower bounds."
+      "Adzuna returns truncated description snippets, so skill frequencies are lower bounds.",
+      "Low sample size: 41 relevant postings vs target 50.",
+      "Only 8 postings had usable employer-disclosed salaries."
     ],
     "log": [
       "intake: Engineer @ Texas, USA",
       "assess_clarity: ambiguous (round 0)",
-      "clarify: resumed with 1 answer(s) -> Software Engineer @ Texas, USA",
-      "assess_clarity: ambiguous (round 1)",
-      "clarify: resumed with 1 answer(s) -> Software Engineer @ Texas, USA",
-      "assess_clarity: max rounds reached, proceeding with documented assumptions",
-      "plan_search: 4 titles, country=us, where='Texas'",
+      "clarify: resumed with 2 answer(s) -> Software Engineer @ Austin, Texas, USA",
+      "assess_clarity: clear (round 1)",
+      "plan: dropped unrelated title variants ['SWE']",
+      "plan_search: 4 titles, country=us, where='Austin'",
       "approve_plan: approved as proposed",
-      "fetch_jobs: 3 tool call(s), 100 postings (model-directed)",
-      "fetch_jobs: queries ['software developer|texas|us|30', 'software engineer|texas|us|30', 'software programmer|texas|us|30']",
-      "dedupe_filter: 100 raw -> 81 unique (19 duplicates) -> 29 relevant (dropped {'title_mismatch': 52, 'seniority_mismatch': 0})",
-      "check_results: 29/50 relevant postings, retries=0 -> insufficient",
+      "fetch_jobs: 3 tool call(s), 83 postings (model-directed)",
+      "fetch_jobs: queries ['software developer|austin|us|30', 'software engineer|austin|us|30', 'software programmer|austin|us|30']",
+      "dedupe_filter: 83 raw -> 74 unique (9 duplicates) -> 24 relevant (dropped {'title_mismatch': 50, 'seniority_mismatch': 0})",
+      "check_results: 24/50 relevant postings, retries=0 -> insufficient",
       "broaden_search: retry 1: +titles ['Backend Developer', 'Systems Engineer', 'Full Stack Engineer', 'Software Development Engineer']; max_days_old -> 60",
-      "fetch_jobs: 3 tool call(s), 120 postings (model-directed)",
-      "fetch_jobs: queries ['applications engineer|texas|us|60', 'backend developer|texas|us|60', 'systems engineer|texas|us|60']",
-      "dedupe_filter: 220 raw -> 166 unique (54 duplicates) -> 47 relevant (dropped {'title_mismatch': 119, 'seniority_mismatch': 0})",
-      "check_results: 47/50 relevant postings, retries=1 -> insufficient",
-      "broaden_search: retry 2: +titles ['Technical Solutions Engineer', 'Application Developer']; max_days_old -> 120",
-      "fetch_jobs: 3 tool call(s), 100 postings (model-directed)",
-      "fetch_jobs: queries ['full stack engineer|texas|us|120', 'software development engineer|texas|us|120', 'technical solutions engineer|texas|us|120']",
-      "dedupe_filter: 320 raw -> 231 unique (89 duplicates) -> 81 relevant (dropped {'title_mismatch': 150, 'seniority_mismatch': 0})",
-      "check_results: 81/50 relevant postings, retries=2 -> sufficient",
-      "prepare_analysis: 81 postings -> 1 batch(es) of <= 200",
-      "analyze_batch[0]: 81 postings, 33 salary observations",
-      "merge_analysis: merged 1 batch(es); outlook Hard to fill",
+      "fetch_jobs: 3 tool call(s), 90 postings (model-directed)",
+      "fetch_jobs: queries ['application developer|austin|us|60', 'backend developer|austin|us|60', 'systems engineer|austin|us|60']",
+      "dedupe_filter: 173 raw -> 134 unique (39 duplicates) -> 41 relevant (dropped {'title_mismatch': 93, 'seniority_mismatch': 0})",
+      "check_results: 41/50 relevant postings, retries=1 -> insufficient",
+      "broaden_search: retry 2: +titles ['Application Engineer', 'Core Developer']; max_days_old -> 120; location 'Austin' -> 'Greater Austin, TX'",
+      "fetch_jobs: 3 tool call(s), 90 postings (model-directed)",
+      "fetch_jobs: queries ['software developer|austin, tx|us|120', 'software engineer|austin, tx|us|120', 'software engineer|greater austin, tx|us|120']",
+      "dedupe_filter: 263 raw -> 136 unique (127 duplicates) -> 41 relevant (dropped {'title_mismatch': 95, 'seniority_mismatch': 0})",
+      "check_results: 41/50 relevant postings, retries=2 -> exhausted",
+      "prepare_analysis: 41 postings -> 1 batch(es) of <= 200",
+      "analyze_batch[0]: 41 postings, 8 salary observations",
+      "merge_analysis: merged 1 batch(es); outlook Competitive",
       "generate_brief: validated MarketBrief (llm narrative)"
     ]
   },
@@ -504,189 +413,9 @@
       "provider": "adzuna"
     },
     {
-      "title": "KG-3X Software Programmer (Cryptologic Systems)",
-      "company": "Attainx Inc.",
-      "url": "https://www.adzuna.com/details/6000620056?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Cryptographic Enterprise Management (CEM) Software Programmer",
-      "company": "Attainx Inc.",
-      "url": "https://www.adzuna.com/details/6000620050?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "VACM Software Programmer (Cryptologic Systems)",
-      "company": "Attainx Inc.",
-      "url": "https://www.adzuna.com/details/6000620037?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Remote Re-Key (RRK) Software Programmer - Lackland AFB",
-      "company": "Attainx Inc.",
-      "url": "https://www.adzuna.com/details/6000620016?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Sr. Software Developer - Platform Engineering",
-      "company": "WorkNovas LLC",
-      "url": "https://www.adzuna.com/details/6000586810?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Software Engineer",
-      "company": "TekWissen LLC",
-      "url": "https://www.adzuna.com/details/6000584058?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software Engineer - REMOTE",
-      "company": "The Structures Company",
-      "url": "https://www.adzuna.com/details/6000583990?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Java Senior Software Engineer",
-      "company": "ReqRoute,Inc",
-      "url": "https://www.adzuna.com/details/6000583425?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior .NET Full-Stack Software Engineer",
-      "company": "VDart Inc",
-      "url": "https://www.adzuna.com/details/6000583274?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Summer 2027 FinTech Platforms Software Engineer Internship",
-      "company": "T-Mobile USA, Inc.",
-      "url": "https://www.adzuna.com/details/6000583210?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Full Stack Software Engineer – Java/Spring Boot & Angular/React",
-      "company": "Pinnacle Technical Resources",
-      "url": "https://www.adzuna.com/details/6000570381?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Full Stack Software Engineer – Python, React & AWS",
-      "company": "Pinnacle Technical Resources",
-      "url": "https://www.adzuna.com/details/6000570306?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior CRM Software Engineer – Siebel / Dynamics 365",
-      "company": "Pinnacle Technical Resources",
-      "url": "https://www.adzuna.com/details/6000565298?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software Engineer-Other - Advanced",
-      "company": "Pinnacle Technical Resources",
-      "url": "https://www.adzuna.com/details/6000565021?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Software Engineer – Agentic AI Platform",
-      "company": "Pinnacle Technical Resources",
-      "url": "https://www.adzuna.com/details/6000564970?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Software Engineer- Ab Initio Developer",
-      "company": "Pinnacle Technical Resources",
-      "url": "https://www.adzuna.com/details/6000564878?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Full Stack .NET Engineer",
-      "company": "Pinnacle Technical Resources",
-      "url": "https://www.adzuna.com/details/6000564321?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software Engineer",
-      "company": "Genesis10",
-      "url": "https://www.adzuna.com/details/6000563923?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software Engineer-Other - Advanced",
-      "company": "Pinnacle Technical Resources",
-      "url": "https://www.adzuna.com/details/6000563872?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software Applications Engineer",
-      "company": "BC Forward",
-      "url": "https://www.adzuna.com/details/6000556917?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Sr. Software Engineer (C++)",
-      "company": "Drevol",
-      "url": "https://www.adzuna.com/details/6000556152?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Embedded Software Engineer",
-      "company": "Russ Hadick & Associates",
-      "url": "https://www.adzuna.com/details/6000554937?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software Engineer (Hybrid) - 29368",
-      "company": "HII's Mission Technologies division",
-      "url": "https://www.adzuna.com/details/6000554955?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "PIDS Software Programmer (Java/Oracle)",
-      "company": "Attainx Inc.",
-      "url": "https://www.adzuna.com/details/6000620031?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software Engineer (part-time work from home) - AI Trainer",
-      "company": "DataAnnotation",
-      "url": "https://www.adzuna.com/land/ad/6000491318?se=RsCBT-718RGtX7yeciEipw&utm_medium=api&utm_source=32de327d&v=0D051F20DEC3BE23B8E0EA505A7B7C4F1E0EF09D",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software Engineer (part-time work from home) - AI Trainer",
-      "company": "DataAnnotation",
-      "url": "https://www.adzuna.com/land/ad/6000490841?se=RsCBT-718RGtX7yeciEipw&utm_medium=api&utm_source=32de327d&v=58A1D069008AD58625F10FBAD4D8BA21716D7908",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Full Stack Software Developer (part-time work from home) - AI Trainer",
-      "company": "DataAnnotation",
-      "url": "https://www.adzuna.com/land/ad/5996428654?se=RsCBT-718RGtX7yeciEipw&utm_medium=api&utm_source=32de327d&v=EE09829DB4A5D423F175F6068B9F39410895763E",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
-      "company": "DataAnnotation",
-      "url": "https://www.adzuna.com/land/ad/5993520265?se=RsCBT-718RGtX7yeciEipw&utm_medium=api&utm_source=32de327d&v=EF5674AA729D286A9C56E9E32929CA3F7B68C0D1",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software Engineer (part-time work from home) - AI Trainer",
-      "company": "DataAnnotation",
-      "url": "https://www.adzuna.com/land/ad/5993273143?se=RsCBT-718RGtX7yeciEipw&utm_medium=api&utm_source=32de327d&v=E00D410152D89089ED2671E114CCCDDAC9C745D8",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Applications Engineer",
-      "company": "Activ8 Recruitment & Solutions",
-      "url": "https://www.adzuna.com/details/6000569101?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software/Data Developer",
-      "company": "Robert Half",
-      "url": "https://www.adzuna.com/land/ad/6000487392?se=DFbgWO718RGSCe0hnxOY1A&utm_medium=api&utm_source=32de327d&v=51BC5255E954C3FB459D64E483FF8B31B45EA6A0",
+      "title": "GPS HST Software Engineer III",
+      "company": "Deloitte",
+      "url": "https://www.adzuna.com/details/6000452337?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
@@ -696,9 +425,27 @@
       "provider": "adzuna"
     },
     {
-      "title": "Virtual Reality (VR) Software Developer",
-      "company": "Applied Research Associates, Inc",
-      "url": "https://www.adzuna.com/details/6000446091?utm_medium=api&utm_source=32de327d",
+      "title": "Software Developer 2",
+      "company": "Oracle Corporation",
+      "url": "https://www.adzuna.com/land/ad/6000390937?se=6qNQrO_18RGJ94TsUReB4g&utm_medium=api&utm_source=32de327d&v=256CD8673E4C166673B01BEF272151FEAB50131A",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Software Engineer, Core Infrastructure",
+      "company": "Oracle Corporation",
+      "url": "https://www.adzuna.com/land/ad/6000390924?se=6qNQrO_18RGJ94TsUReB4g&utm_medium=api&utm_source=32de327d&v=610BFEC149054D3406B2FDDEB7682F532A717059",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer 3",
+      "company": "Oracle Corporation",
+      "url": "https://www.adzuna.com/land/ad/6000390895?se=6qNQrO_18RGJ94TsUReB4g&utm_medium=api&utm_source=32de327d&v=E69EB4DE40DF8ABD1C7D8586F97FF66826FB2321",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Principal Java Full Stack Engineer",
+      "company": "QUANTUM TECHNOLOGIES LLC",
+      "url": "https://www.adzuna.com/land/ad/6000301951?se=6qNQrO_18RGJ94TsUReB4g&utm_medium=api&utm_source=32de327d&v=3D0F65888FE918B9307CBB318F003F8105D2810B",
       "provider": "adzuna"
     },
     {
@@ -720,39 +467,117 @@
       "provider": "adzuna"
     },
     {
+      "title": "Principal Data Systems Software Engineer - Graal Platform",
+      "company": "Oracle",
+      "url": "https://www.adzuna.com/details/5999928716?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer 3",
+      "company": "Oracle",
+      "url": "https://www.adzuna.com/details/5999928581?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Developer 2",
+      "company": "Oracle",
+      "url": "https://www.adzuna.com/details/5999928568?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Associate Engineer, Software Engineering",
+      "company": "Maximus",
+      "url": "https://www.adzuna.com/details/5999925945?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
       "title": "Senior Software Engineer",
-      "company": "Judge Group, Inc.",
-      "url": "https://www.adzuna.com/land/ad/6000488072?se=lL2_XO718RGj6o5JssM-ew&utm_medium=api&utm_source=32de327d&v=40E9BD1EAE3B979290E007C69562293A1CB1508A",
+      "company": "Indeed",
+      "url": "https://www.adzuna.com/details/5999922657?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
-      "title": "GPS HST Software Engineer III",
-      "company": "Deloitte",
-      "url": "https://www.adzuna.com/details/6000452337?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Lead Software Engineer - AI4TECH",
-      "company": "JPMorgan Chase Bank, N.A.",
-      "url": "https://www.adzuna.com/details/6000447375?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Java Backend Developer(Locals to Dallas, TX only)",
-      "company": "3S Business Corporation Inc.",
-      "url": "https://www.adzuna.com/land/ad/6000390887?se=lL2_XO718RGj6o5JssM-ew&utm_medium=api&utm_source=32de327d&v=01E50192DF052B00EAE9B3236460E45F01BFC87B",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Java Backend Developer (Dallas-Local's)(Inperson interview)",
-      "company": "3S Business Corporation Inc.",
-      "url": "https://www.adzuna.com/land/ad/6000210619?se=lL2_XO718RGj6o5JssM-ew&utm_medium=api&utm_source=32de327d&v=CD89A0D42F59682D99017145562AAB49559ED65E",
+      "title": "Cloud Platform Software Engineer - Global Connected Vehicle Platform",
+      "company": "Ford Motor Company",
+      "url": "https://www.adzuna.com/details/5999916860?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
       "title": "Staff Software Engineer, Data Platform",
       "company": "Coinbase",
       "url": "https://www.adzuna.com/details/5999906419?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer Full Stack / Backend I (Full Time) - United States",
+      "company": "Cisco",
+      "url": "https://www.adzuna.com/details/5999906028?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Director, Full-stack Engineer (Remote-Eligible) - Global Payment Network",
+      "company": "Capital One",
+      "url": "https://www.adzuna.com/details/5999904180?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Verification Engineer - Networking",
+      "company": "NVIDIA",
+      "url": "https://www.adzuna.com/details/5999796657?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Principal Software Engineer",
+      "company": "Care.com",
+      "url": "https://www.adzuna.com/details/5999648599?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Staff Software Engineer",
+      "company": "Esper",
+      "url": "https://www.adzuna.com/details/5999600918?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer – Identity Management",
+      "company": "eBay",
+      "url": "https://www.adzuna.com/land/ad/5999416543?se=xNQ_re_18RGSCe0hnxOY1A&utm_medium=api&utm_source=32de327d&v=FFA887A159F754E864425908D17C8ECD3C5E4F2F",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Software Engineer, Documents",
+      "company": "GoodLeap",
+      "url": "https://www.adzuna.com/details/5999404495?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Emerson",
+      "url": "https://www.adzuna.com/details/5999307225?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Junior Data Scientist/Junior Full-Stack Engineer – Remote",
+      "company": "SynergisticIT",
+      "url": "https://www.adzuna.com/details/6000567834?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
+      "company": "DataAnnotation",
+      "url": "https://www.adzuna.com/land/ad/5977580690?se=9AsstO_18RGj6o5JssM-ew&utm_medium=api&utm_source=32de327d&v=FD1E117941152EC4394540D6CD25CA4B66ABFCB7",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Field Service Engineer - Control Systems",
+      "company": "Emerson",
+      "url": "https://www.adzuna.com/details/5999915668?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Systems Engineer",
+      "company": "Eliassen Group",
+      "url": "https://www.adzuna.com/details/5999915565?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
@@ -768,221 +593,65 @@
       "provider": "adzuna"
     },
     {
+      "title": "Sr Engineer, Software",
+      "company": "Apex Systems",
+      "url": "https://www.adzuna.com/land/ad/5998411721?se=Ag7Swe_18RGJ94TsUReB4g&utm_medium=api&utm_source=32de327d&v=9587D377BF759E3B245BFB5CB3CA42CA440B8313",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Full-Stack Software Engineer",
+      "company": "Shree Narayani Networking Solutions Pvt Ltd",
+      "url": "https://www.adzuna.com/details/5996890207?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Confluent Senior Software Engineer II, Secure Compute",
+      "company": "IBM",
+      "url": "https://www.adzuna.com/land/ad/5996272946?se=Ag7Swe_18RGJ94TsUReB4g&utm_medium=api&utm_source=32de327d&v=94B383DE8325A9C39CCF333A8B7EE119C0489865",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Full Stack Engineer",
+      "company": "Charles Schwab",
+      "url": "https://www.adzuna.com/details/5996249524?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Full-Stack Engineer w/ AI",
+      "company": "Shree Narayani Networking Solutions Pvt Ltd",
+      "url": "https://www.adzuna.com/details/5995395252?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Senior Software Developer - Healthcare Education Platform",
+      "company": "Oracle",
+      "url": "https://www.adzuna.com/details/5994797181?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Sr. Software Engineer",
+      "company": "CDK",
+      "url": "https://www.adzuna.com/details/5992874262?utm_medium=api&utm_source=32de327d",
+      "provider": "adzuna"
+    },
+    {
+      "title": "Software Development Engineer II, System Health",
+      "company": "Amazon",
+      "url": "https://www.adzuna.com/land/ad/5992220861?se=Ag7Swe_18RGJ94TsUReB4g&utm_medium=api&utm_source=32de327d&v=E40624D8F9D4C768A4C59FCEA94067A7F953E63B",
+      "provider": "adzuna"
+    },
+    {
       "title": "Systems and Mechanical Design Engineer II",
       "company": "Acutronic",
       "url": "https://www.adzuna.com/details/6000646896?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     },
     {
-      "title": "Systems Design lab Engineer W2 Fulltime",
-      "company": "Saransh Inc",
-      "url": "https://www.adzuna.com/details/6000583092?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Junior Data Scientist/Junior Full-Stack Engineer – Remote",
-      "company": "SynergisticIT",
-      "url": "https://www.adzuna.com/details/6000567834?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Full Stack Software Engineer",
-      "company": "Maximus",
-      "url": "https://www.adzuna.com/details/6000451682?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Full Stack Software Engineer",
-      "company": "Maximus",
-      "url": "https://www.adzuna.com/details/6000451685?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Full Stack Software Engineer",
-      "company": "Maximus",
-      "url": "https://www.adzuna.com/details/6000451679?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Full Stack Software Engineer",
-      "company": "Maximus",
-      "url": "https://www.adzuna.com/details/6000451678?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Principal Java Full Stack Engineer",
-      "company": "QUANTUM TECHNOLOGIES LLC",
-      "url": "https://www.adzuna.com/land/ad/6000301951?se=Gixeau718RGtX7yeciEipw&utm_medium=api&utm_source=32de327d&v=3D0F65888FE918B9307CBB318F003F8105D2810B",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software Engineer Full Stack / Backend I (Full Time) - United States",
-      "company": "Cisco",
-      "url": "https://www.adzuna.com/details/5999906042?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software Engineer Full Stack / Backend I (Full Time) - United States",
-      "company": "Cisco",
-      "url": "https://www.adzuna.com/details/5999906028?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software Engineer Full Stack / Backend I (Full Time) - United States",
-      "company": "Cisco",
-      "url": "https://www.adzuna.com/details/5999906055?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Director, Full-stack Engineer (Remote-Eligible) - Global Payment Network",
-      "company": "Capital One",
-      "url": "https://www.adzuna.com/details/5999904174?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Director, Full-stack Engineer (Remote-Eligible) - Global Payment Network",
-      "company": "Capital One",
-      "url": "https://www.adzuna.com/details/5999904180?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Full Stack Engineer 4",
-      "company": "Capital One",
-      "url": "https://www.adzuna.com/details/5999904189?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Software Engineer II",
-      "company": "Bestow",
-      "url": "https://www.adzuna.com/details/5999669441?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Software Engineer - Full Stack",
-      "company": "Vizient",
-      "url": "https://www.adzuna.com/details/5999538581?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Software Engineer, Documents",
-      "company": "GoodLeap",
-      "url": "https://www.adzuna.com/details/5999404495?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Sr. SW Engineer (Full Stack)",
-      "company": "Visa",
-      "url": "https://www.adzuna.com/details/5999247249?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Software Engineer, Documents",
-      "company": "GoodLeap",
-      "url": "https://www.adzuna.com/details/5998975715?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Principal, Software Development Engineer",
-      "company": "Cotality",
-      "url": "https://www.adzuna.com/details/5998964466?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Full Stack Engineer",
-      "company": "ReqRoute,Inc",
-      "url": "https://www.adzuna.com/details/5998945207?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Lead Software Engineer - Python React Full Stack",
-      "company": "JPMorgan Chase Bank, N.A.",
-      "url": "https://www.adzuna.com/details/5998797723?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Lead Software Engineer - Java/Full Stack",
-      "company": "JPMorgan Chase Bank, N.A.",
-      "url": "https://www.adzuna.com/details/5998794952?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Lead Software Engineer - Full Stack/Python/Java/React",
-      "company": "JPMorgan Chase Bank, N.A.",
-      "url": "https://www.adzuna.com/details/5998794983?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "B2- Sr. Full Stack SW Engineer - Angular / .NET / AI Foundry",
-      "company": "Apex Systems",
-      "url": "https://www.adzuna.com/land/ad/5998544863?se=_NXCau718RGSCe0hnxOY1A&utm_medium=api&utm_source=32de327d&v=C9FC2C9C3B4FAD946B0DE18E7E47C9471E9391AF",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software & DevOps/AI Engineer",
-      "company": "Apex Systems",
-      "url": "https://www.adzuna.com/land/ad/5998405041?se=_NXCau718RGSCe0hnxOY1A&utm_medium=api&utm_source=32de327d&v=94208CA7B005206DE921EAF13106E407AE0CCC4D",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Sr. Full Stack SW Engineer - Angular / .NET / AI Foundry",
-      "company": "Apex Systems",
-      "url": "https://www.adzuna.com/land/ad/5998404670?se=_NXCau718RGSCe0hnxOY1A&utm_medium=api&utm_source=32de327d&v=C516265240D4BAFB79291E055F0EF5E20374D4F1",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Full Stack AI Engineer",
-      "company": "INSPYR Solutions",
-      "url": "https://www.adzuna.com/land/ad/5998245548?se=_NXCau718RGSCe0hnxOY1A&utm_medium=api&utm_source=32de327d&v=4C59736E48B84DA9A9E85E133ADC7168D75F5F30",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Lead Software Engineer - Java/Full Stack",
-      "company": "JPMorgan Chase",
-      "url": "https://www.adzuna.com/details/5998112755?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Senior Software Engineer - Java Full Stack",
-      "company": "Hilton",
-      "url": "https://www.adzuna.com/details/5998107872?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software Engineer II- Full-stack Developer",
-      "company": "Deloitte",
-      "url": "https://www.adzuna.com/details/5998082085?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Software Engineer II- Full-stack Developer",
-      "company": "Deloitte",
-      "url": "https://www.adzuna.com/details/5998081971?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "NASA Spacecraft Data Services Web Software Developer",
-      "company": "CACI International",
-      "url": "https://www.adzuna.com/details/6000500472?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Systems Engineer",
-      "company": "Actalent",
-      "url": "https://www.adzuna.com/land/ad/6000488103?se=fJXZbu718RGj6o5JssM-ew&utm_medium=api&utm_source=32de327d&v=14AC6413085794479078AE1A39530C781EA8A139",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Lead Software Engineer - Data, AI, ML",
-      "company": "JPMorgan Chase Bank, N.A.",
-      "url": "https://www.adzuna.com/details/6000452616?utm_medium=api&utm_source=32de327d",
-      "provider": "adzuna"
-    },
-    {
-      "title": "Applications Engineer - C&I BESS",
-      "company": "Generac Power Systems",
-      "url": "https://www.adzuna.com/details/5999917074?utm_medium=api&utm_source=32de327d",
+      "title": "Systems and Mechanical Design Engineer III",
+      "company": "Acutronic",
+      "url": "https://www.adzuna.com/details/6000249488?utm_medium=api&utm_source=32de327d",
       "provider": "adzuna"
     }
   ],
-  "generated_at": "2026-12-12T05:39:56.518488+00:00"
+  "generated_at": "2026-12-12T05:49:55.877691+00:00"
 }

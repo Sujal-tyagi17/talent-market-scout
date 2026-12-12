@@ -1,90 +1,88 @@
-# Talent Market Brief: Software Engineer - Texas, USA
+# Talent Market Brief: Software Engineer - Austin, Texas, USA
 
-_Generated 2026-12-12T05:39:56.518488+00:00 | thread `scout-7bc265c8ffbd` | data: adzuna_live_
+_Generated 2026-12-12T05:49:55.877691+00:00 | thread `scout-92c30296cf02` | data: adzuna_live_
 
 ## Executive Summary
 
-An analysis of 81 relevant postings from 44 unique employers indicates a hard to fill hiring outlook for Software Engineer roles in Texas, USA. All 81 postings occurred within the recent 7-day window.
+Analysis of 41 relevant postings across 28 unique employers indicates a competitive hiring outlook for Software Engineer roles in Austin, Texas. With 40 postings occurring in the last 7 days and an employer-disclosed median salary of 165,625.0 USD, talent acquisition is moving rapidly.
 
 ## Demand and Volume
 
-- Relevant postings analysed: **81** (raw retrieved: 320) - confidence **High**
-- Named employers hiring: **44**; top-5 share 33.3%
-- Recency: 0-7 days: 81
+- Relevant postings analysed: **41** (raw retrieved: 263) - confidence **Medium**
+- Named employers hiring: **28**; top-5 share 43.9%
+- Recency: 0-7 days: 40, 15-30 days: 1
 
 | Employer | Postings |
 |---|---|
-| Pinnacle Technical Resources | 8 |
-| Attainx Inc. | 5 |
-| DataAnnotation | 5 |
-| JPMorgan Chase Bank, N.A. | 5 |
-| Maximus | 4 |
-| Apex Systems | 3 |
-| Capital One | 3 |
-| Cisco | 3 |
-| Deloitte | 3 |
-| Oracle | 3 |
+| Oracle Corporation | 10 |
+| Acutronic | 2 |
+| Emerson | 2 |
+| Shree Narayani Networking Solutions Pvt Ltd | 2 |
+| Visa | 2 |
+| Amazon | 1 |
+| Apex Systems | 1 |
+| Capital One | 1 |
+| Care.com | 1 |
+| CDK | 1 |
 
 ## Compensation
 
-- Median: **USD 140,400** per year (confidence **Medium**)
-- Middle 50%: USD 115,000 - USD 170,000
-- Range: USD 70,000 - USD 5,840,640
-- Salary disclosure: 40.7% of postings; usable observations n=33
-- Note: 48 postings carried Adzuna-estimated salaries; excluded as not employer-disclosed.
-- Note: Pay period inferred from magnitude for 31 of 33 salaries (no explicit period in text).
-- Note: Source pay periods: annual 32, weekly 1; all converted to annual.
+- Median: **USD 165,625** per year (confidence **Low**)
+- Middle 50%: USD 142,525 - USD 184,625
+- Range: USD 79,000 - USD 247,000
+- Salary disclosure: 19.5% of postings; usable observations n=8
+- Note: 33 postings carried Adzuna-estimated salaries; excluded as not employer-disclosed.
+- Note: Pay period inferred from magnitude for 7 of 8 salaries (no explicit period in text).
 
 ## Skills Intelligence
 
 | Skill | Postings | % of postings | Confidence |
 |---|---|---|---|
-| Java | 13 | 16.0% | Medium |
-| AWS | 10 | 12.3% | Medium |
-| C# | 9 | 11.1% | Medium |
-| Python | 8 | 9.9% | Medium |
-| SQL | 8 | 9.9% | Medium |
-| Machine Learning | 7 | 8.6% | Medium |
-| REST APIs | 7 | 8.6% | Medium |
-| Agile | 6 | 7.4% | Medium |
-| JavaScript | 5 | 6.2% | Medium |
-| React | 5 | 6.2% | Medium |
-| TypeScript | 4 | 4.9% | Low |
-| Azure | 3 | 3.7% | Low |
-| C++ | 2 | 2.5% | Low |
-| Linux | 2 | 2.5% | Low |
-| Oracle | 2 | 2.5% | Low |
+| Oracle | 7 | 17.1% | Medium |
+| SQL | 4 | 9.8% | Low |
+| Java | 3 | 7.3% | Low |
+| C# | 2 | 4.9% | Low |
+| Python | 2 | 4.9% | Low |
+| AWS | 1 | 2.4% | Low |
+| Agile | 1 | 2.4% | Low |
+| Machine Learning | 1 | 2.4% | Low |
+| React | 1 | 2.4% | Low |
+| Spark | 1 | 2.4% | Low |
+| Stakeholder Management | 1 | 2.4% | Low |
+| TypeScript | 1 | 2.4% | Low |
 
 ## Recommendations
 
 - **Suggested job title:** Software Engineer
-- **Salary band:** USD 115,000 - USD 170,000 per year
-- **Priority skills:** Java, AWS, C#, Python, SQL
-- Reasoning: The suggested title aligns with the core role while offering a recommended salary band between 115000.0 and 170000.0 USD, backed by top required skills like Java and AWS. Middle 50% (P25-P75) of 33 employer-disclosed salaries, rounded; positions the offer at market without overpaying.
+- **Salary band:** USD 143,000 - USD 185,000 per year
+- **Priority skills:** Oracle, SQL, Java, C#, Python
+- Reasoning: The suggested job title aligns with the primary market demand, backed by a recommended salary band of 143,000.0 to 185,000.0 USD and core skills like Oracle and SQL. Middle 50% (P25-P75) of 8 employer-disclosed salaries, rounded; positions the offer at market without overpaying.
 
 ## Hiring Outlook
 
-**Hard to fill** (confidence Medium) - 81 relevant postings from 44 employers, 100% posted in the last 14 days, ~1.2 tracked skills per posting (score 5/6).
+**Competitive** (confidence Medium) - 41 relevant postings from 28 employers, 98% posted in the last 14 days, ~0.6 tracked skills per posting (score 4/6).
 
 _Directional assessment from demand-side job-posting evidence only; it does not measure candidate supply or applicant-to-job ratios._
 
 ## Insights
 
-- **Demand volume** [High, observed, n=81]: 81 relevant postings after deduplication and filtering (320 raw results retrieved).  
-  _Why this confidence: n=81 (>= 50), coverage 100% (>= 60%), consistent evidence_
-- **Hiring employers** [High, observed, n=81]: 44 named employers; top hirer Pinnacle Technical Resources with 8 postings; top-5 employers hold 33.3% of postings.  
-  _Why this confidence: n=81 (>= 50), coverage 100% (>= 60%), consistent evidence_
-- **Posting recency** [High, observed, n=81]: 81 of 81 postings (100%) were posted in the last 7 days.  
-  _Why this confidence: n=81 (>= 50), coverage 100% (>= 60%), consistent evidence_
-- **Compensation** [Medium, observed, n=33]: Median USD 140,400/year; middle 50% USD 115,000-USD 170,000; 40.7% of postings disclose pay.  
-  _Why this confidence: n=33, below 50 for High, coverage 41% below 60%_
-- **Most requested skills** [Medium, observed, n=81]: Top skills: Java (16.0%), AWS (12.3%), C# (11.1%).  
+- **Demand volume** [Medium, observed, n=41]: 41 relevant postings after deduplication and filtering (263 raw results retrieved).  
+  _Why this confidence: n=41, below 50 for High_
+- **Hiring employers** [Medium, observed, n=41]: 28 named employers; top hirer Oracle Corporation with 10 postings; top-5 employers hold 43.9% of postings.  
+  _Why this confidence: n=41, below 50 for High_
+- **Posting recency** [Medium, observed, n=41]: 40 of 41 postings (98%) were posted in the last 7 days.  
+  _Why this confidence: n=41, below 50 for High_
+- **Compensation** [Low, observed, n=8]: Median USD 165,625/year; middle 50% USD 142,525-USD 184,625; 19.5% of postings disclose pay.  
+  _Why this confidence: n=8 (< 20), coverage 20%; treat as indicative only_
+- **Most requested skills** [Medium, observed, n=41]: Top skills: Oracle (17.1%), SQL (9.8%), Java (7.3%).  
   _Why this confidence: Counted once per posting via a fixed normalisation dictionary; API descriptions are truncated snippets, so frequencies are lower bounds (confidence capped at Medium)._
-- **Top Employer Activity** [Medium, LLM interpretation, n=81]: Pinnacle Technical Resources leads with 8 postings, followed by Attainx Inc., DataAnnotation, and JPMorgan Chase Bank, N.A. with 5 postings each.  
+- **Recency of Postings** [Medium, LLM interpretation, n=41]: 40 out of 41 postings occurred within the 0-7 days window, showing immediate hiring activity.  
   _Why this confidence: LLM interpretation of the observed statistics above; not an independent data point._
-- **Salary Range** [Medium, LLM interpretation, n=81]: The median salary is 140400.0 USD, with a 25th percentile of 115000.0 USD and a 75th percentile of 170000.0 USD based on a sample size of 33.  
+- **Top Employers** [Medium, LLM interpretation, n=41]: Oracle Corporation leads hiring with 10 postings.  
   _Why this confidence: LLM interpretation of the observed statistics above; not an independent data point._
-- **Top In-Demand Skills** [Medium, LLM interpretation, n=81]: Java is the most requested skill appearing in 16.0 percent of postings, followed by AWS at 12.3 percent and C# at 11.1 percent.  
+- **Salary Range** [Medium, LLM interpretation, n=41]: The 8 employer-disclosed salaries show a 25th percentile of 142,525.0 USD and a 75th percentile of 184,625.0 USD.  
+  _Why this confidence: LLM interpretation of the observed statistics above; not an independent data point._
+- **Top Skill Demand** [Medium, LLM interpretation, n=41]: Oracle appears in 17.1 percent of postings, followed by SQL at 9.8 percent.  
   _Why this confidence: LLM interpretation of the observed statistics above; not an independent data point._
 
 ## Confidence and Limitations
@@ -92,49 +90,51 @@ _Directional assessment from demand-side job-posting evidence only; it does not 
 - Based only on postings returned by the Adzuna API for the executed queries; not the entire job market.
 - Outlook reflects demand-side posting evidence only, not candidate supply or applicant ratios.
 - Adzuna returns truncated description snippets, so skill frequencies are lower bounds.
+- Low sample size: 41 relevant postings vs target 50.
+- Only 8 postings had usable employer-disclosed salaries.
 
 ## Run Notes
 
 - Original request: `{"role": "Engineer", "location": "Texas, USA"}`
-- Final request: `{"role": "Software Engineer", "location": "Texas, USA"}`
+- Final request: `{"role": "Software Engineer", "location": "Austin, Texas, USA"}`
 - Clarification Q&A:
-  - Q: What specific type of engineering role are you looking for, such as Software, Civil, Mechanical, or Electrical?  
+  - Q: Are you looking for Software, Civil, Mechanical, Electrical, or another type of Engineer?  
     A: Software
-  - Q: What software specialization are you hiring for, such as Full Stack, Frontend, Backend, or DevOps?  
-    A: (blank)
-- Assumptions: Searching all of Texas because no specific city was provided; Assumed Software Engineering based on user clarification; Searching all of Texas because no city was specified; Software specialization not specified by user; Request still ambiguous after 2 clarification round(s); searching for 'Software Engineer' in 'Texas, USA' as stated. Results may mix specialisations, so confidence is reduced.
+  - Q: Would you like to search across the entire state of Texas, or focus on a particular city or metro area like Austin, Dallas, or Houston?  
+    A: Austin
+- Assumptions: none
 - Plan edited by user: False
 - Search broadening retries: 2
-- Queries executed (9): `applications engineer|texas|us|60`, `backend developer|texas|us|60`, `full stack engineer|texas|us|120`, `software developer|texas|us|30`, `software development engineer|texas|us|120`, `software engineer|texas|us|30`, `software programmer|texas|us|30`, `systems engineer|texas|us|60`, `technical solutions engineer|texas|us|120`
-- Postings retrieved: 320; analysed: 81; batches: 1
+- Queries executed (9): `application developer|austin|us|60`, `backend developer|austin|us|60`, `software developer|austin, tx|us|120`, `software developer|austin|us|30`, `software engineer|austin, tx|us|120`, `software engineer|austin|us|30`, `software engineer|greater austin, tx|us|120`, `software programmer|austin|us|30`, `systems engineer|austin|us|60`
+- Postings retrieved: 263; analysed: 41; batches: 1
 - Narrative source: llm
 
 ## Sources
 
-81 postings; first 25 shown (full list in CSV/JSON).
+41 postings; first 25 shown (full list in CSV/JSON).
 
 - [Staff Software Engineer, Enterprise Infrastructure](https://www.adzuna.com/details/6000646528?utm_medium=api&utm_source=32de327d) - T1 Energy
-- [KG-3X Software Programmer (Cryptologic Systems)](https://www.adzuna.com/details/6000620056?utm_medium=api&utm_source=32de327d) - Attainx Inc.
-- [Cryptographic Enterprise Management (CEM) Software Programmer](https://www.adzuna.com/details/6000620050?utm_medium=api&utm_source=32de327d) - Attainx Inc.
-- [VACM Software Programmer (Cryptologic Systems)](https://www.adzuna.com/details/6000620037?utm_medium=api&utm_source=32de327d) - Attainx Inc.
-- [Remote Re-Key (RRK) Software Programmer - Lackland AFB](https://www.adzuna.com/details/6000620016?utm_medium=api&utm_source=32de327d) - Attainx Inc.
-- [Sr. Software Developer - Platform Engineering](https://www.adzuna.com/details/6000586810?utm_medium=api&utm_source=32de327d) - WorkNovas LLC
-- [Senior Software Engineer](https://www.adzuna.com/details/6000584058?utm_medium=api&utm_source=32de327d) - TekWissen LLC
-- [Software Engineer - REMOTE](https://www.adzuna.com/details/6000583990?utm_medium=api&utm_source=32de327d) - The Structures Company
-- [Java Senior Software Engineer](https://www.adzuna.com/details/6000583425?utm_medium=api&utm_source=32de327d) - ReqRoute,Inc
-- [Senior .NET Full-Stack Software Engineer](https://www.adzuna.com/details/6000583274?utm_medium=api&utm_source=32de327d) - VDart Inc
-- [Summer 2027 FinTech Platforms Software Engineer Internship](https://www.adzuna.com/details/6000583210?utm_medium=api&utm_source=32de327d) - T-Mobile USA, Inc.
-- [Senior Full Stack Software Engineer – Java/Spring Boot & Angular/React](https://www.adzuna.com/details/6000570381?utm_medium=api&utm_source=32de327d) - Pinnacle Technical Resources
-- [Full Stack Software Engineer – Python, React & AWS](https://www.adzuna.com/details/6000570306?utm_medium=api&utm_source=32de327d) - Pinnacle Technical Resources
-- [Senior CRM Software Engineer – Siebel / Dynamics 365](https://www.adzuna.com/details/6000565298?utm_medium=api&utm_source=32de327d) - Pinnacle Technical Resources
-- [Software Engineer-Other - Advanced](https://www.adzuna.com/details/6000565021?utm_medium=api&utm_source=32de327d) - Pinnacle Technical Resources
-- [Senior Software Engineer – Agentic AI Platform](https://www.adzuna.com/details/6000564970?utm_medium=api&utm_source=32de327d) - Pinnacle Technical Resources
-- [Senior Software Engineer- Ab Initio Developer](https://www.adzuna.com/details/6000564878?utm_medium=api&utm_source=32de327d) - Pinnacle Technical Resources
-- [Senior Full Stack .NET Engineer](https://www.adzuna.com/details/6000564321?utm_medium=api&utm_source=32de327d) - Pinnacle Technical Resources
-- [Software Engineer](https://www.adzuna.com/details/6000563923?utm_medium=api&utm_source=32de327d) - Genesis10
-- [Software Engineer-Other - Advanced](https://www.adzuna.com/details/6000563872?utm_medium=api&utm_source=32de327d) - Pinnacle Technical Resources
-- [Software Applications Engineer](https://www.adzuna.com/details/6000556917?utm_medium=api&utm_source=32de327d) - BC Forward
-- [Sr. Software Engineer (C++)](https://www.adzuna.com/details/6000556152?utm_medium=api&utm_source=32de327d) - Drevol
-- [Senior Embedded Software Engineer](https://www.adzuna.com/details/6000554937?utm_medium=api&utm_source=32de327d) - Russ Hadick & Associates
-- [Software Engineer (Hybrid) - 29368](https://www.adzuna.com/details/6000554955?utm_medium=api&utm_source=32de327d) - HII's Mission Technologies division
-- [PIDS Software Programmer (Java/Oracle)](https://www.adzuna.com/details/6000620031?utm_medium=api&utm_source=32de327d) - Attainx Inc.
+- [GPS HST Software Engineer III](https://www.adzuna.com/details/6000452337?utm_medium=api&utm_source=32de327d) - Deloitte
+- [Senior Software Engineer (.NET C# and SQL)](https://www.adzuna.com/details/6000450672?utm_medium=api&utm_source=32de327d) - Fathom Management LLC
+- [Software Developer 2](https://www.adzuna.com/land/ad/6000390937?se=6qNQrO_18RGJ94TsUReB4g&utm_medium=api&utm_source=32de327d&v=256CD8673E4C166673B01BEF272151FEAB50131A) - Oracle Corporation
+- [Senior Software Engineer, Core Infrastructure](https://www.adzuna.com/land/ad/6000390924?se=6qNQrO_18RGJ94TsUReB4g&utm_medium=api&utm_source=32de327d&v=610BFEC149054D3406B2FDDEB7682F532A717059) - Oracle Corporation
+- [Software Developer 3](https://www.adzuna.com/land/ad/6000390895?se=6qNQrO_18RGJ94TsUReB4g&utm_medium=api&utm_source=32de327d&v=E69EB4DE40DF8ABD1C7D8586F97FF66826FB2321) - Oracle Corporation
+- [Principal Java Full Stack Engineer](https://www.adzuna.com/land/ad/6000301951?se=6qNQrO_18RGJ94TsUReB4g&utm_medium=api&utm_source=32de327d&v=3D0F65888FE918B9307CBB318F003F8105D2810B) - QUANTUM TECHNOLOGIES LLC
+- [Application Software Engineer 2](https://www.adzuna.com/details/5999928911?utm_medium=api&utm_source=32de327d) - Oracle
+- [Senior Application Software Engineer](https://www.adzuna.com/details/5999928819?utm_medium=api&utm_source=32de327d) - Oracle
+- [Application Software Engineer 1](https://www.adzuna.com/details/5999928661?utm_medium=api&utm_source=32de327d) - Oracle
+- [Principal Data Systems Software Engineer - Graal Platform](https://www.adzuna.com/details/5999928716?utm_medium=api&utm_source=32de327d) - Oracle
+- [Software Developer 3](https://www.adzuna.com/details/5999928581?utm_medium=api&utm_source=32de327d) - Oracle
+- [Software Developer 2](https://www.adzuna.com/details/5999928568?utm_medium=api&utm_source=32de327d) - Oracle
+- [Associate Engineer, Software Engineering](https://www.adzuna.com/details/5999925945?utm_medium=api&utm_source=32de327d) - Maximus
+- [Senior Software Engineer](https://www.adzuna.com/details/5999922657?utm_medium=api&utm_source=32de327d) - Indeed
+- [Cloud Platform Software Engineer - Global Connected Vehicle Platform](https://www.adzuna.com/details/5999916860?utm_medium=api&utm_source=32de327d) - Ford Motor Company
+- [Staff Software Engineer, Data Platform](https://www.adzuna.com/details/5999906419?utm_medium=api&utm_source=32de327d) - Coinbase
+- [Software Engineer Full Stack / Backend I (Full Time) - United States](https://www.adzuna.com/details/5999906028?utm_medium=api&utm_source=32de327d) - Cisco
+- [Senior Director, Full-stack Engineer (Remote-Eligible) - Global Payment Network](https://www.adzuna.com/details/5999904180?utm_medium=api&utm_source=32de327d) - Capital One
+- [Software Verification Engineer - Networking](https://www.adzuna.com/details/5999796657?utm_medium=api&utm_source=32de327d) - NVIDIA
+- [Principal Software Engineer](https://www.adzuna.com/details/5999648599?utm_medium=api&utm_source=32de327d) - Care.com
+- [Staff Software Engineer](https://www.adzuna.com/details/5999600918?utm_medium=api&utm_source=32de327d) - Esper
+- [Software Engineer – Identity Management](https://www.adzuna.com/land/ad/5999416543?se=xNQ_re_18RGSCe0hnxOY1A&utm_medium=api&utm_source=32de327d&v=FFA887A159F754E864425908D17C8ECD3C5E4F2F) - eBay
+- [Senior Software Engineer, Documents](https://www.adzuna.com/details/5999404495?utm_medium=api&utm_source=32de327d) - GoodLeap
+- [Software Engineer](https://www.adzuna.com/details/5999307225?utm_medium=api&utm_source=32de327d) - Emerson
