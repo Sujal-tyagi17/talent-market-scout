@@ -85,7 +85,7 @@ ui/         Streamlit components and dashboard
 config/     settings from .env
 tests/      pytest suite with mocked APIs
 scripts/    sample runner and LLM key check
-docs/       architecture, write-up, demo script
+docs/       architecture and write-up
 ```
 
 ## Limitations
@@ -100,4 +100,3 @@ docs/       architecture, write-up, demo script
 
 - [Architecture](docs/architecture.md): graph, state and the rules behind each calculation
 - [Write-up](docs/writeup.md): one-page assessment summary
-- [Demo script](docs/demo_script.md): 2–3 minute walkthrough
