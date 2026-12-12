@@ -62,7 +62,7 @@ pytest -q                     # 75 tests, mocked APIs, no keys needed
 python -m scripts.check_llm   # checks your Gemini / Groq keys work
 ```
 
-To run the live tests against the real APIs, set `RUN_LIVE_TESTS=1` first.
+To run the live tests against the real APIs (both sample scenarios, checking that the graph actually pauses and resumes), set `RUN_LIVE_TESTS=1` first. On Windows PowerShell: `$env:RUN_LIVE_TESTS="1"; pytest tests/test_integration_live.py -v -s`.
 
 ## Sample runs
 
@@ -70,8 +70,8 @@ Both samples are real runs against the live Adzuna API (`samples/`):
 
 | Sample | What happened |
 |---|---|
-| `clear_request`: Data Analyst, Bangalore, junior | No questions needed. Found 43 relevant postings from 34 employers; below the target of 50 after 2 broadening retries, so the low sample size is flagged. Only 2 postings disclosed salary, so pay figures are marked Low confidence. |
-| `ambiguous_request`: Engineer, Texas | The agent paused and asked for the engineering type and the city, resumed with *Software* and *Austin*, and found 41 postings from 28 employers. |
+| `clear_request`: Data Analyst, Bangalore, entry-level | No questions needed. Found 51 relevant postings from 42 employers after 2 broadening retries; the brief states that the search was widened to Karnataka and the seniority filter relaxed. Only 3 postings disclosed salary, so pay figures are marked Low confidence. |
+| `ambiguous_request`: Engineer, Texas | The graph paused and asked for the engineering type and the city, resumed on the same thread with *Software* and *Austin*, and found 41 postings from 28 employers. |
 
 Regenerate them with `python -m scripts.run_sample --scenario clear_request` (or `ambiguous_request`).
 
