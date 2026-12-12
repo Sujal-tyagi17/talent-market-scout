@@ -163,7 +163,7 @@ def make_nodes(llm: Optional[LLMProvider], settings: Settings) -> dict[str, Any]
                                      f"Clarification answers so far: {json.dumps(state.get('clarification_answers', {}))}")]
                 assessment = llm.structured(ClarityAssessment, msgs)
             except LLMError as exc:
-                fallbacks.append(f"assess_clarity: LLM failed ({str(exc)[:160]}); used rule-based check")
+                fallbacks.append(f"assess_clarity: LLM failed ({_err(exc)}); used rule-based check")
                 assessment = heuristic_clarity(req)
         else:
             fallbacks.append("assess_clarity: no LLM configured; used rule-based check")
@@ -238,7 +238,7 @@ def make_nodes(llm: Optional[LLMProvider], settings: Settings) -> dict[str, Any]
                     HumanMessage(f"Request: {json.dumps(req)}\nQ&A: {json.dumps(answers)}"),
                 ])
             except LLMError as exc:
-                fallbacks.append(f"clarify: LLM refinement failed ({str(exc)[:160]}); used rule-based merge")
+                fallbacks.append(f"clarify: LLM refinement failed ({_err(exc)}); used rule-based merge")
         else:
             fallbacks.append("clarify: no LLM configured; used rule-based merge")
         if refinement is None:
@@ -306,7 +306,7 @@ def make_nodes(llm: Optional[LLMProvider], settings: Settings) -> dict[str, Any]
                                  f"Assumptions: {state.get('assumptions', [])}"),
                 ])
             except LLMError as exc:
-                fallbacks.append(f"plan_search: LLM failed ({str(exc)[:160]}); used rule-based plan")
+                fallbacks.append(f"plan_search: LLM failed ({_err(exc)}); used rule-based plan")
         else:
             fallbacks.append("plan_search: no LLM configured; used rule-based plan")
         if plan is None:
@@ -399,7 +399,7 @@ def make_nodes(llm: Optional[LLMProvider], settings: Settings) -> dict[str, Any]
                     if budget <= 0:
                         break
             except Exception as exc:  # model/tool-binding failure: fall back, never invent
-                fallbacks.append(f"fetch_jobs: tool-calling model failed ({type(exc).__name__}: {str(exc)[:120]})")
+                fallbacks.append(f"fetch_jobs: tool-calling model failed ({_err(exc)})")
             if not used_model:
                 fallbacks.append("fetch_jobs: model issued no tool calls; executed plan queries directly")
         elif model is None and pending:
@@ -490,7 +490,7 @@ def make_nodes(llm: Optional[LLMProvider], settings: Settings) -> dict[str, Any]
                                  f"Retry number: {retry}"),
                 ])
             except LLMError as exc:
-                fallbacks.append(f"broaden_search: LLM failed ({str(exc)[:160]}); used rule-based broadening")
+                fallbacks.append(f"broaden_search: LLM failed ({_err(exc)}); used rule-based broadening")
         else:
             fallbacks.append("broaden_search: no LLM configured; used rule-based broadening")
         if proposal is None:
@@ -621,7 +621,7 @@ def make_nodes(llm: Optional[LLMProvider], settings: Settings) -> dict[str, Any]
                     fallbacks.append("generate_brief: LLM summary cited numbers not in FACTS; used template summary")
                     narrative.summary = template_narrative(facts).summary
             except LLMError as exc:
-                fallbacks.append(f"generate_brief: LLM failed ({str(exc)[:160]}); used template narrative")
+                fallbacks.append(f"generate_brief: LLM failed ({_err(exc)}); used template narrative")
         else:
             fallbacks.append("generate_brief: no LLM configured; used template narrative")
         if narrative is None:
@@ -711,6 +711,12 @@ def make_nodes(llm: Optional[LLMProvider], settings: Settings) -> dict[str, Any]
         "analyze_batch": analyze_batch_node, "merge_analysis": merge_analysis,
         "generate_brief": generate_brief, "abort": abort,
     }
+
+
+def _err(exc: Exception, limit: int = 600) -> str:
+    """Error text for run notes: long enough to show every model's failure reason."""
+    text = str(exc).replace("\n", " ")
+    return text[:limit] + ("..." if len(text) > limit else "")
 
 
 def _all_questions(state: AgentState) -> list[str]:

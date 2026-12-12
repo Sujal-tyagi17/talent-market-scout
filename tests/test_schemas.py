@@ -123,3 +123,32 @@ def test_structured_raises_clear_error_when_all_fail():
 def test_settings_redact_secrets():
     red = get_settings().redacted()
     assert red["adzuna_app_key"] == "***set***" and "test-key-456" not in json.dumps(red)
+
+
+def test_tool_model_falls_back_and_reports_every_error():
+    from services.llm import _FallbackToolModel
+
+    class Boom:
+        def __init__(self, msg):
+            self.msg = msg
+
+        def invoke(self, m):
+            raise RuntimeError(self.msg)
+
+    class Ok:
+        def invoke(self, m):
+            return "ok"
+
+    assert _FallbackToolModel([("a", Boom("429")), ("b", Ok())]).invoke([]) == "ok"
+    with pytest.raises(LLMError) as e:
+        _FallbackToolModel([("gemini", Boom("429 RESOURCE_EXHAUSTED")), ("groq", Boom("model decommissioned"))]).invoke([])
+    assert "RESOURCE_EXHAUSTED" in str(e.value) and "decommissioned" in str(e.value)
+
+
+def test_rate_limiter_configured_from_settings(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    monkeypatch.setenv("GEMINI_RPM", "6")
+    p = LLMProvider(get_settings())
+    assert p._models[0][1].rate_limiter is not None
+    monkeypatch.setenv("GEMINI_RPM", "0")
+    assert LLMProvider(get_settings())._models[0][1].rate_limiter is None

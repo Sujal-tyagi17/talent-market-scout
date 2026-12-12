@@ -71,6 +71,10 @@ class Settings:
     llm_temperature: float = field(default_factory=lambda: _float("LLM_TEMPERATURE", 0.1))
     llm_timeout_s: float = field(default_factory=lambda: _float("LLM_TIMEOUT_S", 45))
     llm_max_retries: int = field(default_factory=lambda: _int("LLM_MAX_RETRIES", 2))
+    # Client-side pacing (requests per minute) so free-tier keys are not exhausted by bursts.
+    # Set to 0 to disable. Check your own limits in AI Studio / the Groq console.
+    gemini_rpm: float = field(default_factory=lambda: _float("GEMINI_RPM", 8))
+    groq_rpm: float = field(default_factory=lambda: _float("GROQ_RPM", 25))
 
     # Jobs API
     adzuna_base_url: str = field(

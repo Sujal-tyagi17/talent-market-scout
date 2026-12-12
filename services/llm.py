@@ -17,6 +17,7 @@ import logging
 from typing import Any, Optional, Sequence, Type, TypeVar
 
 from langchain_core.messages import BaseMessage, HumanMessage
+from langchain_core.rate_limiters import InMemoryRateLimiter
 from pydantic import BaseModel, ValidationError
 
 from config.settings import Settings, get_settings
@@ -46,6 +47,7 @@ class LLMProvider:
                         temperature=s.llm_temperature,
                         max_retries=s.llm_max_retries,
                         timeout=s.llm_timeout_s,
+                        rate_limiter=_limiter(s.gemini_rpm),
                     ),
                 )
             )
@@ -61,6 +63,7 @@ class LLMProvider:
                         temperature=s.llm_temperature,
                         max_retries=s.llm_max_retries,
                         request_timeout=s.llm_timeout_s,
+                        rate_limiter=_limiter(s.groq_rpm),
                     ),
                 )
             )
@@ -105,18 +108,39 @@ class LLMProvider:
                 except Exception as exc:  # network, auth, rate limit after SDK retries
                     errors.append(f"{name}: {type(exc).__name__}: {_short(exc)}")
                     break  # move to fallback model
-            logger.warning("Structured output failed on %s; trying fallback if any", name)
-        raise LLMError("; ".join(errors))
+            logger.warning("Structured output failed on %s: %s", name, errors[-1] if errors else "")
+        raise LLMError(" | ".join(errors))
 
     # ------------------------------------------------------------------ tools
     def tool_model(self, tools: Sequence[Any]):
         if not self._models:
             return None
-        bound = [m.bind_tools(list(tools)) for _, m in self._models]
-        primary, *fallbacks = bound
-        return primary.with_fallbacks(fallbacks) if fallbacks else primary
+        return _FallbackToolModel([(name, m.bind_tools(list(tools))) for name, m in self._models])
 
 
-def _short(exc: Exception, limit: int = 300) -> str:
+class _FallbackToolModel:
+    """Tries each tool-bound model in order; if all fail, raises LLMError naming every failure."""
+
+    def __init__(self, models: list[tuple[str, Any]]):
+        self.models = models
+
+    def invoke(self, messages):
+        errors = []
+        for name, model in self.models:
+            try:
+                return model.invoke(messages)
+            except Exception as exc:  # rate limit, auth, network, bad model name
+                errors.append(f"{name}: {type(exc).__name__}: {_short(exc)}")
+                logger.warning("Tool-calling model %s failed: %s", name, _short(exc, 500))
+        raise LLMError(" | ".join(errors))
+
+
+def _limiter(rpm: float) -> Optional[InMemoryRateLimiter]:
+    if not rpm or rpm <= 0:
+        return None
+    return InMemoryRateLimiter(requests_per_second=rpm / 60.0, check_every_n_seconds=0.1, max_bucket_size=1)
+
+
+def _short(exc: Exception, limit: int = 220) -> str:
     text = str(exc).replace("\n", " ")
     return text[:limit] + ("..." if len(text) > limit else "")
