@@ -32,7 +32,7 @@ SCENARIOS = {
 ANSWERS = [
     # Most specific first: location questions often also contain words like "focus".
     (("city", "metro", "all of", "entire", "whole state", "statewide"), "Austin"),
-    (("language", "stack", "framework", "technolog"), "Python"),
+    (("language", "stack for", "tech stack", "framework"), "Python"),
     (("specialization", "specialisation", "frontend", "backend", "full stack"), "Backend"),
     (("kind", "discipline", "type", "which engineer", "field"), "Software"),
     (("senior", "level", "experience"), "Mid-level"),
