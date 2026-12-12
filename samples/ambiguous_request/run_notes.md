@@ -1,12 +1,14 @@
-# Run notes - thread scout-92c30296cf02
+# Run notes - thread scout-01333f41cb8f
 
 Data source: **adzuna_live**
 
 ## Questions asked
-- Are you looking for Software, Civil, Mechanical, Electrical, or another type of Engineer?
+- What specific type of engineer are you looking for, such as Software, Civil, Mechanical, or Electrical?
   - Answer: Software
-- Would you like to search across the entire state of Texas, or focus on a particular city or metro area like Austin, Dallas, or Houston?
+- Would you like to search across all of Texas, or are you targeting a particular city or metro area like Austin, Dallas, or Houston?
   - Answer: Austin
+- What primary programming languages, tech stacks, or domains are you targeting (e.g., Full Stack, Backend Python/Java, Frontend React, or DevOps)?
+  - Answer: Python
 
 ## Assumptions
 - none
@@ -15,28 +17,30 @@ Data source: **adzuna_live**
 1. intake: Engineer @ Texas, USA
 2. assess_clarity: ambiguous (round 0)
 3. clarify: resumed with 2 answer(s) -> Software Engineer @ Austin, Texas, USA
-4. assess_clarity: clear (round 1)
-5. plan: dropped unrelated title variants ['SWE']
-6. plan_search: 4 titles, country=us, where='Austin'
-7. approve_plan: approved as proposed
-8. fetch_jobs: 3 tool call(s), 83 postings (model-directed)
-9. fetch_jobs: queries ['software developer|austin|us|30', 'software engineer|austin|us|30', 'software programmer|austin|us|30']
-10. dedupe_filter: 83 raw -> 74 unique (9 duplicates) -> 24 relevant (dropped {'title_mismatch': 50, 'seniority_mismatch': 0})
-11. check_results: 24/50 relevant postings, retries=0 -> insufficient
-12. broaden_search: retry 1: +titles ['Backend Developer', 'Systems Engineer', 'Full Stack Engineer', 'Software Development Engineer']; max_days_old -> 60
-13. fetch_jobs: 3 tool call(s), 90 postings (model-directed)
-14. fetch_jobs: queries ['application developer|austin|us|60', 'backend developer|austin|us|60', 'systems engineer|austin|us|60']
-15. dedupe_filter: 173 raw -> 134 unique (39 duplicates) -> 41 relevant (dropped {'title_mismatch': 93, 'seniority_mismatch': 0})
-16. check_results: 41/50 relevant postings, retries=1 -> insufficient
-17. broaden_search: retry 2: +titles ['Application Engineer', 'Core Developer']; max_days_old -> 120; location 'Austin' -> 'Greater Austin, TX'
-18. fetch_jobs: 3 tool call(s), 90 postings (model-directed)
-19. fetch_jobs: queries ['software developer|austin, tx|us|120', 'software engineer|austin, tx|us|120', 'software engineer|greater austin, tx|us|120']
-20. dedupe_filter: 263 raw -> 136 unique (127 duplicates) -> 41 relevant (dropped {'title_mismatch': 95, 'seniority_mismatch': 0})
-21. check_results: 41/50 relevant postings, retries=2 -> exhausted
-22. prepare_analysis: 41 postings -> 1 batch(es) of <= 200
-23. analyze_batch[0]: 41 postings, 8 salary observations
-24. merge_analysis: merged 1 batch(es); outlook Competitive
-25. generate_brief: validated MarketBrief (llm narrative)
+4. assess_clarity: ambiguous (round 1)
+5. clarify: resumed with 1 answer(s) -> Python Software Engineer @ Austin, Texas, USA
+6. assess_clarity: clear (round 2)
+7. plan: dropped unrelated title variants ['Software Engineer Python']
+8. plan_search: 4 titles, country=us, where='Austin, TX'
+9. approve_plan: approved as proposed
+10. fetch_jobs: 4 tool call(s), 40 postings (model-directed)
+11. fetch_jobs: queries ['back end python developer|austin, tx|us|30', 'python developer|austin, tx|us|30', 'python programmer|austin, tx|us|30', 'python software engineer|austin, tx|us|30']
+12. dedupe_filter: 40 raw -> 40 unique (0 duplicates) -> 3 relevant (dropped {'title_mismatch': 37, 'seniority_mismatch': 0})
+13. check_results: 3/50 relevant postings, retries=0 -> insufficient
+14. broaden_search: retry 1: +titles ['Backend Software Engineer', 'Python Backend Developer']; max_days_old -> 60
+15. fetch_jobs: 2 tool call(s), 60 postings (model-directed)
+16. fetch_jobs: queries ['backend software engineer|austin, tx|us|60', 'python backend developer|austin, tx|us|60']
+17. dedupe_filter: 100 raw -> 90 unique (10 duplicates) -> 25 relevant (dropped {'title_mismatch': 65, 'seniority_mismatch': 0})
+18. check_results: 25/50 relevant postings, retries=1 -> insufficient
+19. broaden_search: retry 2: +titles ['Back End Engineer', 'Python Software Developer', 'Backend Developer']; max_days_old -> 120; location 'Austin, TX' -> 'Greater Austin, TX'
+20. fetch_jobs: 3 tool call(s), 75 postings (model-directed)
+21. fetch_jobs: queries ['back end engineer|austin, tx|us|120', 'backend developer|austin, tx|us|120', 'python software developer|austin, tx|us|120']
+22. dedupe_filter: 175 raw -> 153 unique (22 duplicates) -> 28 relevant (dropped {'title_mismatch': 125, 'seniority_mismatch': 0})
+23. check_results: 28/50 relevant postings, retries=2 -> exhausted
+24. prepare_analysis: 28 postings -> 1 batch(es) of <= 200
+25. analyze_batch[0]: 28 postings, 5 salary observations
+26. merge_analysis: merged 1 batch(es); outlook Favourable
+27. generate_brief: validated MarketBrief (llm narrative)
 
 ## LLM fallbacks
 - none
@@ -44,13 +48,16 @@ Data source: **adzuna_live**
 ## HITL transcript
 
 ```
-thread_id: scout-92c30296cf02
+thread_id: scout-01333f41cb8f
 request: {"role": "Engineer", "location": "Texas, USA"}
 INTERRUPT clarification round 1:
-  Q: Are you looking for Software, Civil, Mechanical, Electrical, or another type of Engineer?
+  Q: What specific type of engineer are you looking for, such as Software, Civil, Mechanical, or Electrical?
   A: Software
-  Q: Would you like to search across the entire state of Texas, or focus on a particular city or metro area like Austin, Dallas, or Houston?
+  Q: Would you like to search across all of Texas, or are you targeting a particular city or metro area like Austin, Dallas, or Houston?
   A: Austin
-INTERRUPT plan_approval: {"primary_title": "Software Engineer", "alternative_titles": ["Software Developer", "Software Programmer", "Application Developer"], "location": "Austin", "country": "us", "geographic_scope": "city", "seniority_filter": null, "work_mode_filter": null, "employment_type_filter": null, "max_days_old": 30, "target_postings": 50, "keywords": ["Python", "Java", "AWS", "Git", "Agile", "CI/CD"], "rationale": "This plan targets software engineering roles in Austin, Texas using standard industry synonyms to capture a broad range of relevant job postings."}
+INTERRUPT clarification round 2:
+  Q: What primary programming languages, tech stacks, or domains are you targeting (e.g., Full Stack, Backend Python/Java, Frontend React, or DevOps)?
+  A: Python
+INTERRUPT plan_approval: {"primary_title": "Python Software Engineer", "alternative_titles": ["Python Developer", "Back End Python Developer", "Python Programmer"], "location": "Austin, TX", "country": "us", "geographic_scope": "city", "seniority_filter": null, "work_mode_filter": null, "employment_type_filter": null, "max_days_old": 30, "target_postings": 50, "keywords": ["Python", "Django", "Flask", "REST API", "SQL", "AWS", "Microservices"], "rationale": "This search plan targets Python Software Engineer roles in Austin, Texas, using exact alternative job titles and core backend development keywords to capture relevant local listings."}
   -> approved as proposed
 ```
