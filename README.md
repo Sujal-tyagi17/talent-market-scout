@@ -63,7 +63,7 @@ Python 3.11+, LangGraph 1.x, LangChain Core, Gemini (`langchain-google-genai`) w
 | `GEMINI_API_KEY` | https://aistudio.google.com/apikey | Recommended |
 | `GROQ_API_KEY` | https://console.groq.com/keys | Optional fallback |
 
-Model names are configurable (`GEMINI_MODEL`, default `gemini-3.5-flash`; `GROQ_MODEL`, default `llama-3.3-70b-versatile`). If a provider retires a model, change it in `.env`.
+Model names are configurable (`GEMINI_MODEL`, default `gemini-2.5-flash`; `GROQ_MODEL`, default `openai/gpt-oss-120b`). If a provider retires a model, change it in `.env`.
 
 ### 2. Install
 
