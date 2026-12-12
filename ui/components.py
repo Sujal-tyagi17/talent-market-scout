@@ -64,16 +64,3 @@ def outlook_badge(label: str, explanation: str, confidence: str):
 
 def banner(text: str):
     st.markdown(f'<div class="ts-banner">{esc(text)}</div>', unsafe_allow_html=True)
-
-
-def mermaid(code: str, height: int = 760):
-    # Trusted input only: the Mermaid source is generated from our own compiled graph.
-    st.iframe(
-        f"""<!doctype html><html><body style="margin:0;background:#0B0B0D">
-        <div class="mermaid" style="background:#0B0B0D">{html.escape(code)}</div>
-        <script type="module">
-          import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
-          mermaid.initialize({{startOnLoad:true, theme:'dark', themeVariables:{{fontFamily:'Inter'}}}});
-        </script></body></html>""",
-        height=height,
-    )

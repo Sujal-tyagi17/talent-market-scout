@@ -630,8 +630,8 @@ def make_nodes(llm: Optional[LLMProvider], settings: Settings) -> dict[str, Any]
         d, c = a["demand"], a["compensation"]
         band = a["recommended_band"]
         insights = [Insight(**{k: v for k, v in i.items()}) for i in a["insights"]]
-        llm_conf = "Low" if facts["small_sample"] else "Medium"
         for ni in narrative.insights[:4]:
+            llm_conf = _interpretation_confidence(f"{ni.title} {ni.finding}", d, c, a["skills"])
             insights.append(Insight(title=ni.title, finding=ni.finding, confidence=llm_conf,
                                     postings_count=d["relevant_postings"],
                                     reasoning="LLM interpretation of the observed statistics above; not an independent data point.",
@@ -718,6 +718,24 @@ def _err(exc: Exception, limit: int = 600) -> str:
     """Error text for run notes: long enough to show every model's failure reason."""
     text = str(exc).replace("\n", " ")
     return text[:limit] + ("..." if len(text) > limit else "")
+
+
+def _interpretation_confidence(text: str, demand: dict, comp: dict, skills: list[dict]) -> str:
+    """An LLM interpretation never carries more confidence than the data it talks about.
+
+    Uses the lowest confidence among the evidence areas the text mentions (salary,
+    skills, demand), and is capped at Medium because it is not an independent data point.
+    """
+    t = text.lower()
+    rank = {"Low": 0, "Medium": 1, "High": 2}
+    labels = []
+    if re.search(r"salar|pay|compensation|median|ctc|lakh|\binr\b|\busd\b|\bgbp\b", t):
+        labels.append(comp["confidence"])
+    if re.search(r"skill|sql|python|excel|power bi|tableau", t):
+        labels.append(skills[0]["confidence"] if skills else "Low")
+    if not labels or re.search(r"posting|employer|demand|recen|hiring", t):
+        labels.append(demand["confidence"])
+    return min(labels + ["Medium"], key=rank.get)
 
 
 def _broadening_limitations(state: AgentState) -> list[str]:

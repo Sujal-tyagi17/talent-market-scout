@@ -246,9 +246,10 @@ def page_done(values: dict):
                    f"{len(values.get('raw_postings', []))} retrieved. Each links to the original advert.")
         render_postings(values.get("relevant_postings", []))
     with tabs[3]:
-        st.caption("Live render of the compiled StateGraph. Dotted edges are conditional routes.")
-        ui.mermaid(session.mermaid())
-        with st.expander("Mermaid source (if the diagram cannot load its renderer)"):
+        st.caption("Rendered from the compiled StateGraph. Dashed edges are conditional routes; "
+                   "highlighted nodes pause with interrupt().")
+        st.graphviz_chart(session.dot())
+        with st.expander("Mermaid source"):
             st.code(session.mermaid(), language="text")
 
 

@@ -104,3 +104,25 @@ class ScoutSession:
 
     def mermaid(self) -> str:
         return self.graph.get_graph().draw_mermaid()
+
+    def dot(self) -> str:
+        """Graphviz DOT of the compiled graph; conditional edges are dashed."""
+        g = self.graph.get_graph()
+        hitl = {"clarify", "approve_plan"}
+        lines = ['digraph G {', 'bgcolor="transparent"; rankdir=TB; nodesep=0.3; ranksep=0.3; size="7,9";',
+                 'node [shape=box style="rounded,filled" fillcolor="#1c1b2e" color="#7C6CF2" '
+                 'fontcolor="#EDEDEF" fontname="Helvetica" fontsize=11];',
+                 'edge [color="#8A8A93" fontname="Helvetica" fontsize=9];']
+        for node in g.nodes:
+            if node in ("__start__", "__end__"):
+                label = "START" if node == "__start__" else "END"
+                lines.append(f'"{node}" [label="{label}" shape=ellipse fillcolor="#2a2a33" color="#5B5B66"];')
+            elif node in hitl:
+                lines.append(f'"{node}" [label="{node}\\n(interrupt)" fillcolor="#2d2450" penwidth=2];')
+            else:
+                lines.append(f'"{node}";')
+        for e in g.edges:
+            style = ' [style=dashed]' if e.conditional else ''
+            lines.append(f'"{e.source}" -> "{e.target}"{style};')
+        lines.append('}')
+        return "\n".join(lines)

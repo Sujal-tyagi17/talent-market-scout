@@ -162,3 +162,21 @@ def test_brief_discloses_scope_and_seniority_broadening(mock_provider, monkeypat
     assert "widened from 'Bangalore' to 'Karnataka'" in lim
     assert "'Junior' seniority filter was relaxed" in lim
     assert "broadened 2 time(s)" in lim
+
+
+def test_llm_interpretation_never_exceeds_underlying_confidence():
+    """QA fix: a salary interpretation built on Low-confidence pay data must be Low."""
+    from agent.nodes import _interpretation_confidence
+    d, c = {"confidence": "Medium"}, {"confidence": "Low"}
+    skills = [{"confidence": "Low"}]
+    assert _interpretation_confidence("Limited Salary Disclosures: only 2 salaries", d, c, skills) == "Low"
+    assert _interpretation_confidence("Employer Distribution across 38 employers", d, c, skills) == "Medium"
+    assert _interpretation_confidence("Core Skill Demand: SQL leads", d, c, skills) == "Low"
+    assert _interpretation_confidence("Hiring is spread out", {"confidence": "High"}, c, skills) == "Medium"
+
+
+def test_architecture_dot_renders_all_nodes():
+    s = ScoutSession(graph=build_graph(checkpointer=MemorySaver()))
+    dot = s.dot()
+    assert dot.startswith("digraph") and '"clarify"' in dot and "style=dashed" in dot
+    assert dot.count("->") == len(s.graph.get_graph().edges)
