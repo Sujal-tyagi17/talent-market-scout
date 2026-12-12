@@ -58,7 +58,7 @@ Then open http://localhost:8501 and click one of the example requests.
 ## Tests
 
 ```bash
-pytest -q                     # 72 tests, mocked APIs, no keys needed
+pytest -q                     # 73 tests, mocked APIs, no keys needed
 python -m scripts.check_llm   # checks your Gemini / Groq keys work
 ```
 

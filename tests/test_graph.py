@@ -145,3 +145,20 @@ def test_broadening_respects_title_cap(mock_provider, monkeypatch):
     assert len(titles) == MAX_ALT_TITLES and len(set(t.lower() for t in titles)) == len(titles)
     assert out["values"]["broaden_retries"] == 2
     assert any("title cap" in e for e in out["values"]["run_log"])
+
+
+def test_brief_discloses_scope_and_seniority_broadening(mock_provider, monkeypatch):
+    """QA fix: widening location or relaxing seniority must be stated in the brief's limitations."""
+    from agent.schemas import BroadenProposal
+    monkeypatch.setenv("TARGET_POSTINGS", "500")
+    mock_provider(per_query=5)
+    llm = ScriptedLLM(responses={
+        "SearchPlan": [SearchPlan(primary_title="Data Analyst", location="Bangalore", country="in",
+                                  geographic_scope="city", seniority_filter="Junior")],
+        "BroadenProposal": [BroadenProposal(), BroadenProposal(broader_location="Karnataka")],
+    })
+    out = _run_clear(llm)
+    lim = " ".join(out["values"]["brief"]["run_notes"]["limitations"])
+    assert "widened from 'Bangalore' to 'Karnataka'" in lim
+    assert "'Junior' seniority filter was relaxed" in lim
+    assert "broadened 2 time(s)" in lim

@@ -647,6 +647,7 @@ def make_nodes(llm: Optional[LLMProvider], settings: Settings) -> dict[str, Any]
         if c["sample_size"] < settings.medium_conf_min_n:
             limitations.append(f"Only {c['sample_size']} postings had usable employer-disclosed salaries.")
         limitations += [n for n in c["notes"] if "FX" in n or "currency" in n.lower()]
+        limitations += _broadening_limitations(state)
         if state.get("data_source") == "mock_fixture":
             limitations.insert(0, "MOCK TEST RUN: postings come from a synthetic fixture, NOT real market data.")
 
@@ -717,6 +718,27 @@ def _err(exc: Exception, limit: int = 600) -> str:
     """Error text for run notes: long enough to show every model's failure reason."""
     text = str(exc).replace("\n", " ")
     return text[:limit] + ("..." if len(text) > limit else "")
+
+
+def _broadening_limitations(state: AgentState) -> list[str]:
+    """Surface in the brief any broadening that changed WHAT was measured (scope or seniority)."""
+    out = []
+    for line in state.get("run_log", []):
+        if not line.startswith("broaden_search: retry"):
+            continue
+        loc = re.search(r"location '([^']*)' -> '([^']*)'", line)
+        if loc:
+            out.append(f"To reach the sample target, the search area was widened from '{loc.group(1)}' to "
+                       f"'{loc.group(2)}', so figures are not specific to {loc.group(1)}.")
+        sen = re.search(r"relaxed seniority filter '([^']*)'", line)
+        if sen:
+            out.append(f"To reach the sample target, the '{sen.group(1)}' seniority filter was relaxed, so postings "
+                       "of other seniority levels are included.")
+    retries = state.get("broaden_retries", 0)
+    if retries:
+        out.append(f"The search was broadened {retries} time(s) (extra title variants and a longer date range); "
+                   "see Run Notes for each change.")
+    return out
 
 
 def _all_questions(state: AgentState) -> list[str]:
