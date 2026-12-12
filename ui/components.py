@@ -30,11 +30,11 @@ def stepper(active: int, skipped: set[int] = frozenset()):
     st.markdown(f'<div class="ts-steps">{"".join(parts)}</div>', unsafe_allow_html=True)
 
 
-def kpi(label: str, value: str, foot: str = "", chip: str | None = None):
+def kpi(label: str, value: str, foot: str = "", chip: str | None = None, small: bool = False):
     chip_html = f' <span class="ts-chip {esc(chip)}">{esc(chip)}</span>' if chip else ""
     st.markdown(
         f'<div class="ts-card"><div class="ts-kpi-label">{esc(label)}{chip_html}</div>'
-        f'<div class="ts-kpi-value">{esc(value)}</div><div class="ts-kpi-foot">{esc(foot)}</div></div>',
+        f'<div class="ts-kpi-value{" sm" if small else ""}">{esc(value)}</div><div class="ts-kpi-foot">{esc(foot)}</div></div>',
         unsafe_allow_html=True,
     )
 
@@ -64,3 +64,17 @@ def outlook_badge(label: str, explanation: str, confidence: str):
 
 def banner(text: str):
     st.markdown(f'<div class="ts-banner">{esc(text)}</div>', unsafe_allow_html=True)
+
+
+def callout(title: str, items: list[str]):
+    lis = "".join(f"<li>{esc(i)}</li>" for i in items)
+    st.markdown(f'<div class="ts-warn"><div class="ts-warn-title">{esc(title)}</div><ul>{lis}</ul></div>',
+                unsafe_allow_html=True)
+
+
+def result_header(role: str, location: str, live: bool, outlook: str):
+    src = chip("Live Adzuna data", "High") if live else chip("Mock data", "Low")
+    cls = "Hard" if outlook.startswith("Hard") else outlook
+    st.markdown(f'<div class="ts-result-title">{esc(role)} <span class="ts-dim">·</span> {esc(location)}</div>'
+                f'<div style="margin:.3rem 0 .2rem 0">{src}<span class="ts-outlook-badge sm {cls}">{esc(outlook)}</span></div>',
+                unsafe_allow_html=True)

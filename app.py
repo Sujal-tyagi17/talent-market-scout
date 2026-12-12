@@ -17,7 +17,7 @@ from agent.graph import ScoutSession
 from config.settings import get_settings
 from tools.adzuna import COUNTRY_CURRENCY
 from ui import components as ui
-from ui.dashboard import render_brief, render_dashboard, render_postings
+from ui.dashboard import download_buttons, render_brief, render_overview, render_postings, render_run_details
 from ui.styles import CSS
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
@@ -26,19 +26,20 @@ st.set_page_config(page_title="Talent Market Scout", page_icon="◆", layout="wi
 st.markdown(CSS, unsafe_allow_html=True)
 
 NODE_LABELS = {
-    "intake": "Validated hiring request", "assess_clarity": "Assessed request clarity",
-    "clarify": "Applied clarification answers", "plan_search": "Drafted search plan",
-    "approve_plan": "Plan approval", "fetch_jobs": "Called search_jobs tool (Adzuna)",
-    "dedupe_filter": "Deduplicated and filtered postings", "check_results": "Checked sample sufficiency",
-    "broaden_search": "Broadened search", "prepare_analysis": "Split postings into batches",
-    "analyze_batch": "Analysed a batch", "merge_analysis": "Merged batch results",
-    "generate_brief": "Generated validated brief", "abort": "Stopped",
+    "intake": "Checked your request", "assess_clarity": "Checked whether the request is specific enough",
+    "clarify": "Applied your answers", "plan_search": "Drafted a search plan",
+    "approve_plan": "Plan approved", "fetch_jobs": "Searched Adzuna for live postings",
+    "dedupe_filter": "Removed duplicates and unrelated jobs", "check_results": "Checked there is enough data",
+    "broaden_search": "Widened the search", "prepare_analysis": "Prepared the analysis",
+    "analyze_batch": "Analysed a batch of postings", "merge_analysis": "Combined the results",
+    "generate_brief": "Wrote and validated the brief", "abort": "Stopped",
 }
 EXAMPLES = [
-    {"role": "Data Analyst", "location": "Bangalore, India", "seniority": "Entry-level / Junior", "currency": "INR"},
-    {"role": "Engineer", "location": "Texas, USA"},
-    {"role": "Senior Python Developer", "location": "London, UK", "currency": "GBP"},
-    {"role": "Junior Product Manager", "location": "Singapore", "currency": "SGD"},
+    ({"role": "Data Analyst", "location": "Bangalore, India", "seniority": "Entry-level / Junior", "currency": "INR"},
+     "Clear request: goes straight to the plan"),
+    ({"role": "Engineer", "location": "Texas, USA"}, "Vague request: the agent asks questions first"),
+    ({"role": "Senior Python Developer", "location": "London, UK", "currency": "GBP"}, "Senior role in the UK"),
+    ({"role": "Junior Product Manager", "location": "Singapore", "currency": "SGD"}, "Entry-level role in Singapore"),
 ]
 
 
@@ -53,6 +54,7 @@ ss = st.session_state
 ss.setdefault("thread_id", None)
 ss.setdefault("result", None)
 ss.setdefault("skipped_clarify", True)
+ss.setdefault("current_request", None)
 
 
 # ---------------------------------------------------------------- execution helpers
@@ -67,7 +69,8 @@ def run_graph(payload, label: str):
                     detail = ""
                     if isinstance(val, dict) and val.get("run_log"):
                         detail = val["run_log"][-1].split(": ", 1)[-1]
-                    st.write(f"**{NODE_LABELS.get(node, node)}** · {detail}")
+                    st.markdown(f"✓ **{NODE_LABELS.get(node, node)}**  \n"
+                                f"<span class='ts-mono'>{ui.esc(detail)}</span>", unsafe_allow_html=True)
         except Exception as exc:  # surface, never swallow
             logging.exception("Graph execution failed")
             status.update(label="Agent run failed", state="error")
@@ -76,7 +79,8 @@ def run_graph(payload, label: str):
             return
         ss.result = session.status(tid)
         state = {"interrupted": "complete", "complete": "complete", "error": "error"}.get(ss.result["status"], "complete")
-        status.update(label="Waiting for your input" if ss.result["status"] == "interrupted" else "Done",
+        status.update(label={"interrupted": "Waiting for your input", "complete": "Brief ready",
+                             "error": "Stopped"}.get(ss.result["status"], "Done"),
                       state=state, expanded=False)
     st.rerun()
 
@@ -84,8 +88,9 @@ def run_graph(payload, label: str):
 def start(request: dict):
     ss.thread_id = session.new_thread_id()
     ss.skipped_clarify = True
+    ss.current_request = request
     run_graph({"thread_id": ss.thread_id, "original_request": request, "data_source": "adzuna_live"},
-              "Running agent")
+              "Reading your request")
 
 
 def resume(value, label="Resuming agent"):
@@ -93,7 +98,7 @@ def resume(value, label="Resuming agent"):
 
 
 def reset():
-    ss.thread_id, ss.result = None, None
+    ss.thread_id, ss.result, ss.current_request = None, None, None
     for k in list(ss.keys()):
         if k.startswith(("f_", "q_", "p_")):
             del ss[k]
@@ -102,25 +107,35 @@ def reset():
 # ---------------------------------------------------------------- sidebar
 with st.sidebar:
     st.markdown("**Talent Market Scout**")
-    st.caption("Evidence-backed talent market briefs from real job postings.")
-    st.markdown("**Configuration**")
-    st.markdown(("✅" if settings.has_adzuna else "⚠️") + " Adzuna API " +
-                ("configured" if settings.has_adzuna else "keys missing"))
-    from services.llm import LLMProvider  # local import keeps startup light
-    names = LLMProvider(settings).model_names
-    st.markdown(("✅ LLM: " + ", ".join(names)) if names else "⚠️ No LLM key: rule-based fallbacks")
-    if ss.thread_id:
-        st.markdown("**Active thread**")
-        st.code(ss.thread_id, language=None)
-    if st.button("New analysis", width="stretch"):
+    st.caption("Talent market briefs from real job postings.")
+    if st.button("＋ New analysis", width="stretch", type="primary" if ss.thread_id else "secondary"):
         reset()
         st.rerun()
-    with st.expander("Agent graph"):
-        st.caption("Rendered from the compiled LangGraph.")
-        st.code(session.mermaid(), language="text")
+    if ss.current_request:
+        ui.section("Current request")
+        req = ss.current_request
+        st.markdown(f"**{ui.esc(req['role'])}**  \n{ui.esc(req['location'])}"
+                    + (f"  \n{ui.esc(req['seniority'])}" if req.get("seniority") else ""))
+        st.caption(f"Thread {ss.thread_id}")
+    ui.section("How it works")
+    st.markdown('<div class="ts-howto">1. Describe the hire<br>2. Answer questions if it is vague<br>'
+                '3. Approve the search plan<br>4. The agent searches live postings<br>'
+                '5. Read the brief and download it</div>', unsafe_allow_html=True)
+    ui.section("Setup")
+    from services.llm import LLMProvider  # local import keeps startup light
+    names = LLMProvider(settings).model_names
+    st.caption(("✅ Adzuna connected" if settings.has_adzuna else "⚠️ Adzuna keys missing") + "  \n" +
+               (("✅ " + ", ".join(n.split(":", 1)[1] for n in names)) if names else "⚠️ No LLM key: rule-based mode"))
 
 
 # ---------------------------------------------------------------- pages
+def fill_example(ex: dict):
+    """Button callback: runs before the form is drawn, so it may set the form's widget values."""
+    for k in ("role", "location", "seniority", "currency"):
+        ss[f"f_{k}"] = ex.get(k, "")
+    ss["f_employment"], ss["f_mode"], ss["f_extra"] = "", "Any", ""
+
+
 def page_home():
     ui.stepper(0)
     st.markdown('<div class="ts-hero">Know the market before you post the job.</div>', unsafe_allow_html=True)
@@ -131,27 +146,28 @@ def page_home():
         ui.banner("ADZUNA_APP_ID / ADZUNA_APP_KEY are not set. The agent will stop at the fetch step with a "
                   "clear error instead of inventing data. Add them to .env and restart.")
 
-    ui.section("Try an example")
-    cols = st.columns(len(EXAMPLES))
-    for col, ex in zip(cols, EXAMPLES):
-        if col.button(f"{ex['role']} · {ex['location']}", width="stretch"):
-            for k in ("role", "location", "seniority", "currency"):
-                ss[f"f_{k}"] = ex.get(k, "")
-            ss["f_employment"], ss["f_mode"], ss["f_extra"] = "", "Any", ""
-            st.rerun()
-
     with st.form("request"):
         c1, c2 = st.columns(2)
         role = c1.text_input("Job role *", key="f_role", placeholder="e.g. Data Analyst")
         location = c2.text_input("Location *", key="f_location", placeholder="e.g. Bangalore, India")
-        c3, c4, c5, c6 = st.columns(4)
-        seniority = c3.text_input("Seniority", key="f_seniority", placeholder="e.g. Junior")
-        employment = c4.text_input("Employment type", key="f_employment", placeholder="e.g. Full-time")
-        mode = c5.selectbox("Work mode", ["Any", "Remote", "Hybrid", "On-site"], key="f_mode")
-        currency = c6.text_input("Currency", key="f_currency", placeholder="e.g. INR", max_chars=3)
-        extra = st.text_area("Additional requirements", key="f_extra", height=70,
-                             placeholder="Optional: must-have skills, industry, etc.")
+        with st.expander("More options (seniority, currency, work mode…)"):
+            c3, c4 = st.columns(2)
+            seniority = c3.text_input("Seniority", key="f_seniority", placeholder="e.g. Junior")
+            currency = c4.text_input("Currency", key="f_currency", placeholder="e.g. INR", max_chars=3)
+            c5, c6 = st.columns(2)
+            employment = c5.text_input("Employment type", key="f_employment", placeholder="e.g. Full-time")
+            mode = c6.selectbox("Work mode", ["Any", "Remote", "Hybrid", "On-site"], key="f_mode")
+            extra = st.text_area("Additional requirements", key="f_extra", height=70,
+                                 placeholder="Must-have skills, industry, etc.")
         submitted = st.form_submit_button("Analyze market", type="primary")
+
+    ui.section("Or try an example")
+    cols = st.columns(2)
+    for i, (ex, hint) in enumerate(EXAMPLES):
+        with cols[i % 2].container(border=True):
+            st.markdown(f'<div class="ts-ex-title">{ui.esc(ex["role"])} · {ui.esc(ex["location"])}</div>'
+                        f'<div class="ts-ex-hint">{ui.esc(hint)}</div>', unsafe_allow_html=True)
+            st.button("Use this example", key=f"ex_{i}", width="stretch", on_click=fill_example, args=(ex,))
     if submitted:
         if len(role.strip()) < 2 or len(location.strip()) < 2:
             st.error("Job role and location are required.")
@@ -236,21 +252,24 @@ def page_plan(intr: dict):
 def page_done(values: dict):
     ui.stepper(4, skipped={1} if ss.skipped_clarify else set())
     brief = values["brief"]
-    tabs = st.tabs(["Market dashboard", "Market brief", "Postings", "Architecture"])
+    postings = values.get("relevant_postings", [])
+    head, actions = st.columns([5, 1.3])
+    with head:
+        ui.result_header(brief["role"], brief["location"], brief["run_notes"]["data_source"] == "adzuna_live",
+                         brief["hiring_outlook"]["label"])
+    with actions:
+        st.write("")
+        with st.popover("Download", width="stretch"):
+            download_buttons(brief, postings, "hdr")
+    tabs = st.tabs(["Overview", "Full brief", f"Postings ({len(postings)})", "How it ran"])
     with tabs[0]:
-        render_dashboard(brief)
+        render_overview(brief)
     with tabs[1]:
-        render_brief(brief, values.get("relevant_postings", []))
+        render_brief(brief, postings)
     with tabs[2]:
-        st.caption(f"{len(values.get('relevant_postings', []))} relevant postings (deduplicated) of "
-                   f"{len(values.get('raw_postings', []))} retrieved. Each links to the original advert.")
-        render_postings(values.get("relevant_postings", []))
+        render_postings(postings, len(values.get("raw_postings", [])))
     with tabs[3]:
-        st.caption("Rendered from the compiled StateGraph. Dashed edges are conditional routes; "
-                   "highlighted nodes pause with interrupt().")
-        st.graphviz_chart(session.dot())
-        with st.expander("Mermaid source"):
-            st.code(session.mermaid(), language="text")
+        render_run_details(brief, session.dot(), session.mermaid())
 
 
 def page_error(result: dict):
@@ -260,7 +279,7 @@ def page_error(result: dict):
     log = (result.get("values") or {}).get("run_log", [])
     if log:
         with st.expander("Execution log", expanded=True):
-            st.markdown("\n".join(f"{i + 1}. `{ui.esc(e)}`" for i, e in enumerate(log)))
+            st.markdown("\n".join(f"{i + 1}. `{e.replace('`', chr(39))}`" for i, e in enumerate(log)))
     errs = (result.get("values") or {}).get("api_errors", [])
     if errs:
         st.markdown("**API errors**\n" + "\n".join(f"- {ui.esc(e)}" for e in errs))

@@ -30,6 +30,7 @@ h1, h2, h3 {{ letter-spacing: -0.03em; font-weight: 600; }}
 .ts-card {{ background:{SURFACE}; border:1px solid {BORDER}; border-radius:12px; padding:1rem 1.1rem; min-height:118px; }}
 .ts-kpi-label {{ color:{MUTED}; font-size:.78rem; text-transform:uppercase; letter-spacing:.06em; }}
 .ts-kpi-value {{ font-size:1.75rem; font-weight:650; margin-top:.2rem; letter-spacing:-0.03em; }}
+.ts-kpi-value.sm {{ font-size:1.2rem; line-height:1.35; margin-top:.45rem; }}
 .ts-kpi-foot {{ color:{MUTED}; font-size:.78rem; margin-top:.15rem; }}
 
 .ts-chip {{ display:inline-block; font-size:.72rem; padding:2px 8px; border-radius:999px; border:1px solid {BORDER};
@@ -56,6 +57,15 @@ h1, h2, h3 {{ letter-spacing: -0.03em; font-weight: 600; }}
 .ts-section {{ font-size:.78rem; color:{MUTED}; text-transform:uppercase; letter-spacing:.08em; margin:1.4rem 0 .5rem 0; }}
 .ts-banner {{ border:1px solid #7A2E2E; background:#2A1212; color:#F8B4AE; padding:.7rem 1rem; border-radius:10px; margin-bottom:1rem; }}
 
+.ts-warn {{ border:1px solid #8A6D1F; background:#221c0c; border-radius:10px; padding:.75rem 1rem .4rem; margin:.6rem 0 .4rem 0; }}
+.ts-warn-title {{ color:#F2C94C; font-weight:600; font-size:.9rem; margin-bottom:.3rem; }}
+.ts-warn ul {{ margin:0 0 .3rem 1.1rem; padding:0; color:#E8DDB5; font-size:.88rem; }}
+.ts-result-title {{ font-size:1.7rem; font-weight:650; letter-spacing:-0.03em; }}
+.ts-dim {{ color:{MUTED}; }}
+.ts-outlook-badge.sm {{ font-size:.75rem; padding:3px 10px; border-radius:999px; margin-left:4px; }}
+.ts-ex-title {{ font-weight:600; font-size:.95rem; }}
+.ts-ex-hint {{ color:{MUTED}; font-size:.8rem; margin-bottom:.4rem; }}
+.ts-howto {{ color:#C4C4CC; font-size:.84rem; line-height:1.6; }}
 div[data-testid="stForm"] {{ background:{SURFACE}; border:1px solid {BORDER}; border-radius:14px; padding:1.2rem 1.2rem .6rem; }}
 .stButton>button, .stDownloadButton>button, div[data-testid="stFormSubmitButton"]>button {{
   border-radius:8px; border:1px solid {BORDER}; font-weight:500; }}
