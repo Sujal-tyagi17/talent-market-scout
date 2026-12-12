@@ -16,7 +16,7 @@ import numpy as np
 from config.settings import Settings
 from services.salary import normalise_posting_salary, round_salary
 from services.skills import extract_skills, posting_text, skill_frequencies
-from tools.deduplication import normalize_company, seniority_of
+from tools.deduplication import normalize_company, normalize_text, seniority_of
 
 RECENCY_BUCKETS = ["0-7 days", "8-14 days", "15-30 days", "31+ days", "unknown"]
 
@@ -45,6 +45,16 @@ def display_company(p: dict) -> str:
     return (p.get("company") or "").strip() or "Undisclosed employer"
 
 
+def skills_excluding_employer(skills: dict[str, list[str]], company: Optional[str]) -> dict[str, list[str]]:
+    """Drop skills whose name is part of the employer's name (e.g. "Oracle" in Oracle Corporation's
+    own postings), since the description mentioning the company is not a skill requirement."""
+    company_tokens = set(normalize_text(company).split()) if company else set()
+    if not company_tokens:
+        return skills
+    return {name: raws for name, raws in skills.items()
+            if not (set(normalize_text(name).split()) <= company_tokens)}
+
+
 # ----------------------------------------------------------------------------- batch
 def analyze_batch(batch_id: int, postings: list[dict], target_currency: str, settings: Settings,
                   now: Optional[datetime] = None) -> dict[str, Any]:
@@ -69,7 +79,7 @@ def analyze_batch(batch_id: int, postings: list[dict], target_currency: str, set
         if obs:
             observations.append(obs.to_dict())
 
-        skill_hits[str(p.get("id"))] = extract_skills(posting_text(p))
+        skill_hits[str(p.get("id"))] = skills_excluding_employer(extract_skills(posting_text(p)), p.get("company"))
 
     return {
         "batch_id": batch_id,

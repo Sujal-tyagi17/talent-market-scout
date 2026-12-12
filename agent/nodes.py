@@ -576,6 +576,14 @@ def make_nodes(llm: Optional[LLMProvider], settings: Settings) -> dict[str, Any]
             "salary": {k: c.get(k) for k in ("currency", "median_salary", "percentile_25", "percentile_75",
                                              "salary_disclosure_percentage", "sample_size")},
             "recommended_band": a["recommended_band"],
+            "money_display": {
+                "median": fmt_money(c.get("median_salary"), c.get("currency")),
+                "middle_50": (f"{fmt_money(c.get('percentile_25'), c.get('currency'))} to "
+                              f"{fmt_money(c.get('percentile_75'), c.get('currency'))}"),
+                "recommended_band": (f"{fmt_money(a['recommended_band']['min'], c.get('currency'))} to "
+                                     f"{fmt_money(a['recommended_band']['max'], c.get('currency'))}"
+                                     if a["recommended_band"]["min"] is not None else "none"),
+            },
             "top_skills": [{"name": s["name"], "pct": s["percentage"]} for s in a["skills"][:10]],
             "hiring_outlook": {k: a["hiring_outlook"][k] for k in ("label", "explanation")},
             "small_sample": a["demand"]["relevant_postings"] < settings.medium_conf_min_n,

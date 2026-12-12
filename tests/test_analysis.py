@@ -97,3 +97,15 @@ def test_outlook_labels_and_employer_counts():
     assert a["hiring_outlook"]["label"] == "Favourable"
     assert a["demand"]["top_employers"][0] == {"employer": "Same Co", "postings": 5}
     assert all(i["confidence"] in {"High", "Medium", "Low"} for i in a["insights"])
+
+
+def test_employer_name_not_counted_as_skill():
+    """QA fix: Oracle Corporation's own postings mention 'Oracle' - that is the employer, not a skill."""
+    s = get_settings()
+    posts = [post(1, desc="Join Oracle to build cloud services in Java and SQL", company="Oracle Corporation"),
+             post(2, desc="We need Oracle database and SQL experience", company="Acme Bank")]
+    a = merge_batches([analyze_batch(0, posts, "INR", s, NOW)], target_currency="INR", raw_count=2,
+                      target_postings=50, settings=s)
+    counts = {x["name"]: x["posting_count"] for x in a["skills"]}
+    assert counts["Oracle"] == 1      # only the non-Oracle employer's requirement counts
+    assert counts["SQL"] == 2 and counts["Java"] == 1

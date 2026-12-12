@@ -117,10 +117,11 @@ def render_overview(brief: dict):
             scale, unit = (100_000, "lakh INR") if cur == "INR" else (1_000, f"thousand {cur}")
             fig = go.Figure(go.Histogram(x=[v / scale for v in obs], nbinsx=min(20, max(5, len(obs) // 4)),
                                          marker_color=SERIES, hovertemplate="%{x}: %{y} postings<extra></extra>"))
-            for val, name in ((c["percentile_25"], "P25"), (c["median_salary"], "Median"), (c["percentile_75"], "P75")):
-                fig.add_vline(x=val / scale, line_dash="dot", line_color="#A1A1AA",
-                              annotation_text=name, annotation_font_color=MUTED)
+            for val in (c["percentile_25"], c["median_salary"], c["percentile_75"]):
+                fig.add_vline(x=val / scale, line_dash="dot", line_color="#A1A1AA")
             st.plotly_chart(_layout(fig, x_title=unit, y_title="Postings"), width="stretch")
+            st.caption(f"Dotted lines: 25th percentile {fmt_money(c['percentile_25'], cur)} · median "
+                       f"{fmt_money(c['median_salary'], cur)} · 75th percentile {fmt_money(c['percentile_75'], cur)}")
         else:
             st.info(f"Only {len(obs)} postings disclosed a usable salary, which is too few to chart.")
 

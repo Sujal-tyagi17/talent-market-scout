@@ -113,7 +113,8 @@ with st.sidebar:
         st.rerun()
     if ss.current_request:
         ui.section("Current request")
-        req = ss.current_request
+        latest = session.status(ss.thread_id).get("values", {}).get("request") if ss.thread_id else None
+        req = latest or ss.current_request  # reflects clarification answers once applied
         st.markdown(f"**{ui.esc(req['role'])}**  \n{ui.esc(req['location'])}"
                     + (f"  \n{ui.esc(req['seniority'])}" if req.get("seniority") else ""))
         st.caption(f"Thread {ss.thread_id}")
@@ -206,13 +207,14 @@ def page_plan(intr: dict):
     st.caption(plan.get("rationale") or "")
     cols = st.columns(4)
     with cols[0]:
-        ui.kpi("Primary title", plan["primary_title"])
+        ui.kpi("Primary title", plan["primary_title"], small=len(plan["primary_title"]) > 14)
     with cols[1]:
-        ui.kpi("Location", plan["location"] or "Whole country", f"{plan['country'].upper()} · {plan['geographic_scope']}")
+        loc = plan["location"] or "Whole country"
+        ui.kpi("Location", loc, f"{plan['country'].upper()} · {plan['geographic_scope']}", small=len(loc) > 14)
     with cols[2]:
         ui.kpi("Target postings", str(plan["target_postings"]), f"last {plan['max_days_old']} days")
     with cols[3]:
-        ui.kpi("Filters", plan.get("seniority_filter") or "No seniority filter",
+        ui.kpi("Seniority filter", plan.get("seniority_filter") or "None", small=True, foot=
                plan.get("employment_type_filter") or plan.get("work_mode_filter") or "")
     ui.section("Title variants and keywords")
     st.markdown(" ".join(ui.chip(t) for t in [plan["primary_title"]] + plan["alternative_titles"]), unsafe_allow_html=True)
@@ -237,7 +239,9 @@ def page_plan(intr: dict):
             e4, e5 = st.columns(2)
             seniority = e4.text_input("Seniority filter (blank = none)", plan.get("seniority_filter") or "")
             emp_opts = ["", "full_time", "part_time", "contract", "permanent"]
-            emp = e5.selectbox("Employment type", emp_opts, index=emp_opts.index(plan.get("employment_type_filter") or ""))
+            emp = e5.selectbox("Employment type", emp_opts, index=emp_opts.index(plan.get("employment_type_filter") or ""),
+                               format_func=lambda o: {"": "Any", "full_time": "Full-time", "part_time": "Part-time",
+                                                      "contract": "Contract", "permanent": "Permanent"}[o])
             keywords = st.text_input("Keywords (comma separated)", ", ".join(plan.get("keywords", [])))
             if st.form_submit_button("Approve with edits", type="primary"):
                 resume({"action": "edit", "plan": {

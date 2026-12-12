@@ -44,6 +44,8 @@ collect REAL postings for the approved search plan. Guidelines:
 NARRATIVE_SYSTEM = """You write the interpretive text of a talent-market brief for a recruiter.
 You receive computed FACTS from real job postings. Rules:
 - Use ONLY numbers present in FACTS. Do not invent statistics, employers, or salaries.
+- When mentioning money, copy the strings in FACTS.money_display exactly (e.g. "USD 167,500"); never
+  write raw numbers such as 167500.0.
 - summary: 2-3 sentences. Mention sample size and the hiring outlook label.
 - insights: up to 4 short interpretive points, each grounded in FACTS.
 - suggested_job_title: the clearest advert title, based on the planned titles and seniority.
