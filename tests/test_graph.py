@@ -123,3 +123,25 @@ def test_dispatch_batches_sends_bounded_batches(settings):
                                                   "currency_info": {"target": "INR", "native": "INR"}})
     assert [len(s.arg["postings"]) for s in sends] == [200, 200, 50]
     assert all(s.node == "analyze_batch" for s in sends)
+
+
+def test_broadening_respects_title_cap(mock_provider, monkeypatch):
+    """Regression: live run failed when broadening pushed alternative_titles past the schema limit."""
+    from agent.schemas import MAX_ALT_TITLES, BroadenProposal
+    monkeypatch.setenv("TARGET_POSTINGS", "500")
+    mock_provider(per_query=5)
+    many = [f"{x} Analyst" for x in ["Insights", "Analytics", "MIS", "Marketing Data", "Operations Data",
+                                      "Sales Data", "Finance Data", "Reporting Data", "Dashboard", "Quantitative"]]
+    llm = ScriptedLLM(responses={
+        "SearchPlan": [SearchPlan(primary_title="Data Analyst",
+                                  alternative_titles=["BI Analyst", "Reporting Analyst", "Junior Data Analyst",
+                                                      "Business Data Analyst", "Product Data Analyst"],
+                                  location="Bangalore", country="in")],
+        "BroadenProposal": [BroadenProposal(additional_titles=many[:5]), BroadenProposal(additional_titles=many[5:])],
+    })
+    out = _run_clear(llm)
+    assert out["status"] == "complete", out.get("error")
+    titles = out["values"]["search_plan"]["alternative_titles"]
+    assert len(titles) == MAX_ALT_TITLES and len(set(t.lower() for t in titles)) == len(titles)
+    assert out["values"]["broaden_retries"] == 2
+    assert any("title cap" in e for e in out["values"]["run_log"])

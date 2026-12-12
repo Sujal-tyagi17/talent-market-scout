@@ -20,6 +20,9 @@ OutlookLabel = Literal["Favourable", "Competitive", "Hard to fill"]
 SalaryPeriod = Literal["annual", "monthly", "weekly", "daily", "hourly"]
 WorkMode = Literal["Remote", "Hybrid", "On-site"]
 
+# One limit shared by planning, broadening and user edits (initial plan uses at most 6).
+MAX_ALT_TITLES = 12
+
 
 # --------------------------------------------------------------------------- inputs
 class HiringRequest(BaseModel):
@@ -90,7 +93,7 @@ class RequestRefinement(BaseModel):
 
 class SearchPlan(BaseModel):
     primary_title: str = Field(min_length=2)
-    alternative_titles: list[str] = Field(default_factory=list, max_length=8)
+    alternative_titles: list[str] = Field(default_factory=list, max_length=MAX_ALT_TITLES)
     location: str = Field(min_length=2, description="Location string passed to the jobs API")
     country: str = Field(min_length=2, max_length=2, description="Adzuna 2-letter country code")
     geographic_scope: Literal["city", "region", "country"] = "city"

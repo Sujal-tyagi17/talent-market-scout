@@ -27,7 +27,7 @@ from pydantic import ValidationError
 
 from agent import prompts
 from agent.schemas import (
-    BriefNarrative, BroadenProposal, ClarityAssessment, Compensation, Demand, HiringOutlook,
+    MAX_ALT_TITLES, BriefNarrative, BroadenProposal, ClarityAssessment, Compensation, Demand, HiringOutlook,
     HiringRequest, Insight, MarketBrief, Recommendation, RequestRefinement, RunNotes,
     SearchPlan, Skill, Source,
 )
@@ -496,8 +496,18 @@ def make_nodes(llm: Optional[LLMProvider], settings: Settings) -> dict[str, Any]
         if proposal is None:
             proposal = heuristic_broaden(plan)
 
-        new_titles = [t for t in proposal.additional_titles if _same_job_family(plan["primary_title"], t)]
-        plan["alternative_titles"] = (plan["alternative_titles"] + new_titles)[:12]
+        existing = {t.strip().lower() for t in [plan["primary_title"], *plan["alternative_titles"]]}
+        new_titles = []
+        for t in proposal.additional_titles:
+            key = t.strip().lower()
+            if key and key not in existing and _same_job_family(plan["primary_title"], t):
+                existing.add(key)
+                new_titles.append(t.strip())
+        room = MAX_ALT_TITLES - len(plan["alternative_titles"])
+        if len(new_titles) > room:
+            log.append(f"broaden_search: title cap {MAX_ALT_TITLES} reached; skipped {new_titles[max(room, 0):]}")
+            new_titles = new_titles[:max(room, 0)]
+        plan["alternative_titles"] = plan["alternative_titles"] + new_titles
         plan["max_days_old"] = min(max(plan["max_days_old"] * 2, 60), 180)
         changes = [f"+titles {new_titles}" if new_titles else "no new titles",
                    f"max_days_old -> {plan['max_days_old']}"]
