@@ -1,18 +1,3 @@
-"""Graph nodes.
-
-`make_nodes(llm, settings)` returns the node callables with their dependencies
-closed over, so tests can inject a scripted LLM and a mocked jobs provider.
-
-Every LLM-backed node has a rule-based fallback. When it is used, the node
-records it in `llm_fallbacks` so the run notes are honest about what produced
-each decision. No fallback ever produces market data: data only comes from
-the jobs API through the search_jobs tool.
-
-Note on interrupt(): LangGraph re-executes an interrupted node from its first
-line on resume. The two HITL nodes (clarify, approve_plan) therefore do nothing
-expensive or side-effecting before calling interrupt(); the questions and the
-plan are produced by the preceding nodes and read from state.
-"""
 from __future__ import annotations
 
 import json

@@ -1,4 +1,3 @@
-"""Conditional-edge functions. Pure functions of state, so they are unit-testable."""
 from __future__ import annotations
 
 from langgraph.types import Send

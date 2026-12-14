@@ -1,10 +1,3 @@
-"""Batch analysis, merging, confidence scoring and hiring outlook.
-
-`analyze_batch` runs per batch (<= BATCH_SIZE postings) and returns RAW
-observations, not summary statistics. `merge_batches` then computes every final
-statistic from the pooled observations, so batch medians are never added or
-averaged, and skills/employers are counted once per posting.
-"""
 from __future__ import annotations
 
 from collections import Counter

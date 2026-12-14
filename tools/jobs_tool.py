@@ -1,13 +1,3 @@
-"""LangChain @tool exposing job search to the LLM.
-
-The tool is provider-agnostic: it calls whatever `JobsProvider` is registered
-(Adzuna by default). To add another public jobs API, implement `search_page`
-with the same signature/return type and call `set_jobs_provider(...)`.
-
-The tool never raises into the model loop. It returns a structured dict with a
-`status` field so the fetch node can record API errors faithfully instead of
-replacing them with invented data.
-"""
 from __future__ import annotations
 
 import logging

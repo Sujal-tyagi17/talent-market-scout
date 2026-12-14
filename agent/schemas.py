@@ -1,13 +1,3 @@
-"""Pydantic v2 models: inputs, LLM structured outputs and the final MarketBrief.
-
-Two kinds of model live here and the distinction matters:
-
-* LLM-facing models (ClarityAssessment, RequestRefinement, SearchPlan,
-  BroadenProposal, BriefNarrative) are what the model is asked to produce via
-  `with_structured_output`. They carry interpretation, never statistics.
-* Report models (Demand, Compensation, Skill, ...) are filled ONLY from
-  computed analysis of retrieved postings, so every number is traceable.
-"""
 from __future__ import annotations
 
 from datetime import datetime, timezone

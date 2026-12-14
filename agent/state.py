@@ -1,16 +1,3 @@
-"""Typed LangGraph state.
-
-Values are stored as plain JSON-friendly dicts/lists (not Pydantic objects) so
-the MemorySaver checkpoint is easy to inspect and serialise. Pydantic models in
-agent/schemas.py validate data at every node boundary.
-
-Reducers:
-* run_log / llm_fallbacks / api_errors append (operator.add), so parallel
-  batch workers and sequential nodes can all contribute without clobbering.
-* batch_results appends: each Send()-dispatched analyze_batch worker returns
-  one entry, and merge_analysis combines them from raw observations.
-Everything else is last-write-wins.
-"""
 from __future__ import annotations
 
 import operator

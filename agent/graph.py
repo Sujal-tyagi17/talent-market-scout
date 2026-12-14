@@ -1,12 +1,3 @@
-"""LangGraph StateGraph assembly.
-
-    START -> intake -> assess_clarity -?-> clarify (interrupt) -> assess_clarity
-                                     \\-> plan_search -> approve_plan (interrupt) -?-> fetch_jobs
-    fetch_jobs -> dedupe_filter -> check_results -?-> broaden_search -> fetch_jobs   (max 2 retries)
-                                               \\-> prepare_analysis =Send=> analyze_batch x N -> merge_analysis
-    merge_analysis -> generate_brief -> END
-    any fatal path -> abort -> END
-"""
 from __future__ import annotations
 
 import uuid
